@@ -1,12 +1,12 @@
 # Quest ve Champion
 
-Her gece 22:00'de açılan Günlük Quest'te bütün katılımcılar birlikte dev bir ejderhayı keser ve ejderha ölünce **herkes** ödül alır. 22:30'da ise dünyada güçlü bir Champion belirir.
+Her gece 21:00'de açılan Günlük Quest'te bütün katılımcılar birlikte dev bir ejderhayı keser ve ejderha ölünce **herkes** ödül alır. 22:30'da ise dünyada güçlü bir Champion belirir.
 
 ## Günlük Quest (Ejderha)
 
 |               |                                                                                   |
 | ------------- | --------------------------------------------------------------------------------- |
-| Zaman         | Her gün 22:00 (GM'ler ek Quest de açabilir)                                       |
+| Zaman         | Her gün 21:00 (GM'ler ek Quest de açabilir)                                       |
 | Katılım       | Safe alandaki Quest gate'i                                                        |
 | Başlama       | Gate açıldıktan 5 dakika sonra (+10 saniye) ejderha çıkar                         |
 | Geç katılım   | Gate ejderha ölene kadar açık kalır; etkinlik başladıktan sonra da girebilirsiniz |
@@ -53,7 +53,7 @@ Ejderha öldüğünde Quest alanında olan **her oyuncu** **50.000 gold Banka Ch
 | 2 Armorer Helm (iki türü)        |                               |
 
 {% hint style="info" %}
-Yukarıdaki ödüller günlük 22:00 Quest'i içindir. GM'lerin açtığı ek Quest'lerde 50.000 gold checkin yanında daha küçük tek bir çanta verilir: Random Egg, Solo Dungeon Key, Party Statue, 1.000.000 gold check, Magic Log, Değerli Hazine Sandığı, Armorer Helm, Devil ve Dragon Set Deed, Upgrade Scroll (+12), +15 silah çantası; şansa bağlı olarak Ender Hazine.
+Yukarıdaki ödüller günlük 21:00 Quest'i içindir. GM'lerin açtığı ek Quest'lerde 50.000 gold checkin yanında daha küçük tek bir çanta verilir: Random Egg, Solo Dungeon Key, Party Statue, 1.000.000 gold check, Magic Log, Değerli Hazine Sandığı, Armorer Helm, Devil ve Dragon Set Deed, Upgrade Scroll (+12), +15 silah çantası; şansa bağlı olarak Ender Hazine.
 {% endhint %}
 
 ## Günlük Champion (22:30)

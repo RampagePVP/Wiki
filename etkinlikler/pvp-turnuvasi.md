@@ -1,12 +1,12 @@
 # PvP Turnuvası
 
-Her gece 23:00'te otomatik açılan 1vs1 PvP Turnuvası, eleme usulü birebir dövüşlerle şampiyonu belirler.
+Her gece 22:00'de otomatik açılan 1vs1 PvP Turnuvası, eleme usulü birebir dövüşlerle şampiyonu belirler.
 
 ## Genel bilgi
 
 |               |                                                                  |
 | ------------- | ---------------------------------------------------------------- |
-| Zaman         | Her gün 23:00                                                    |
+| Zaman         | Her gün 22:00                                                    |
 | Kayıt süresi  | Gate 10 dakika açık kalır                                        |
 | Kontenjan     | En fazla 36 kişi (dolunca kayıt kapanır ve turnuva hemen başlar) |
 | En az katılım | 4 kişi; daha az olursa turnuva iptal edilir                      |

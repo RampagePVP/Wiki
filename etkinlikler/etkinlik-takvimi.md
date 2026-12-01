@@ -16,12 +16,12 @@ Saatler sunucu saatidir (Türkiye saati). Otomatik etkinlikler haftanın her gü
 | 18:00         | Explosion                 | Safe alandaki etkinlik gate'i (3 dk açık)                                                    | Mini Etkinlikler sayfası  |
 | 19:00         | GM Topuk                  | Safe alandaki etkinlik gate'i (5 dk açık)                                                    | Mini Etkinlikler sayfası  |
 | 19:00 – 02:00 | Gece Guild Savaşı         | Katılım gerekmez; guildi olanlar her yerde puan toplar (diğer etkinliklerle aynı anda sürer) | Guild Savaşları sayfası   |
-| 22:00         | Günlük Quest (Ejderha)    | Safe alandaki Quest gate'i (ejderha ölene kadar açık)                                        | Quest ve Champion sayfası |
+| 21:00         | Günlük Quest (Ejderha)    | Safe alandaki Quest gate'i (ejderha ölene kadar açık)                                        | Quest ve Champion sayfası |
+| 22:00         | 1vs1 PvP Turnuvası        | Safe alandaki PvP gate'i (10 dk açık)                                                        | PvP Turnuvası sayfası     |
 | 22:30         | Günlük Champion           | Moonglow Lycaeum bölgesine gidin                                                             | Quest ve Champion sayfası |
-| 23:00         | 1vs1 PvP Turnuvası        | Safe alandaki PvP gate'i (10 dk açık)                                                        | PvP Turnuvası sayfası     |
 
 {% hint style="warning" %}
-Aynı anda yalnızca bir etkinlik yapılabilir. Önceki etkinlik hâlâ sürüyorsa (örneğin Quest ejderhası 23:00'e kadar ölmediyse) o saatteki etkinlik o gün açılmaz.
+Aynı anda yalnızca bir etkinlik yapılabilir. Önceki etkinlik hâlâ sürüyorsa (örneğin Quest ejderhası 22:00'ye kadar ölmediyse) o saatteki etkinlik o gün açılmaz.
 {% endhint %}
 
 ## GM'lerin açtığı etkinlikler

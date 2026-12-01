@@ -4,7 +4,7 @@ PvP Ligi haftalık bir yarıştır: hafta boyunca 1vs1 PvP turnuvalarında puan 
 
 ## Lig puanı nasıl kazanılır
 
-Lig puanı sadece her gün saat **23:00**'te yapılan **1vs1 Otomatik PvP Turnuvası**'ndan gelir:
+Lig puanı sadece her gün saat **22:00**'de yapılan **1vs1 Otomatik PvP Turnuvası**'ndan gelir:
 
 | Durum                                                   | Lig puanı         |
 | ------------------------------------------------------- | ----------------- |

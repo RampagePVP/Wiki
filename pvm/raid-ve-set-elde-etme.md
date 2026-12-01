@@ -39,7 +39,7 @@ Armorer Helm, içinde tam sağlam eşya olan ayrı bir çanta ("Loot Bag") olara
 ### Devil Set Deed ve Dragon Set Deed
 
 * Safe alandaki **Armor Stone** (gold ile; fiyatlar **Safe Alan Taşları ve Diğer Eşyalar** sayfasında)
-* Günlük Quest (22:00) ve GM'lerin açtığı ek Quest'lerin ödül çantaları (bkz. **Quest ve Champion**)
+* Günlük Quest (21:00) ve GM'lerin açtığı ek Quest'lerin ödül çantaları (bkz. **Quest ve Champion**)
 * Survivor of Ilshenar (giriş kitinde sınıfına göre ve ödül çantasında)
 
 ### Ranger Set Deed ve Godness Set Deed: Ranger ve Godness Box
