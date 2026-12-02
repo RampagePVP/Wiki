@@ -63,12 +63,12 @@ Zehirli silahların zehri çok güçlüdür; Cure büyüsü böyle zehirlerde ç
 
 Bandaja çift tıklayıp kendini ya da en fazla 4 kare uzaktaki birini seçersin. Bandaj çantanda olmalı.
 
-| İşlem           | Gereken                         | Notlar                                                                                            |
-| --------------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Can doldurma    | —                               | Healing ve Anatomy yükseldikçe daha çok can doldurur                                              |
-| Zehir temizleme | Healing ve Anatomy 60           | Zayıf zehri her zaman, güçlü zehri çoğunlukla temizler. Kendinde başkasına göre daha başarılıdır. |
-| Kanama durdurma | Healing ve Anatomy 70           | Çoğunlukla başarılı; kendinde başkasına göre daha başarılıdır                                     |
-| Diriltme        | Healing ve Anatomy 80, 5 bandaj | Ev içinde ya da ev içinden yapılamaz                                                              |
+| İşlem           | Gereken                         | Notlar                                                                                               |
+| --------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Can doldurma    | —                               | Healing ve Anatomy yükseldikçe daha çok can doldurur                                                 |
+| Zehir temizleme | Healing ve Anatomy 60           | Zayıf zehri her zaman, güçlü zehri çoğunlukla temizler. Kendinde başkasına göre daha başarılıdır.    |
+| Kanama durdurma | Healing ve Anatomy 70           | Çoğunlukla başarılı; kendinde başkasına göre daha başarılıdır                                        |
+| Diriltme        | Healing ve Anatomy 80, 5 bandaj | Ev içinde ya da ev içinden yapılamaz; ölen kişi ölümünden sonraki ilk 4 saniye bandajla diriltilemez |
 
 * Bandaj sürerken **3 saniye büyü atamazsın**. Bandaj işlemeden önce büyüye başlarsan bandajın yırtılır ("Büyüye başladığınız için bandajınız yırtıldı.").
 * Bandaj sürerken hasar alırsan bandaj yırtılabilir ("bandajları yırtılır"); armorun yüksekse bu daha az olur. Harm büyüsü bandajı daha sık yırtar.
