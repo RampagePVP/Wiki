@@ -56,7 +56,6 @@ Bazı eşyalar, oyunculardan gelen saldırı büyülerinin (Flamestrike, Lightni
 
 * **Setler büyü koruması vermez.** Godness ve Dragon setinin büyü koruması kaldırıldı; bu setleri giyen warrior saldırı büyülerine karşı yalnızca Magic Resistance'ın kendi direnciyle korunur. Warrior için ek büyü korumasının tek yolu geliştirilmiş guild bineğidir.
 * Koruma **Magic Resistance** yeteneğine bağlıdır; yeteneğin düşükse koruma azalır ya da hiç çalışmaz.
-* Numa bineğindeyken Perfect Robe'un korumasının bir kısmı çalışmaz.
 * Magic Reflection açıkken koruma hesaplanmaz.
 * Flamestrike, Lightning, Chain Lightning ve Earthquake'te koruma, hasardan **önce** uygulanır; yani seni ölümden de kurtarabilir. Fazladan can kazanmazsın.
 

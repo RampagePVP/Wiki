@@ -85,9 +85,11 @@ Sadece depo menüsünde listelenen eşyalar depoya konabilir.
 | Satırdaki **Yatır**     | Çantanızdaki ve bankanızdaki o türün hepsini yatırır                                                                          |
 | **Hedefleyerek Yatır**  | Seçtiğiniz eşyayı yatırır; her eşyadan sonra hedef imleci yeniden açılır. Bitirmek için ESC'ye basın ya da boş yere tıklayın. |
 | **Bu Kategoriyi Yatır** | Açık kategorideki bütün eşyalarınızı yatırır                                                                                  |
-| **Hepsini Yatır**       | Depoya konabilen bütün eşyalarınızı yatırır (binek figürleri hariç)                                                           |
+| **Hepsini Yatır**       | Depoya konabilen bütün eşyalarınızı yatırır (binek figürleri ve silahlar hariç)                                               |
 
 Toplu yatırmada bir tıklamada en fazla 100 eşya ya da yığın yatırılır; fazlası için tekrar basın.
+
+**Hepsini Yatır** silahlarınızı almaz, böylece kullandığınız silahlar yanlışlıkla depoya gitmez. Silahları yatırmak için **Silahlar** kategorisindeyken **Bu Kategoriyi Yatır**'a basın ya da satırdaki **Yatır** / **Hedefleyerek Yatır**'ı kullanın. Silah çantaları Hepsini Yatır ile yine depoya gider.
 
 Hazine kasasından **Hepsini Al** ile aldığınız **Hazine Ganimeti** çantasındaki eşyalar da **Hepsini Yatır** ile tek tıkla depoya gider. Depoya konamayan eşyalar (gold çekleri gibi) çantada kalır.
 
@@ -114,7 +116,7 @@ Animal Deed ile küçültülmüş binek figürlerinizi bu bölümde saklayabilir
 * **Tür listesi:** Her binek türü bir satırdır (depodaki ve çanta+bankadaki adet). **Aç** o türdeki figürleri listeler, **Yatır** çanta ve bankadaki o türün hepsini koyar.
 * **Figür listesi:** Her figür STR/DEX, armor ve geliştirme seviyesiyle görünür. **Çek** figürü çantanıza verir. Başlıktaki **Geri** tür listesine döner.
 * Depoda en fazla **1000** binek figürü olabilir.
-* **Hepsini Yatır** binekleri almaz; binekler için Binekler bölümündeyken **Bu Kategoriyi Yatır** ya da satırdaki **Yatır**'ı kullanın.
+* **Hepsini Yatır** binekleri (ve silahları) almaz; binekler için Binekler bölümündeyken **Bu Kategoriyi Yatır** ya da satırdaki **Yatır**'ı kullanın.
 
 {% hint style="warning" %}
 Çantanızda 3'ten fazla figür varken binek ya da golem çıkaramazsınız. Figür çektikten sonra fazlasını depoya ya da bankaya koyun.

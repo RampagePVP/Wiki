@@ -124,6 +124,7 @@ Bazı bineklerin `.binekbonus` yeteneği kendi adıyla da çağrılabilir:
 | Bucephalus            | `.hucum`           |
 | Baihu                 | `.buzmizragi`      |
 | Arion                 | `.cannefesi`       |
+| Numa                  | `.numaarinma`      |
 
 Bineklerin yetenekleri ve bekleme süreleri **Özel Binekler** sayfasında anlatılmıştır.
 

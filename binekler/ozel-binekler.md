@@ -15,6 +15,7 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 | Bucephalus      | Hücum (+ Sarsılmaz, Demir Zırh)        | 5 dk     |
 | Baihu           | Buz Mızrağı (+ vuruşu stamina düşürür) | 5 dk     |
 | Arion           | Can Nefesi                             | 5 dk     |
+| Numa            | Arınma (+ Mana Yakma)                  | 5 dk     |
 | Simurg          | Savaş Borusu                           | 5 dk     |
 | Huma            | Koruyucu Aura                          | 5 dk     |
 | Nemea           | Parçalayan Pençe (+ Avcı İçgüdüsü)     | 5 dk     |
@@ -47,7 +48,6 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | Manticore                     | Sadece pure mage biner; Tessen ve Staff of Mage özelliklerini açar, hayvan ve bineklere teleport, mana/can yenileme |
 | Nightmare                     | Canınız azalınca otomatik can basar                                                                                 |
-| Numa                          | 4 büyüye bağışıklık                                                                                                 |
 | Indra                         | Sınıf tılsımının can doldurması iki katı                                                                            |
 | Arctic Bear                   | Fireball büyünüz güçlenir                                                                                           |
 | Glacier Steed                 | Paralyze Field ve ağdan etkilenmez                                                                                  |
@@ -262,7 +262,7 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 ![Baihu](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FeSLjnva0yF3PWSkhHnTP%2Fbinek-baihu.png?alt=media)
 
-* **Nereden:** [Zindan Seviyesi](../pvm/zindan-seviyesi.md): seviye 30'da `.seviye` menüsünden 750.000 Zindan Puanı + 10.000 Lanetli Kemik + 100.000.000 gold karşılığında (her bedelde bir tane), ya da Despise, Deceit ve Destard bosslarından nadiren
+* **Nereden:** [Zindan Seviyesi](../pvm/zindan-seviyesi "relative-link"): seviye 30'da `.seviye` menüsünden 750.000 Zindan Puanı + 10.000 Lanetli Kemik + 100.000.000 gold karşılığında (her bedelde bir tane), ya da Despise, Deceit ve Destard bosslarından nadiren
 * **Komut:** `.binekbonus` ya da `.buzmizragi`
 
 Zindanların beyaz kaplanı. **Buz Mızrağı** (5 dakikada bir): **8 kare** içindeki, görüş alanınızdaki bir oyuncuya hasar verir; hedef **3 saniye** boyunca koşamaz, sadece yürüyebilir. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz. Hedef 2 dakika binek bonusu korumasına girer.
@@ -329,7 +329,7 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 
 **Binince:**
 
-* **Tessen ve Staff of Mage:** Bu iki mage silahının özellikleri (Rüzgâr Savuruşu, Koruma Delme, Mana Tasarrufu) sadece Manticore'a binmişken çalışır. Ayrıntılar [Büyüler](../karakter/buyuler.md) sayfasında.
+* **Tessen ve Staff of Mage:** Bu iki mage silahının özellikleri (Rüzgâr Savuruşu, Koruma Delme, Mana Tasarrufu) sadece Manticore'a binmişken çalışır. Ayrıntılar [Büyüler](../karakter/buyuler "relative-link") sayfasında.
 * **Teleport:** Hayvanlara ve bineklere Teleport büyüsüyle ışınlanabilirsiniz. Oyuncuların üstüne ışınlanılamaz.
 * Mana ve canınız düzenli olarak yenilenir (zehirliyken can dolmaz).
 
@@ -344,8 +344,13 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 ## Numa
 
 * **Nereden:** Random Egg, Soul Egg
+* **Komut:** `.binekbonus` ya da `.numaarinma`
 
-**Binince:** **Energy Bolt, Flamestrike, Earthquake ve Chain Lightning** büyüleri size işlemez ("Resistation").
+**Mana Yakma** (binince, otomatik): Numa'nın üstündeyken vuruşlarınız (yakın dövüş ve ok) zaman zaman rakibin manasını yakar ("Mana Yakma"). Safe alanda çalışmaz.
+
+**Arınma** (5 dakikada bir): Üzerinizdeki **Curse, Clumsy, Weaken ve Feeblemind** etkilerini siler, statlarınız geri gelir. Üzerinizde bunlardan hiçbiri yoksa kullanılmaz (bekleme harcanmaz). Safe alanda kullanılamaz.
+
+Numa artık büyülere bağışıklık vermez.
 
 ## Indra
 
