@@ -126,7 +126,7 @@ Krediyle alınan **9 Numaralı Puzzle** alan karaktere bağlıdır (tıklayınca
 * Ölünce zehir, kanama ve bazı geçici etkiler üzerinizden kalkar.
 * Safe alanda ölünmez.
 * Cesetleriniz 7 dakika sonra kaybolur; kaybolmaz (newbie) eşyalar üzerinizde kalır.
-* Öldükten sonraki **2 saniye** cesediniz kesilemez.
+* Öldükten sonraki **4 saniye** cesediniz kesilemez.
 
 ## İsim değiştirme
 
