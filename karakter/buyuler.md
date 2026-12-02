@@ -58,20 +58,23 @@ Rampage PvP'de büyülerin çoğu klasik UO gibi çalışır ama PvP için önem
 
 * Mana 15, Magery 30, büyü süresi 1,2 sn.
 * Işınlanacağın yer bulunduğun yerden en fazla 5 birim yüksekte olabilir; hedef en fazla 14 kare uzakta olmalı.
-* **Oyunculara, hayvanlara ve bineklere** teleport olmak için **Manticore**'a binmiş olman ya da elinde **Tessen** tutman gerekir.
-* Oyuncuya teleport olduktan sonra bir sonraki oyuncu teleportuna kadar beklemen gereken süre:
+* **Oyuncuların üstüne teleport olunamaz.** Bu kural herkes için geçerlidir; Manticore'a binmiş olsan da oyuncuya ışınlanamazsın.
+* **Hayvanlara, bineklere ve korunan canavarlara** teleport olmak için **Manticore**'a binmiş olman gerekir.
 
-| Durum                    | Bekleme   |
-| ------------------------ | --------- |
-| Sadece Manticore         | 16 saniye |
-| Sadece elde Tessen       | 12 saniye |
-| Manticore ve elde Tessen | 10 saniye |
+## Mage silahları: Tessen ve Staff of Mage
 
-* Şu bineklere binmiş oyunculara teleport olamazsın: Ferrin, Pixiu, Fiura, Gryphon, Mysterious Horn, Primal Raptor, Percheron, Orn, Ordeal, Frozier, Hipogrif, Armored Steed. Elinde şarjlı **Staff of Mage** varsa bu engeli aşarsın ve her seferinde 1 şarj gider. Tessen bu engeli aşmaz.
+İkisini de sadece **mage** kullanabilir: Magery, Meditation ve Evaluating Intelligence 99.1 üstü, bütün savaş yetenekleri 20 altı olmalı. İkisi de **50 şarjla** gelir; tıklayınca kalan şarj görünür. Özellikleri **sadece Manticore'a binmişken** çalışır.
 
-### Tessen
+### Tessen: Rüzgâr Savuruşu
 
-* Sadece **mage** kullanabilir: Magery, Meditation ve Evaluating Intelligence 99.1 üstü, bütün savaş yetenekleri 20 altı olmalı.
-* **50 şarjla** gelir. Tıklayınca kalan şarj görünür.
-* Her oyuncuya teleportta 1 şarj gider. Şarj bitince Tessen silinir.
+* Tessen elindeyken üstüne **çift tıklayıp** bir oyuncu seçersin; oyuncu senden uzağa **3 kare** geri savrulur. Arkasında duvar ya da engel varsa orada durur.
+* Hedef en fazla **3 kare** uzakta ve görüş alanında olmalı.
+* Her kullanımda 1 şarj gider; **20 saniyede bir** kullanılabilir. Şarj bitince Tessen silinir.
+* Safe alanda ve safe alandaki oyunculara kullanılamaz.
 * Boyanabilir.
+
+### Staff of Mage
+
+* **Koruma Delme:** Elinde şarjlı Staff of Mage varken attığın **Flamestrike, Lightning ve Energy Bolt**, hedefin büyü korumasının (robe, binek, Warlock Robe koruması) bir kısmını deler. Koruma gerçekten delindiğinde 1 şarj gider.
+* **Mana Tasarrufu:** Elinde şarjlı Staff of Mage varken bütün büyülerin daha az mana harcar. Bu özellik şarj harcamaz.
+* Şarj bitince Staff of Mage silinmez ama özellikleri çalışmaz.

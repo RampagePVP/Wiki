@@ -43,20 +43,18 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 
 ### Sadece binince bonus veren binekler
 
-| Binek                         | Bonus                                                          |
-| ----------------------------- | -------------------------------------------------------------- |
-| Manticore                     | Sadece pure mage biner; oyunculara teleport, mana/can yenileme |
-| Nightmare                     | Canınız azalınca otomatik can basar                            |
-| Numa                          | 4 büyüye bağışıklık                                            |
-| Indra                         | Sınıf tılsımının can doldurması iki katı                       |
-| Primal Raptor                 | Teleport engeli                                                |
-| Orn                           | Teleport engeli                                                |
-| Arctic Bear                   | Fireball büyünüz güçlenir                                      |
-| Glacier Steed                 | Paralyze Field ve ağdan etkilenmez                             |
-| Beetle Wert                   | Düzenli olarak ağ bırakır                                      |
-| Arcane Ostard / Horse / Llama | Warrior'ı zehirden korur                                       |
-| Bloodwing                     | Kan Emme, ölümcül darbe koruması                               |
-| Evil Wolf / Evil Horse        | Vurduğunuz hasardan can çalar                                  |
+| Binek                         | Bonus                                                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Manticore                     | Sadece pure mage biner; Tessen ve Staff of Mage özelliklerini açar, hayvan ve bineklere teleport, mana/can yenileme |
+| Nightmare                     | Canınız azalınca otomatik can basar                                                                                 |
+| Numa                          | 4 büyüye bağışıklık                                                                                                 |
+| Indra                         | Sınıf tılsımının can doldurması iki katı                                                                            |
+| Arctic Bear                   | Fireball büyünüz güçlenir                                                                                           |
+| Glacier Steed                 | Paralyze Field ve ağdan etkilenmez                                                                                  |
+| Beetle Wert                   | Düzenli olarak ağ bırakır                                                                                           |
+| Arcane Ostard / Horse / Llama | Warrior'ı zehirden korur                                                                                            |
+| Bloodwing                     | Kan Emme, ölümcül darbe koruması                                                                                    |
+| Evil Wolf / Evil Horse        | Vurduğunuz hasardan can çalar                                                                                       |
 
 Ghost Ostard için **Binek Taşı ve Yumurtalar** sayfasına bakın.
 
@@ -66,7 +64,7 @@ Ghost Ostard için **Binek Taşı ve Yumurtalar** sayfasına bakın.
 * Yeteneklerin çoğu canınız **50'nin altındayken** ve **safe alanda** kullanılamaz.
 * Hedefli yetenekler sadece **oyunculara** atılabilir, kendinize atılamaz. Hedef görüş alanınızda olmalıdır.
 * **Binek bonusu koruması:** In Nox (Gryphon, Hipogrif), Ordeal, Fire Steed ve Silver Steed ateş topları, Blinkstrike, Parçalayan Pençe, Hücum ve Buz Mızrağı'ndan etkilenen oyuncu **2 dakika** boyunca bu binek yeteneklerinden tekrar etkilenmez. Hedefe "Bir binek bonusuna maruz kaldınız!" yazar.
-* **Teleport engeli:** Şu bineklere binen oyuncunun üstüne Teleport büyüsüyle ışınlanılamaz: Armored Steed, Gryphon, Hipogrif, Pixiu, Mysterious Horn, Fiura, Ferrin, Primal Raptor, Percheron, Ordeal, Orn.
+* **Teleport:** Oyuncuların üstüne Teleport büyüsüyle kimse ışınlanamaz (Manticore dahil), bu yüzden bineklerin ayrı bir teleport engeli yoktur.
 
 ### Bineklerin kendini iyileştirmesi
 
@@ -176,8 +174,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 **In Nox** (5 dakikada bir): **10 kare** içindeki bir oyuncuya Poison büyüsü atar. Hipogrif'e binmiş oyuncuya atılamaz. Hedef 2 dakika binek bonusu korumasına girer.
 
-**Binince:** Teleport engeli.
-
 ## Hipogrif
 
 ![Hipogrif](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FNbJqtZQq2fVjM2HJ8CgB%2Fbinek-hipogrif.png?alt=media)
@@ -190,7 +186,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 * Gryphon'un In Nox'undan etkilenmezsiniz.
 * **Alan büyüsü siler:** Hemen yanınızdaki (1 kare) Wall of Stone, Energy Field, Paralyze Field, Poison Field ve Fire Field'ları **2 saniyede bir** kaldırır ("Duvardan Etkilenmez").
-* Teleport engeli.
 
 ## Pixiu
 
@@ -199,8 +194,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 * **Komut:** `.binekbonus` ya da `.lamb`
 
 **Lamb Time** (5 dakikada bir): **5 kare** içindeki bütün oyuncuların (guild üyeleriniz dahil) ekranı **3 saniye** kararır ve hepsi biraz hasar alır.
-
-**Binince:** Teleport engeli.
 
 ## T-Rash
 
@@ -221,8 +214,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 **Mysterious Shield** (yaklaşık 7,5 dakikada bir): **4 saniye** boyunca dokunulmaz olursunuz.
 
-**Binince:** Teleport engeli.
-
 ## Fiura
 
 ![Fiura](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FkX8WWu1k09klEJBZhhs8%2Fbinek-fiura.png?alt=media)
@@ -230,8 +221,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 * **Komut:** `.binekbonus` ya da `.fiura`
 
 **Klon** (yaklaşık 7,5 dakikada bir): Yerinizde sizin görünüşünüzde, aynı kıyafetli bir **klon** belirir (7 saniye). Siz **5 saniye görünmez** ve **hızlı** olursunuz.
-
-**Binince:** Teleport engeli.
 
 ## Ferrin
 
@@ -244,8 +233,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 **Ferrin Healing** (`.ferrinheal`, 7,5 dakikada bir): Seçtiğiniz oyuncuya (kendiniz dahil) can basar.
 
-**Binince:** Teleport engeli.
-
 ## Percheron
 
 ![Percheron](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FKdznnwmSZJTqVsxJbtbA%2Fbinek-percheron.png?alt=media)
@@ -257,7 +244,6 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 **Binince:**
 
 * **Flamestrike, Energy Bolt ve Mind Blast** büyüleri size işlemez ("sahibini korur").
-* Teleport engeli.
 
 **Percheron Healing** (5 dakikada bir): Can basar, üzerinizdeki zehri ve kanamayı temizler. Canınız tamken kullanılamaz.
 
@@ -272,13 +258,11 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 **In Flam Power** (5 dakikada bir): **10 kare** içindeki bir oyuncuya Energy Bolt etkisi verir ve etrafında birkaç saniyelik bir **ateş çemberi** oluşturur. Hedef 2 dakika binek bonusu korumasına girer.
 
-**Binince:** Teleport engeli.
-
 ## Baihu
 
 ![Baihu](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FeSLjnva0yF3PWSkhHnTP%2Fbinek-baihu.png?alt=media)
 
-* **Nereden:** [Zindan Seviyesi](../pvm/zindan-seviyesi "relative-link"): seviye 30'da `.seviye` menüsünden 750.000 Zindan Puanı + 10.000 Lanetli Kemik + 100.000.000 gold karşılığında (her bedelde bir tane), ya da Despise, Deceit ve Destard bosslarından nadiren
+* **Nereden:** [Zindan Seviyesi](../pvm/zindan-seviyesi.md): seviye 30'da `.seviye` menüsünden 750.000 Zindan Puanı + 10.000 Lanetli Kemik + 100.000.000 gold karşılığında (her bedelde bir tane), ya da Despise, Deceit ve Destard bosslarından nadiren
 * **Komut:** `.binekbonus` ya da `.buzmizragi`
 
 Zindanların beyaz kaplanı. **Buz Mızrağı** (5 dakikada bir): **8 kare** içindeki, görüş alanınızdaki bir oyuncuya hasar verir; hedef **3 saniye** boyunca koşamaz, sadece yürüyebilir. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz. Hedef 2 dakika binek bonusu korumasına girer.
@@ -345,7 +329,8 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 
 **Binince:**
 
-* **Oyunculara teleport:** Teleport büyüsüyle oyuncuların üstüne ışınlanabilirsiniz (Manticore olmadan oyunculara teleport olunamaz). Her ışınlanmadan sonra **16 saniye**, elinizde Tessen de varsa **10 saniye** beklenir.
+* **Tessen ve Staff of Mage:** Bu iki mage silahının özellikleri (Rüzgâr Savuruşu, Koruma Delme, Mana Tasarrufu) sadece Manticore'a binmişken çalışır. Ayrıntılar [Büyüler](../karakter/buyuler.md) sayfasında.
+* **Teleport:** Hayvanlara ve bineklere Teleport büyüsüyle ışınlanabilirsiniz. Oyuncuların üstüne ışınlanılamaz.
 * Mana ve canınız düzenli olarak yenilenir (zehirliyken can dolmaz).
 
 ## Nightmare
@@ -374,13 +359,13 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 
 * **Nereden:** Binek Taşı, **50.000.000 gold**; Ender Hazine koruyucusu öldürülünce nadiren yabani çıkar (**Hazine** sayfası)
 
-**Binince:** Teleport engeli. `.binekbonus` yeteneği yoktur.
+`.binekbonus` yeteneği yoktur.
 
 ## Orn
 
 * **Nereden:** Random Egg
 
-**Binince:** Teleport engeli.
+**Binince:** Ek bir özelliği yoktur.
 
 ## Arctic Bear
 
