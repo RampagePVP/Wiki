@@ -77,4 +77,4 @@ Rampage PvP'de büyülerin çoğu klasik UO gibi çalışır ama PvP için önem
 
 * **Koruma Delme:** Elinde şarjlı Staff of Mage varken attığın **Flamestrike, Lightning ve Energy Bolt**, hedefin büyü korumasının (robe, binek, Warlock Robe koruması) bir kısmını deler. Koruma gerçekten delindiğinde 1 şarj gider.
 * **Mana Tasarrufu:** Elinde şarjlı Staff of Mage varken bütün büyülerin daha az mana harcar. Bu özellik şarj harcamaz.
-* Şarj bitince Staff of Mage silinmez ama özellikleri çalışmaz.
+* Şarj bitince Staff of Mage silinir.
