@@ -72,15 +72,11 @@ Daha önce küçülttüğünüz bir bineği tekrar çıkarıp küçültürseniz 
 
 ### Percheron için gereken ruhlar
 
-| Binek       | Adet | Binek       | Adet |
-| ----------- | ---- | ----------- | ---- |
-| Evil Wolf   | 2    | Beetle Wert | 15   |
-| Raptor      | 1    | Chimaira    | 2    |
-| Tartarus    | 15   | Wendigo     | 15   |
-| Silver Corn | 18   | Arctic Bear | 3    |
-| Numa        | 7    | Typhaon     | 2    |
-| Manticore   | 5    | Orn         | 5    |
-| Mustang     | 20   | Mid Ostard  | 20   |
+| Binek      | Adet | Binek       | Adet |
+| ---------- | ---- | ----------- | ---- |
+| Evil Wolf  | 2    | Raptor      | 1    |
+| Silvercorn | 18   | Arctic Bear | 3    |
+| Manticore  | 5    |             |      |
 
 Bütün ruhlar tamamlanınca Ruh Menüsü'ndeki **Percheron** butonuna basın (sadece safe alanda). Ruhlar belgeden düşer, Percheron size verilir ve bütün sunucuya duyurulur.
 

@@ -15,7 +15,6 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 | Bucephalus      | Hücum (+ Sarsılmaz, Demir Zırh)        | 5 dk     |
 | Baihu           | Buz Mızrağı (+ vuruşu stamina düşürür) | 5 dk     |
 | Arion           | Can Nefesi                             | 5 dk     |
-| Numa            | Arınma (+ Mana Yakma)                  | 5 dk     |
 | Simurg          | Savaş Borusu                           | 5 dk     |
 | Huma            | Koruyucu Aura                          | 5 dk     |
 | Nemea           | Parçalayan Pençe (+ Avcı İçgüdüsü)     | 5 dk     |
@@ -31,7 +30,6 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 | Ferrin          | Absorb the Energy + `.ferrinheal`      | 7,5 dk   |
 | Percheron       | Percheron Healing (+ büyü bağışıklığı) | 5 dk     |
 | Ordeal          | In Flam Power                          | 5 dk     |
-| Typhaon         | Vas An Ort                             | 3 dk     |
 
 ### Kendi komutu olan binekler
 
@@ -44,17 +42,14 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 
 ### Sadece binince bonus veren binekler
 
-| Binek                         | Bonus                                                                                                               |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Manticore                     | Sadece pure mage biner; Tessen ve Staff of Mage özelliklerini açar, hayvan ve bineklere teleport, mana/can yenileme |
-| Nightmare                     | Canınız azalınca otomatik can basar                                                                                 |
-| Indra                         | Sınıf tılsımının can doldurması iki katı                                                                            |
-| Arctic Bear                   | Fireball büyünüz güçlenir                                                                                           |
-| Glacier Steed                 | Paralyze Field ve ağdan etkilenmez                                                                                  |
-| Beetle Wert                   | Düzenli olarak ağ bırakır                                                                                           |
-| Arcane Ostard / Horse / Llama | Warrior'ı zehirden korur                                                                                            |
-| Bloodwing                     | Kan Emme, ölümcül darbe koruması                                                                                    |
-| Evil Wolf / Evil Horse        | Vurduğunuz hasardan can çalar                                                                                       |
+| Binek                  | Bonus                                                                                                               |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Manticore              | Sadece pure mage biner; Tessen ve Staff of Mage özelliklerini açar, hayvan ve bineklere teleport, mana/can yenileme |
+| Nightmare              | Canınız azalınca otomatik can basar                                                                                 |
+| Arctic Bear            | Fireball büyünüz güçlenir                                                                                           |
+| Glacier Steed          | Paralyze Field ve ağdan etkilenmez                                                                                  |
+| Bloodwing              | Kan Emme, ölümcül darbe koruması                                                                                    |
+| Evil Wolf / Evil Horse | Vurduğunuz hasardan can çalar                                                                                       |
 
 Ghost Ostard için **Binek Taşı ve Yumurtalar** sayfasına bakın.
 
@@ -68,7 +63,7 @@ Ghost Ostard için **Binek Taşı ve Yumurtalar** sayfasına bakın.
 
 ### Bineklerin kendini iyileştirmesi
 
-Birçok binek (Bucephalus, Bloodwing, Baihu, Arion, Armored Steed, Grayer, Gryphon, Hipogrif, Pixiu, T-Rash, Mysterious Horn, Fiura, Ferrin, Percheron, Ordeal, Fire Steed, Silver Steed, Silvercorn, Numa, Indra, Evil Wolf, Evil Horse) savaşırken canı çok azalınca kendini bir miktar iyileştirir ve üzerindeki zehri temizler. Bu, bir bineğin ömrü boyunca **en fazla 3 kez** olur (figüre çevirmek hakkı sıfırlamaz).
+Birçok binek (Bucephalus, Bloodwing, Baihu, Arion, Armored Steed, Grayer, Gryphon, Hipogrif, Pixiu, T-Rash, Mysterious Horn, Fiura, Ferrin, Percheron, Ordeal, Fire Steed, Silver Steed, Silvercorn, Evil Wolf, Evil Horse) savaşırken canı çok azalınca kendini bir miktar iyileştirir ve üzerindeki zehri temizler. Bu, bir bineğin ömrü boyunca **en fazla 3 kez** olur (figüre çevirmek hakkı sıfırlamaz).
 
 Bucephalus, Grayer, Bloodwing ve Percheron vuruş yediklerinde zehri her zaman temizler, bu 3 hakkı harcamaz.
 
@@ -238,7 +233,7 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 ![Percheron](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FKdznnwmSZJTqVsxJbtbA%2Fbinek-percheron.png?alt=media)
 
 * **Nereden:** **Ruh Belgesi** ile ruh toplayarak. Belge Genel Satıcı'dan **50.000 gold**. Ayrıntılar **Binek Taşı ve Yumurtalar** sayfasında.
-* **Gereken ruhlar:** 2 Evil Wolf, 1 Raptor, 15 Tartarus, 18 Silvercorn, 7 Numa, 5 Manticore, 20 Mustang, 15 Beetle Wert, 2 Chimaira, 15 Wendigo, 3 Arctic Bear, 2 Typhaon, 5 Orn, 20 Mid Ostard
+* **Gereken ruhlar:** 2 Evil Wolf, 1 Raptor, 18 Silvercorn, 5 Manticore, 3 Arctic Bear
 * **Komut:** `.binekbonus` ya da `.percheron`
 
 **Binince:**
@@ -262,21 +257,12 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 ![Baihu](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FeSLjnva0yF3PWSkhHnTP%2Fbinek-baihu.png?alt=media)
 
-* **Nereden:** [Zindan Seviyesi](../pvm/zindan-seviyesi "relative-link"): seviye 30'da `.seviye` menüsünden 750.000 Zindan Puanı + 10.000 Lanetli Kemik + 100.000.000 gold karşılığında (her bedelde bir tane), ya da Despise, Deceit ve Destard bosslarından nadiren
+* **Nereden:** [Zindan Seviyesi](../pvm/zindan-seviyesi.md): seviye 30'da `.seviye` menüsünden 750.000 Zindan Puanı + 10.000 Lanetli Kemik + 100.000.000 gold karşılığında (her bedelde bir tane), ya da Despise, Deceit ve Destard bosslarından nadiren
 * **Komut:** `.binekbonus` ya da `.buzmizragi`
 
 Zindanların beyaz kaplanı. **Buz Mızrağı** (5 dakikada bir): **8 kare** içindeki, görüş alanınızdaki bir oyuncuya hasar verir; hedef **3 saniye** boyunca koşamaz, sadece yürüyebilir. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz. Hedef 2 dakika binek bonusu korumasına girer.
 
 **Baihu'nun kendisi:** Vuruşları ara sıra **Buz Pençesi** ile ek hasar verir ve rakibin staminasını düşürür.
-
-## Typhaon
-
-![Typhaon](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FDMzGAtvdQ6YcCXUCfhew%2Fbinek-typhaon.png?alt=media)
-
-* **Nereden:** Random Egg
-* **Komut:** `.binekbonus` ya da `.typhaon`
-
-**Vas An Ort** (3 dakikada bir): Mass Dispel büyüsünü beklemeden ve mana harcamadan atar.
 
 ## Fire Steed
 
@@ -329,7 +315,7 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 
 **Binince:**
 
-* **Tessen ve Staff of Mage:** Bu iki mage silahının özellikleri (Rüzgâr Savuruşu, Koruma Delme, Mana Tasarrufu) sadece Manticore'a binmişken çalışır. Ayrıntılar [Büyüler](../karakter/buyuler "relative-link") sayfasında.
+* **Tessen ve Staff of Mage:** Bu iki mage silahının özellikleri (Rüzgâr Savuruşu, Koruma Delme, Mana Tasarrufu) sadece Manticore'a binmişken çalışır. Ayrıntılar [Büyüler](../karakter/buyuler.md) sayfasında.
 * **Teleport:** Hayvanlara ve bineklere Teleport büyüsüyle ışınlanabilirsiniz. Oyuncuların üstüne ışınlanılamaz.
 * Mana ve canınız düzenli olarak yenilenir (zehirliyken can dolmaz).
 
@@ -341,23 +327,6 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 
 **Nightmare Heal** (binince, otomatik): Vuruş yiyip canınız azalınca otomatik can basar. **5 dakikada bir** çalışır; zehirliyken çalışmaz (zehir geçince dener). `.nightheal` özelliği hatırlatır.
 
-## Numa
-
-* **Nereden:** Random Egg, Soul Egg
-* **Komut:** `.binekbonus` ya da `.numaarinma`
-
-**Mana Yakma** (binince, otomatik): Numa'nın üstündeyken vuruşlarınız (yakın dövüş ve ok) zaman zaman rakibin manasını yakar ("Mana Yakma"). Safe alanda çalışmaz.
-
-**Arınma** (5 dakikada bir): Üzerinizdeki **Curse, Clumsy, Weaken ve Feeblemind** etkilerini siler, statlarınız geri gelir. Üzerinizde bunlardan hiçbiri yoksa kullanılmaz (bekleme harcanmaz). Safe alanda kullanılamaz.
-
-Numa artık büyülere bağışıklık vermez.
-
-## Indra
-
-* **Nereden:** Soul Egg
-
-**Binince:** Sınıf tılsımın (Talisman of Mage / Warlock / Warrior) can kayıplarını iki kat hızlı doldurur.
-
 ## Primal Raptor
 
 ![Primal Raptor](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FREpHh5HDZnneacpwXGSi%2Fbinek-primal-raptor.png?alt=media)
@@ -365,12 +334,6 @@ Numa artık büyülere bağışıklık vermez.
 * **Nereden:** Binek Taşı, **50.000.000 gold**; Ender Hazine koruyucusu öldürülünce nadiren yabani çıkar (**Hazine** sayfası)
 
 `.binekbonus` yeteneği yoktur.
-
-## Orn
-
-* **Nereden:** Random Egg
-
-**Binince:** Ek bir özelliği yoktur.
 
 ## Arctic Bear
 
@@ -390,20 +353,6 @@ Vurduğu oyuncuyu zaman zaman bineğinden düşürür.
 
 **Binince:** Paralyze Field size işlemez, örümcek ağlarına (web) takılmazsınız.
 
-## Beetle Wert
-
-![Beetle Wert](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2Ft2j5HTqASmpxeixAUhCw%2Fbinek-beetle-wert.png?alt=media)
-
-* **Nereden:** Random Egg
-
-**Binince:** **45 saniyede bir** altınıza 2-3 saniyelik bir **ağ** bırakır (safe alanda bırakmaz). Ağa basan oyuncular takılır; Beetle ve Glacier Steed binicileri takılmaz.
-
-## Arcane Ostard, Arcane Horse, Arcane Llama
-
-* **Nereden:** Arcane Ostard: Binek Taşı **5.000.000 gold**. Üçü de: Random Egg, Olgun Ostard Egg
-
-**Binince (sadece warrior'lar):** Magery 20 ve altı, Meditation 8 altı, Evaluating Intelligence 15 altı, Parrying ve Tactics 98 üstü olan oyuncuyu Poison büyüsü ve Poison Field'dan belli bir ihtimalle korur.
-
 ## Evil Wolf ve Evil Horse
 
 ![Evil Wolf](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FWLaST2ZIoGui1rioR20T%2Fbinek-evil-wolf.png?alt=media) ![Evil Horse](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FyYEpRCTotJrIonwy527T%2Fbinek-evil-horse.png?alt=media)
@@ -418,16 +367,8 @@ Vurduğu oyuncuyu zaman zaman bineğinden düşürür.
 
 Bu bineklerin binene verdiği bir bonus ya da `.binekbonus` yeteneği yoktur.
 
-| Binek           | Nereden                                           |
-| --------------- | ------------------------------------------------- |
-| Raptor          | Binek Taşı 30M, random spawn                      |
-| Cu Sidhe (Wolf) | Binek Taşı 500K, yumurtalar, hazine               |
-| Kii Rin         | Binek Taşı 1M, yumurtalar, hazine                 |
-| N-Mandre        | Binek Taşı 800K, random spawn, Random Egg, hazine |
-| Tartarus        | Random Egg                                        |
-| Chimaira        | Random Egg                                        |
-| Wendigo         | Random Egg                                        |
-| Frenzied Ostard | Random Egg                                        |
-| Mid Ostard      | Random Egg, Animal Book                           |
-| Shire           | Random Egg, Olgun Ostard Egg, Animal Book, hazine |
-| Mustang         | Random Egg, Animal Book, hazine                   |
+| Binek           | Nereden                             |
+| --------------- | ----------------------------------- |
+| Raptor          | Binek Taşı 30M, random spawn        |
+| Cu Sidhe (Wolf) | Binek Taşı 500K, yumurtalar, hazine |
+| Frenzied Ostard | Random Egg                          |

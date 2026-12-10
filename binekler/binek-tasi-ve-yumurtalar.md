@@ -10,9 +10,6 @@ Safe alandaki **Binek Stone**'a çift tıklayınca **Rampage - Binek Menü** aç
 | --------------- | ---------- | --------------------- |
 | Animal Book     | 3.000.000  | 5                     |
 | Cu Sidhe (Wolf) | 500.000    | 1                     |
-| N-Mandre        | 800.000    | 2                     |
-| Kii Rin         | 1.000.000  | 2                     |
-| Arcane Ostard   | 5.000.000  | 3                     |
 | Unicorn         | 15.000.000 | 1                     |
 | Raptor          | 30.000.000 | 1                     |
 | Primal Raptor   | 50.000.000 | 1                     |
@@ -23,17 +20,17 @@ Safe alandaki **Binek Stone**'a çift tıklayınca **Rampage - Binek Menü** aç
 
 ### Animal Book
 
-Animal Book ile şu 6 binekten birini seçip çıkarırsınız: **Silvercorn, Fire Steed, Silver Steed, Mid Ostard, Mustang, Shire**. Kitaba **safe alanda** çift tıklayın, açılan sayfalardan bineği seçip "Çıkart"a basın. Kitap harcanır.
+Animal Book ile şu 3 binekten birini seçip çıkarırsınız: **Silvercorn, Fire Steed, Silver Steed**. Kitaba **safe alanda** çift tıklayın, açılan sayfalardan bineği seçip "Çıkart"a basın. Kitap harcanır.
 
 Etrafınızda (20 kare) size ait 3'ten fazla canlı varsa kullanılamaz.
 
 ## Yumurtalar
 
-Bütün binek yumurtaları **çantanızda** ve **safe alanda** açılır. Yumurtadan çıkan binek yanınızda size ait olarak belirir. İki yumurta açma arasında birkaç saniye beklenir. Random Egg, Olgun Ostard Egg ve Soul Egg için etrafınızda (25 kare) size ait **en fazla 2** canlı olmalıdır (3. canlı yumurtadan çıkar).
+Bütün binek yumurtaları **çantanızda** ve **safe alanda** açılır. Yumurtadan çıkan binek yanınızda size ait olarak belirir. İki yumurta açma arasında birkaç saniye beklenir. Random Egg ve Olgun Ostard Egg için etrafınızda (25 kare) size ait **en fazla 2** canlı olmalıdır (3. canlı yumurtadan çıkar).
 
 ### Random Egg
 
-Şu bineklerden biri çıkar: Orn, Manticore, Chimaira, Beetle Wert, Cu Sidhe (Wolf), Typhaon, Wendigo, Silver Steed, Kii Rin, Silvercorn, Fire Steed, N-Mandre, Mustang, Frenzied Ostard, Mid Ostard, Shire, Arcane Ostard, Arcane Horse, Arcane Llama, Numa, Tartarus ve **Lamassu**. Lamassu diğerlerinden daha nadir çıkar.
+Şu bineklerden biri çıkar: Manticore, Cu Sidhe (Wolf), Silver Steed, Silvercorn, Fire Steed, Frenzied Ostard ve **Lamassu**. Lamassu diğerlerinden daha nadir çıkar.
 
 Random Egg'den nadiren **market binekleri** de çıkabilir.
 
@@ -41,11 +38,10 @@ Random Egg'den nadiren **market binekleri** de çıkabilir.
 
 ### Diğer yumurtalar
 
-| Yumurta                        | Çıkan binekler                                                      | Nereden                  |
-| ------------------------------ | ------------------------------------------------------------------- | ------------------------ |
-| **Olgun Ostard Egg** ("Olgun") | Cu Sidhe, Shire, Arcane Ostard, Arcane Horse, Arcane Llama, Kii Rin | Etkinlik ödülleri        |
-| **Soul Egg**                   | Indra ya da Numa                                                    | Kar etkinliği ödülleri   |
-| **Mother Ostard Egg**          | Nightmare                                                           | Yeni Yıl etkinliği ödülü |
+| Yumurta                        | Çıkan binekler  | Nereden                  |
+| ------------------------------ | --------------- | ------------------------ |
+| **Olgun Ostard Egg** ("Olgun") | Cu Sidhe (Wolf) | Etkinlik ödülleri        |
+| **Mother Ostard Egg**          | Nightmare       | Yeni Yıl etkinliği ödülü |
 
 ## Binek Eritme Taşı
 
@@ -87,15 +83,11 @@ Bineklerin "ruhlarını" toplayarak **Percheron** elde edersiniz.
 
 Gereken ruhlar:
 
-| Binek       | Adet | Binek      | Adet |
-| ----------- | ---- | ---------- | ---- |
-| Evil Wolf   | 2    | Raptor     | 1    |
-| Chimaira    | 2    | Orn        | 5    |
-| Typhaon     | 2    | Manticore  | 5    |
-| Arctic Bear | 3    | Numa       | 7    |
-| Tartarus    | 15   | Silvercorn | 18   |
-| Beetle Wert | 15   | Mustang    | 20   |
-| Wendigo     | 15   | Mid Ostard | 20   |
+| Binek       | Adet | Binek     | Adet |
+| ----------- | ---- | --------- | ---- |
+| Evil Wolf   | 2    | Raptor    | 1    |
+| Arctic Bear | 3    | Manticore | 5    |
+| Silvercorn  | 18   |           |      |
 
 Fazla toplanan ruhlar belgede kalır, sonraki Percheron için sayılır.
 

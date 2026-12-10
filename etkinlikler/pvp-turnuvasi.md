@@ -76,7 +76,7 @@ Her maç başında verilen potion çantasından önce **çantanızdaki bütün p
 
 * 1 Banka Checki (**10.000.000 gold**)
 * **3 Random Egg**
-* 1 Olgun Ostard Egg (açınca Frenzied Ostard ya da Mid Ostard çıkar)
+* 1 Olgun Ostard Egg (açınca Frenzied Ostard çıkar)
 * 1 Advanced Golem figürü
 * 1 **1vs1 Pvp Ödülü** robe (**24 saat** sonra, yani bir sonraki turnuvaya kadar durur, sonra kendiliğinden silinir)
 

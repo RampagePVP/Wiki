@@ -55,7 +55,6 @@ Random spawn binekleri evcilleştirildiğinde **taming puanı** verir. Puanlar h
 | ------------------------------------ | ---------------- | ----------------------- |
 | Silvercorn, Silver Steed, Fire Steed | +4               | +4                      |
 | Unicorn                              | +4               | +2                      |
-| N-Mandre                             | +1               | +2                      |
 | Raptor                               | +4               | +4                      |
 | T-Rash, Simurg, Huma (nadir spawn)   | —                | +4                      |
 
@@ -67,11 +66,11 @@ Ayrıca evcilleştirdiğiniz her random spawn bineği size **+1 random spawn pua
 
 Hazine haritasıyla çıkarılan hazinenin bekçisi öldürülünce, bulunduğu yerde **5 dakika** boyunca evcilleştirilebilir binekler çıkar:
 
-| Hazine                   | Çıkabilen binekler                                                              |
-| ------------------------ | ------------------------------------------------------------------------------- |
-| Normal ve Değerli hazine | Cu Sidhe (Wolf), Shire, N-Mandre, Arcane Ostard, Arcane Horse, Kii Rin, Mustang |
-| Ender Hazine             | Aynı binekler; nadiren **Primal Raptor**, **Lamassu** ya da **T-Rash**          |
-| Özel görev hazinesi      | Evil Wolf ya da Evil Horse                                                      |
+| Hazine                   | Çıkabilen binekler                                                       |
+| ------------------------ | ------------------------------------------------------------------------ |
+| Normal ve Değerli hazine | Cu Sidhe (Wolf)                                                          |
+| Ender Hazine             | Cu Sidhe (Wolf); nadiren **Primal Raptor**, **Lamassu** ya da **T-Rash** |
+| Özel görev hazinesi      | Evil Wolf ya da Evil Horse                                               |
 
 T-Rash sadece Master Taming Staff ile evcilleştirilir; Primal Raptor ve Lamassu normal Taming Staff ile de olur.
 

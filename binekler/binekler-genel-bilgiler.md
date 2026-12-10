@@ -6,8 +6,8 @@ Rampage PvP'de binekler sadece ulaşım aracı değildir. Birçoğu binene özel
 
 | Yol                          | Neler çıkar                                                                                       | Ayrıntı                                                                 |
 | ---------------------------- | ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Binek Taşı (gold)            | Cu Sidhe, Primal Raptor, N-Mandre, Ferrin, Kii Rin, Unicorn, Raptor, Arcane Ostard, Animal Book   | **Binek Taşı ve Yumurtalar** sayfası                                    |
-| Yumurtalar                   | Random Egg, Olgun Ostard Egg, Soul Egg, Mother Ostard Egg                                         | **Binek Taşı ve Yumurtalar** sayfası                                    |
+| Binek Taşı (gold)            | Cu Sidhe, Primal Raptor, Ferrin, Unicorn, Raptor, Animal Book                                     | **Binek Taşı ve Yumurtalar** sayfası                                    |
+| Yumurtalar                   | Random Egg, Olgun Ostard Egg, Mother Ostard Egg                                                   | **Binek Taşı ve Yumurtalar** sayfası                                    |
 | Evcilleştirme                | Random spawn binekleri, hazine bekçisinden çıkan binekler, Ghost Ostard                           | **Taming (Evcilleştirme)** ve **Random Spawn Binekleri** sayfaları      |
 | Ruh Belgesi                  | Percheron                                                                                         | **Binek Taşı ve Yumurtalar** sayfası                                    |
 | Koleksiyonlar ve etkinlikler | Armored Steed (Storm Puzzle), Ordeal (Ordeal Puzzle), Glacier Steed (balık etkinliği), yumurtalar | **Solo Dungeon ve Puzzle Koleksiyonları** sayfası ve etkinlik sayfaları |
@@ -132,3 +132,17 @@ Bineğe çok sayıda STR ya da DEX belgesi basılmışsa, binek öldüğünde ba
 Binilmemiş bir binek savaşırken oyunculara verdiği hasar, **bineğin STR'sine** ve **oyuncunun armoruna** göre belirlenir: güçlü binekler daha sert vurur, armoru yüksek oyuncular daha az hasar alır. Birçok bineğin ayrıca kendi vuruş özelliği (zehir, kanama, ek hasar, attan düşürme vb.) vardır; `.bb` menüsünde yazar.
 
 **Animal Shield / Belt of Defence** özelliği olan eşyalar, binek vuruşlarını belli bir ihtimalle tamamen engeller.
+
+## Kaldırılan binekler
+
+10 Aralık 2026'da şu binekler oyundan kaldırıldı: N-Mandre, Arcane Ostard, Arcane Horse, Arcane Llama, Kii Rin, Shire, Mustang, Chimaira, Tartarus, Typhaon, Wendigo, Mid Ostard, Indra, Numa, Beetle Wert ve Orn.
+
+Elinizdekiler oyuna girdiğinizde kendiliğinden toplanır; çantanız, bankanız ve eşya deponuz taranır:
+
+* Sıradan figürler için, figür başına **Binek Bileti** çantanıza konur. Biletlerle **Binek Eritme Taşı**'ndan Random Egg alınır (**Binek Taşı ve Yumurtalar** sayfası).
+* **3000 STR ya da 1750 DEX** ve üstü figürler, Koruyucu Melek'li figürler, o an bindiğiniz binek ve dışarıda duran binekleriniz için **Binek Değişim Belgesi** verilir. Belge figürün durduğu yere, yoksa bankanıza konur.
+* Evinizde ya da başka bir yerde kalmış figürü çantanıza alıp çift tıklarsanız o da aynı şekilde değiştirilir.
+
+### Binek Değişim Belgesi
+
+Belge çantanızda ya da bankanızdayken çift tıklayın. Açılan menüden **Manticore, Cu Sidhe (Wolf), Silver Steed, Silvercorn, Fire Steed** ya da **Frenzied Ostard** seçip onaylayın. Yeni binek figür olarak gelir ve eski bineğinizin STR, DEX ve zırhını aynen taşır. Seçim geri alınamaz. Belge başka oyunculara verilebilir.

@@ -14,14 +14,13 @@ Random spawn, dünya haritasında rastgele bir yerde beliren güçlü bir vahşi
 
 ## Çıkan binekler
 
-Her seferinde aşağıdaki 6 binekten biri eşit şansla çıkar. Random spawn binekleri, aynı türün normal halinden daha güçlü statlarla gelir.
+Her seferinde aşağıdaki 5 binekten biri eşit şansla çıkar. Random spawn binekleri, aynı türün normal halinden daha güçlü statlarla gelir.
 
 | Binek        | Geliştirilebilir mi? |
 | ------------ | -------------------- |
 | Silvercorn   | Evet                 |
 | Silver Steed | Evet                 |
 | Fire Steed   | Evet                 |
-| N-Mandre     | Evet                 |
 | Unicorn      | Hayır                |
 | Raptor       | Evet                 |
 

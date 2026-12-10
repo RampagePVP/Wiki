@@ -112,8 +112,6 @@ Bazı bineklerin `.binekbonus` yeteneği kendi adıyla da çağrılabilir:
 | Ma'at                 | `.maat`            |
 | Silver Steed          | `.steedlight`      |
 | Fire Steed            | `.steedfire`       |
-| Chimaira              | `.chimaira`        |
-| Typhaon               | `.typhaon`         |
 | Frozier               | `.frozier`         |
 | Ordeal                | `.ordeal`          |
 | Grayer                | `.kankokusu`       |
@@ -124,7 +122,6 @@ Bazı bineklerin `.binekbonus` yeteneği kendi adıyla da çağrılabilir:
 | Bucephalus            | `.hucum`           |
 | Baihu                 | `.buzmizragi`      |
 | Arion                 | `.cannefesi`       |
-| Numa                  | `.numaarinma`      |
 
 Bineklerin yetenekleri ve bekleme süreleri **Özel Binekler** sayfasında anlatılmıştır.
 
