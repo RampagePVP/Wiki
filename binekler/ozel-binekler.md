@@ -203,7 +203,7 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 ## Mysterious Horn
 
-![Mysterious Horn](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2F8KBuRfWUusrDfZdPcps0%2Fbinek-mysterious-horn.png?alt=media)
+![Mysterious Horn](../.gitbook/assets/binek-mysterious-horn-1079.png)
 
 * **Komut:** `.binekbonus` ya da `.horn`
 
