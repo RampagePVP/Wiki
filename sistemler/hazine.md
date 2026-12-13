@@ -88,7 +88,7 @@ Her kasadan bazı eşyalar her zaman çıkar, bazıları ise şansa bağlıdır.
 
 ### Ender Hazine
 
-* **Her zaman:** Değerli Hazine Sandığı, Armor Helm Upgrade Scroll, Random Egg, +15 silah çantası, Upgrade Scroll (+15), Solo Dungeon Key, Advanced Golem figürü, Puzzle Parça Çantası, Mage Scroll (Arch), gold çeki, Deed of Storm, Binek Res Scroll, Magic Log, Str / Dex / Binek Armor belgeleri.
+* **Her zaman:** Değerli Hazine Sandığı, Random Egg, +15 silah çantası, Upgrade Scroll (+15), Solo Dungeon Key, Advanced Golem figürü, Puzzle Parça Çantası, Mage Scroll (Arch), gold çeki, Deed of Storm, Binek Res Scroll, Magic Log, Str / Dex / Binek Armor belgeleri.
 * **Şansa bağlı:** fazladan Random Egg, Ranger ve Godness set parçası, Critical Stone, Stat Full belgesi.
 
 ## Hazine yükseltme (Haydut)

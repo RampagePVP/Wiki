@@ -1,6 +1,6 @@
 # Upgrade
 
-Silahlarını, mage robelerini, helm ve kalkanlarını geliştirebilir; eski eşyaları eritip Magic Log kazanabilirsin. Bu sayfada bütün geliştirme yolları var.
+Silahlarını, mage robelerini ve kalkanlarını geliştirebilir; eski eşyaları eritip Magic Log kazanabilirsin. Bu sayfada bütün geliştirme yolları var.
 
 ## Genel kurallar
 
@@ -32,25 +32,9 @@ High Mage Robe, mage scroll'uyla Arch Mage Robe'a geliştirilir. Arch Mage Robe,
 
 Arch Mage Robe'u giymek için **Evaluating Intelligence 100** gerekir.
 
-## Armorer Helm absorb
+## Armorer Helm absorb (kaldırıldı)
 
-Armorer Helm's'e ve zanaatta üretilen Shadow Hood ile Kasa'ya (warlock ve mage kaskları) bonus absorb şarjı eklenir. Üç absorb için tek scroll kullanılır: **Armor Helm Upgrade Scroll**.
-
-1. Scroll'a çift tıkla.
-2. Açılan pencereden eklenecek absorbu seç.
-3. Kaskına tıkla.
-
-| Seçenek         | Etkisi                             |
-| --------------- | ---------------------------------- |
-| Bleed Absorb    | Sana çıkan Bleeding'i bir kez emer |
-| Parablow Absorb | Sana çıkan Parablow'u bir kez emer |
-| Dismount Absorb | Sana çıkan Dismount'u bir kez emer |
-
-* Her şarj **1** scroll harcar; kask en fazla **5** şarj alır. Boş kaska **5** scroll ile **5** şarj eklenir.
-* Çantanda daha az scroll varsa o kadar şarj eklenir. Kaskta şarj varsa sadece eksik kalan kadar scroll gider.
-* Bir helme sadece **bir tür** absorb eklenebilir.
-* Kalan şarj helme tıklayınca görünür.
-* Elinde eski absorb scroll'ları (Bleed, Parablow, Dismount) varsa çift tıkla: aynı adette Armor Helm Upgrade Scroll'a çevrilir. Depodakiler `.depo` açılınca kendiliğinden çevrilir.
+Kasklara Bleed, Parablow ve Dismount absorb şarjı ekleme oyundan kaldırıldı. Kasklardaki eski absorb şarjları silindi; kaskların kendisi duruyor. **Armor Helm Upgrade Scroll** ve eski absorb scroll'ları artık hiçbir yerden çıkmaz; elinde kalanlar çift tıklanınca silinir.
 
 ## Kalkan bonusu (Shield Bonus Book)
 
@@ -60,12 +44,12 @@ Guild eşyası **Shield Bonus Book** ile Order ya da Chaos Shield'a 24 saatlik b
 * Kalkanda başka bonus olmamalı. 24 saat dolunca bonus kalkar ("Kalkanın özelliği bitmiştir").
 * Order Shield'ı sadece Order, Chaos Shield'ı sadece Chaos taraflı guild üyeleri kullanabilir.
 
-| Bonus                | Etkisi                                    |
-| -------------------- | ----------------------------------------- |
-| Bleeding Block       | Bleeding'den etkilenmezsin                |
-| Paradarbe Block      | Parablow'dan etkilenmezsin                |
-| Critical Darbe Block | Critical Shoot'tan etkilenmezsin          |
-| Binek Defence        | Binek saldırılarının bir kısmı engellenir |
+| Bonus                | Etkisi                                                                             |
+| -------------------- | ---------------------------------------------------------------------------------- |
+| Bleeding Block       | Bleeding'den etkilenmezsin                                                         |
+| Paradarbe Block      | Parablow'dan etkilenmezsin                                                         |
+| Critical Darbe Block | Critical Shoot'tan ve Critical Stone'lu silahların kritik vuruşundan etkilenmezsin |
+| Binek Defence        | Binek saldırılarının bir kısmı engellenir                                          |
 
 ## Robe şarjları
 

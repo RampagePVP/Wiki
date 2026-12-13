@@ -57,6 +57,7 @@ Her maç başında verilen potion çantasından önce **çantanızdaki bütün p
 ## Turnuva kuralları
 
 * Silahınızdaki poison, silahı giydiğiniz anda silinir. Zehirli silah kullanılamaz.
+* **Poison Bow** turnuvada kullanılamaz: kayıtta bankanıza konur, turnuva boyunca kuşanılamaz, yerden ya da çantadan alınamaz.
 * Loot yasaktır; rakibin cesedi açılamaz. Yere atılan eşya silinir.
 * Animal deed, golem, runebook ve figür kullanılamaz.
 * Yasak büyüler: Recall, Mark, Gate Travel, Wall of Stone, Fire Field, Poison Field, Energy Field, Paralyze, Invisibility, Explosion, Chain Lightning, Earthquake, Mass Dispel, Summon, Energy Vortex, Daemon ve bütün elementaller.

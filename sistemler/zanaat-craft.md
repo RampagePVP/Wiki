@@ -1,12 +1,12 @@
 # Zanaat (Craft)
 
-Maden, balık, PvP ve zindanlardan topladığınız malzemelerle safe alandaki **Zanaat Atölyesi**'nde kask, ev dekoru, trofe, kozmetik giysi, gala kıyafeti ve sarf eşyası üretebilirsiniz. Golemlerinizi birleştirip **Steel Golem** de yapabilirsiniz. Shadow Hood, Kasa ve Steel Golem dışındaki zanaat ürünleri savaşta güç vermez; çoğu evinizi süslemek ve gösteriş içindir.
+Maden, balık, PvP ve zindanlardan topladığınız malzemelerle safe alandaki **Zanaatkâr**'da kask, ev dekoru, trofe, kozmetik giysi, gala kıyafeti ve sarf eşyası üretebilirsiniz. Golemlerinizi birleştirip **Steel Golem** de yapabilirsiniz. Shadow Hood, Kasa ve Steel Golem dışındaki zanaat ürünleri savaşta güç vermez; çoğu evinizi süslemek ve gösteriş içindir.
 
-## Zanaat Atölyesi
+## Zanaatkâr
 
-* **Zanaat Atölyesi**, safe alanın güneybatısındaki gölün doğu kıyısındadır: taş zeminli bir atölye; demirci ocağı, örs, dokuma tezgâhı, çıkrık ve marangoz tezgâhı. Antrenman alanı (mankenler, okçuluk hedefleri) atölyenin hemen güneyindedir.
-* Atölyedeki parçaların (zemin hariç) herhangi birine en fazla **3 kare** yakından çift tıklayınca zanaat menüsü açılır. Bu parçalara **Zanaat Tezgahı** denir.
-* Atölye sadece safe alanda ve canlıyken kullanılır.
+* **Zanaatkâr**, safe alanda duran, önlüklü ve elinde demirci çekici olan bir NPC'dir. Tıklayınca adının üstünde "(Zanaat)" yazar.
+* Zanaatkâr'a en fazla **3 kare** yakından çift tıklayınca zanaat menüsü açılır.
+* Sadece safe alanda ve canlıyken kullanılır.
 
 | Bölge | İçerik                                                                                                        |
 | ----- | ------------------------------------------------------------------------------------------------------------- |
@@ -18,7 +18,7 @@ Yeten malzeme ve gold **yeşil**, eksik olan **kırmızı** yazar.
 ## Nasıl üretilir?
 
 1. Gereken malzemeleri **çantanıza** alın. Bankadaki ya da depodaki malzemeler sayılmaz.
-2. Atölyedeki bir tezgaha çift tıklayın, soldan kategoriyi seçin ve ürünün altındaki **Üret** butonuna basın.
+2. Zanaatkâr'a çift tıklayın, soldan kategoriyi seçin ve ürünün altındaki **Üret** butonuna basın.
 3. Malzemeler çantanızdan, gold bankanızdaki **kumbaradan** düşülür. Ürün çantanıza gelir.
 
 * Üretim her zaman başarılı olur.
@@ -70,7 +70,7 @@ Kemik ve trofe malzemesi yaratığı **sizin** öldürmenize bağlıdır. Petini
 
 * Sadece **Mage ve Warlock** giyebilir (Magery 99.1 üstü).
 * Armorer Helm's gibi birer kasktır ve **Armorer Helm's'ten daha fazla zırh** verir. Kask katında oldukları için birbirleriyle ya da Armorer Helm's ile birlikte giyilemezler.
-* Armor Helm Upgrade Scroll ile absorb şarjı (Bleed, Parablow, Dismount) Shadow Hood ve Kasa'ya da eklenebilir; kurallar aynıdır (**Upgrade** sayfası). Kalan şarj ve hasar durumu kaska tıklayınca görünür.
+* Kasklara absorb şarjı ekleme oyundan kaldırıldı. Hasar durumu kaska tıklayınca görünür.
 * Depoya konabilir; imzası ve rengi korunur.
 
 ### Dekor

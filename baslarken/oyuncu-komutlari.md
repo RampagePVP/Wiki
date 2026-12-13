@@ -3,7 +3,7 @@
 Rampage PvP'de oyuncuların kullanabildiği bütün nokta (`.`) komutları aşağıda konularına göre listelenmiştir. Komutlar sohbet satırına yazılır, örneğin `.online`. Aynı işi yapan komutlar aynı satırda gösterilmiştir.
 
 {% hint style="info" %}
-Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** düğmesi de kısa bir komut listesi gösterir.
+Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** düğmesi **Oyun Menüsü**'nü açar: komutlar 8 sekmede (PvP, Savaş, Binek, Market, Şans Oyunları, Köy ve Zindan, Guild ve Aile, Hesap) toplanmıştır ve butona basınca komut çalışır. Mesaj ya da fiyat isteyen komutlar (`.g`, `.ac`, `.fiyat`) yazılarak kullanılır.
 {% endhint %}
 
 ## Hesap ve karakter
@@ -18,25 +18,28 @@ Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** d�
 | `.kredi`        | Online Kredi menüsü (sadece safe alanda)                                                                                                                                                   |
 | `.armorduzenle` | Üzerinizdeki her şeyi çıkarır, binekten indirir ve armorunuzu sıfırlar. Armor değeriniz yanlış görünüyorsa kullanın, sonra eşyalarınızı tekrar giyin (sadece safe alanda, 10 saniyede bir) |
 | `.yuzukcikar`   | Güç Yüzüğü'nü bırakır (sadece safe alanda)                                                                                                                                                 |
+| `.godness`      | Godness seti görünüm menüsü (giyili Godness parçasına çift tıklayarak da açılır)                                                                                                           |
 | `.afk`          | AFK (klavye başında değil) modunu açar/kapatır                                                                                                                                             |
 | `.where`        | Bulunduğunuz yeri gösterir                                                                                                                                                                 |
 
 ## Bilgi ve menüler
 
-| Komut                                             | Açıklama                                                                                               |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| `.online`                                         | Oyundaki oyuncu sayısını yazar                                                                         |
-| `.top10`, `.siralama`, `.istatistik`              | Sıralama menüsü                                                                                        |
-| `.map`, `.harita`                                 | Harita: konumunuzu gösterir; buradan bir oyuncuya takip isteği gönderebilirsiniz (o oyuncu onaylamalı) |
-| `.takipiptal`, `.gtakipiptal`, `.oksil`, `.arrow` | Takip okunu kapatır                                                                                    |
-| `.depo`                                           | Eşya deposu (safe alanda ve guildinizin kiraladığı köyde)                                              |
-| `.zindan`                                         | Zindan Rehberi: zindan seviyeniz, bonuslarınız, dungeonların uyanış durumu (**Zindan Seviyesi**)       |
-| `.seviye`                                         | Zindan seviye ödülleri ve Baihu (ödül ve Baihu sadece safe alanda)                                     |
-| `.seviyebar`                                      | Zindan seviye çubuğunu kapatır / yeniden açar                                                          |
-| `.spawntakip`                                     | Haritadaki aktif Random Spawn bineği sayısını yazar                                                    |
-| `.stormpuzzle`                                    | Storm puzzle koleksiyon kitabını açar                                                                  |
-| `.site`                                           | Web sitesini açar                                                                                      |
-| `.ataturk`                                        | Türk bayrağı şiir penceresini açar                                                                     |
+| Komut                                             | Açıklama                                                                                                            |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `.online`                                         | Oyundaki oyuncu sayısını yazar                                                                                      |
+| `.anket`                                          | Açık anketi gösterir ve oy verirsiniz (hesap ve bilgisayar başına bir oy). Anket kapalıyken son sonuçlar görünür    |
+| `.top10`, `.siralama`, `.istatistik`              | Sıralama menüsü                                                                                                     |
+| `.map`, `.harita`                                 | Harita: konumunuzu gösterir; buradan bir oyuncuya takip isteği gönderebilirsiniz (o oyuncu onaylamalı)              |
+| `.takipiptal`, `.gtakipiptal`, `.oksil`, `.arrow` | Takip okunu kapatır                                                                                                 |
+| `.depo`                                           | Eşya deposu (safe alanda ve guildinizin kiraladığı köyde)                                                           |
+| `.genel`                                          | Genel Menü: safe alandaki taş menülerini tek pencerede açar (sadece safe alanda). `.genel kapat` plakayı kapatır    |
+| `.zindan`                                         | Zindan Rehberi: zindan seviyeniz, bonuslarınız ve içinde bulunduğunuz dungeonun uyanış durumu (**Zindan Seviyesi**) |
+| `.seviye`                                         | Zindan seviye ödülleri ve Baihu (ödül ve Baihu sadece safe alanda)                                                  |
+| `.seviyebar`                                      | Zindan seviye çubuğunu kapatır / yeniden açar                                                                       |
+| `.spawntakip`                                     | Haritadaki aktif Random Spawn bineği sayısını yazar                                                                 |
+| `.stormpuzzle`                                    | Storm puzzle koleksiyon kitabını açar                                                                               |
+| `.site`                                           | Web sitesini açar                                                                                                   |
+| `.ataturk`                                        | Türk bayrağı şiir penceresini açar                                                                                  |
 
 ## Sohbet
 
@@ -49,18 +52,19 @@ Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** d�
 
 ## Ölüm ve iyileşme
 
-| Komut                         | Açıklama                                                                            |
-| ----------------------------- | ----------------------------------------------------------------------------------- |
-| `.res`, `.reslen`             | Ölüyken canlanma menüsü; onaylarsanız safe alanda tam canla dirilirsiniz            |
-| `.heal`, `.gheal`             | Çantadaki Greater Heal potionunu içer                                               |
-| `.cure`, `.gcure`             | Zehirliyken Greater Cure potionunu içer                                             |
-| `.ref`, `.refresh`, `.gref`   | Staminanız dolu değilse Total Refresh potionunu içer                                |
-| `.agi`, `.gagi`               | Greater Agility potionunu içer                                                      |
-| `.bleed`, `.gbleed`           | Kanamanız varsa Bleed potionunu içer                                                |
-| `.halu`, `.halupot`, `.ghalu` | Hallucination etkisindeyken Hallucination potionunu içer                            |
-| `.bandaj`                     | Bandaj kullanır                                                                     |
-| `.inlor`                      | Night Sight (aydınlanma)                                                            |
-| `.kralres`                    | Sadece PvP lig kralı: ölüyken kendini diriltir (30 dakikada bir, evde kullanılamaz) |
+| Komut                         | Açıklama                                                                                                                                                 |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `.res`, `.reslen`             | Ölüyken canlanma menüsü; onaylarsanız safe alanda tam canla dirilirsiniz                                                                                 |
+| `.heal`, `.gheal`             | Çantadaki Greater Heal potionunu içer                                                                                                                    |
+| `.cure`, `.gcure`             | Zehirliyken Greater Cure potionunu içer                                                                                                                  |
+| `.ref`, `.refresh`, `.gref`   | Staminanız dolu değilse Total Refresh potionunu içer                                                                                                     |
+| `.agi`, `.gagi`               | Greater Agility potionunu içer                                                                                                                           |
+| `.bleed`, `.gbleed`           | Kanamanız varsa Bleed potionunu içer                                                                                                                     |
+| `.halu`, `.halupot`, `.ghalu` | Hallucination etkisindeyken Hallucination potionunu içer                                                                                                 |
+| `.bandaj`                     | Bandaj kullanır                                                                                                                                          |
+| `.inlor`                      | Night Sight (aydınlanma)                                                                                                                                 |
+| `.medi`                       | Meditasyona başlar. Saf mage'lerde mana daha hızlı dolar (1vs1 PvP turnuvasında ve 2vs2'de hızlanma yok). Warlock ve warrior'da normal meditasyon başlar |
+| `.kralres`                    | Sadece PvP lig kralı: ölüyken kendini diriltir (30 dakikada bir, evde kullanılamaz)                                                                      |
 
 ## Savaş
 
@@ -75,6 +79,7 @@ Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** d�
 | `.stun`              | Stun bonusunu açar/kapatır (Wrestling ve Anatomy 80 gerekir)                                                                                                                                                                                                                                                          |
 | `.disarm`            | Disarm bonusunu açar/kapatır (Wrestling ve Arms Lore 80 gerekir)                                                                                                                                                                                                                                                      |
 | `.ibranice`          | Sadece mage: büyü sözlerinizi rün harfleriyle gösterir, rakip hangi büyüyü attığınızı okuyamaz. Açar/kapatır, oyundan çıkınca kapanır                                                                                                                                                                                 |
+| `.target`            | Tıkladığınız oyuncuyu ya da NPC'yi istemcinizde son hedef (Last Target) yapar; başka bir şey yapmaz                                                                                                                                                                                                                   |
 
 ## Binek
 
@@ -89,8 +94,8 @@ Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** d�
 | `.binekin`                                 | Binekten iner ve yakındaki bineklerinizi hedeflediğiniz karaktere saldırtır                                                                                             |
 | `.bwsure`                                  | Bloodwing'in ölüm koruması hazır mı, ne kadar kaldı gösterir                                                                                                            |
 | `.kirrune`, `.kirgate`, `.kirrunesil`      | Ki-Rin: bineğe rune ekler / rune'a 15 saniyelik gate açar (20 dakikada bir) / rune'u geri alır                                                                          |
-| `.cornres`, `.rescorn`                     | Ölüyken Cornsilver bineğiniz sizi diriltir                                                                                                                              |
-| `.unires`                                  | Ölüyken Unicorn bineğiniz sizi diriltir                                                                                                                                 |
+| `.cornres`, `.rescorn`                     | Ölüyken Silvercorn bineğiniz sizi diriltir (en fazla 8 kare, binek sizi görmeli, ev içinde olmaz)                                                                       |
+| `.unires`                                  | Ölüyken Unicorn bineğiniz sizi diriltir (en fazla 8 kare, binek sizi görmeli, ev içinde olmaz)                                                                          |
 | `.nightheal`, `.nigtmare`, `.nigtmareheal` | Nightmare'in otomatik can basma özelliği hakkında bilgi verir                                                                                                           |
 | `.ferrinheal`                              | Ferrin'e binmişken hedeflediğiniz oyuncunun canını doldurur                                                                                                             |
 | `.polarball`                               | Polar'a binmişken hedef oyuncuya fireball etkisi                                                                                                                        |
@@ -102,7 +107,7 @@ Bazı bineklerin `.binekbonus` yeteneği kendi adıyla da çağrılabilir:
 | --------------------- | ------------------ |
 | Gryphon               | `.griffon`         |
 | Pixiu                 | `.lamb`            |
-| Mysterious Horn       | `.horn`            |
+| Mysterious Tiger      | `.horn`            |
 | Percheron             | `.percheron`       |
 | Hipogrif              | `.hipo`            |
 | Fiura                 | `.fiura`           |

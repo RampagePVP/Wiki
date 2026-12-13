@@ -7,9 +7,10 @@ Bu sayfa sunucuda uyulması gereken temel kuralları ve bunlara bağlı sistemle
 Sohbette küfür ve argo kelimeler otomatik olarak yakalanır.
 
 * Küfürlü mesajınız kimseye gösterilmez.
-* **5 dakika** konuşma cezası alırsınız ve bu bütün sunucuya duyurulur ("Küfür Duyuru: ... konuşma cezası almıştır").
-* Cezalıyken konuşamazsınız ve `bank` yazarak bankanızı açamazsınız. Konuşmaya çalışınca kalan ceza süreniz yazar.
-* Cezalıyken de çalışan sözler: hayvan komutları ("all come", "all kill" gibi) ve ev komutları (`evden ayrıl`, `resurrect`, `res`). Ev komutunu tek başına yazmalısınız; arkasına başka bir şey eklerseniz söz engellenir.
+* Konuşma cezası alırsınız ve bu bütün sunucuya duyurulur ("Küfür Duyuru: ... konuşma cezası almıştır"). Süre, hesabınızın son 7 gündeki ceza sayısına göre artar: 1. ceza **5 dakika**, 2. ceza **30 dakika**, 3. ceza **2 saat**, 4. ve sonrası **24 saat**. Yetkililerin verdiği cezalar da sayılır.
+* Ceza hesaba bağlıdır: hesabınızın bütün karakterleri aynı süre konuşamaz.
+* Cezalıyken konuşamazsınız, parti sohbetine yazamazsınız ve `.kralduyuru` kullanamazsınız. Guild (`.g`, `.gc`) ve aile (`.ac`) sohbeti açıktır. Konuşmaya çalışınca kalan ceza süreniz yazar.
+* Cezalıyken de çalışan sözler: hayvan komutları ("all come", "all kill", "all follow", "all guard" gibi), `bank`, `satin al`, `buy` / `sell` / `vendor buy` / `vendor sell`, `stable`, `claim`, `guards` ve ev/diriltme komutları (`evden ayrıl`, `resurrect`, `res`, `resle`). Bunları tek başına yazmalısınız; arkasına başka bir şey eklerseniz söz engellenir.
 * Size tıklayan oyuncular adınızın üstünde **\[Konuşma Cezalısı]** görür.
 * Ceza bitince "Konuşma cezanız sona ermiştir" mesajı gelir.
 
@@ -69,7 +70,7 @@ Bir sorun yaşadığınızda paperdoll'daki **Help** butonuyla açılan yardım 
 * Yetkili çağrısı sadece oyunda bir yetkili varken açılır. Yetkili yoksa Discord adresinden iletişime geçin.
 * İki çağrı arasında **1 dakika** beklemeniz gerekir.
 * Çağrınız henüz cevaplanmadıysa yeni yazdığınız mesaj eskisinin yerine geçer (çağrınız güncellenir).
-* Yetkili size ekranda açılan bir pencereyle cevap verebilir.
+* Yetkili size ekranda açılan bir pencereyle cevap verebilir. Cevap geldiğinde oyunda değilseniz pencere oyuna girdiğinizde açılır.
 * Yardım menüsünde o an bekleyen çağrı sayısı görünür.
 
 {% hint style="warning" %}

@@ -6,6 +6,14 @@ Safe alandaki taşlar, satıcılar ve günlük oyunda kullanacağınız yardımc
 Gold ile yapılan alışverişlerin çoğu bankanızdaki **kumbaradan** ödenir. Kumbaranızda fiyattan fazla gold bulunmalıdır.
 {% endhint %}
 
+## Genel Menü (`.genel`)
+
+Safe alana girdiğinizde ekranın sol tarafında küçük bir **Genel Menü** plakası açılır. Plakaya tıklayınca safe alandaki taş menüleri tek pencerede gelir: **Horse, Potion, Armor, Silah, Diğer Eşya, Tailor, Skill, Stat** ve **Genel Satıcı**. Taşın yanına gitmeniz gerekmez; içerik, fiyatlar ve bekleme süreleri taşlarla aynıdır.
+
+* Sadece safe alanda ve canlıyken çalışır. Safe alandan çıkınca plaka ve açık taş menüleri kapanır; geri girince plaka yeniden açılır.
+* Ana pencereyi sağ tıkla kapatınca plakaya küçülür. Açtığınız bir taş menüsünü kapatınca ana pencereye dönersiniz.
+* Plakayı sağ tıkla kapatırsanız (ya da `.genel kapat` yazarsanız) plaka bir daha kendiliğinden açılmaz. `.genel` yazınca geri gelir.
+
 ## Potion Stone
 
 Potion bag'inizi tek tıklamayla doldurur (20 saniyede bir, en fazla 5 kare uzaktan). Çantanızda potion bag yoksa yenisi verilir.

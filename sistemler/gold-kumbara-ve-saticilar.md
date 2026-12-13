@@ -26,11 +26,12 @@ Kutuya bir miktar yazıp istediğiniz işleme basın.
 
 ### Sınırlar
 
-| Kural                         | Değer                                     |
-| ----------------------------- | ----------------------------------------- |
-| Kumbaranın en yüksek bakiyesi | 1.900.000.000 gold                        |
-| Çek eklenemeyen bakiye        | 1.750.000.000 gold'un üstü                |
-| 250.000.000'dan büyük çek     | Sadece kumbara **boşken (0)** eklenebilir |
+| Kural                                           | Değer                                      |
+| ----------------------------------------------- | ------------------------------------------ |
+| Kumbaranın en yüksek bakiyesi                   | 1.900.000.000 gold                         |
+| Çek eklenemeyen bakiye                          | 1.750.000.000 gold'un üstü                 |
+| 250.000.000'dan büyük çek                       | Sadece kumbara **boşken (0)** eklenebilir  |
+| Kumbarayı 1.900.000.000'un üstüne çıkaracak çek | Eklenmez ("Bu check kumbaranıza sığmıyor") |
 
 Kumbara 1.900.000.000'a ulaştığında kumbaraya çift tıklarsanız fazlası **250.000.000 gold'luk çek** olarak çantanıza konur. Kumar gibi otomatik kazançlarda da sınır aşılınca aynısı yapılır.
 

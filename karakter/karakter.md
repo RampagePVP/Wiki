@@ -83,7 +83,7 @@ Kelleniz sallandırılırsa şöhret puanınız (5'ten fazlaysa) 2-4 azalır.
 
 ## Honor Point
 
-Honor Point puan sayılan her PvP öldürmesinde 5 adet olarak çantanıza gelir (guild istilası gibi bazı etkinlikler de verir). Zanaat Tezgahı'nda malzeme olarak da kullanılır (**Zanaat (Craft)** sayfası). Safe alandaki **Honor Point Stone**'da harcanır:
+Honor Point puan sayılan her PvP öldürmesinde 5 adet olarak çantanıza gelir (guild istilası gibi bazı etkinlikler de verir). Zanaatkâr'da malzeme olarak da kullanılır (**Zanaat (Craft)** sayfası). Safe alandaki **Honor Point Stone**'da harcanır:
 
 | Eşya                | Fiyat           |
 | ------------------- | --------------- |
@@ -103,7 +103,7 @@ Eski Full Takı Seti'ndeki **Hits Talisman** oyundan kaldırıldı; can doldurma
 
 ## Silver Coin
 
-Sunucudaki Puan Taşı her 10 dakikada oyundaki (ölü olmayan) her oyuncuya **1 Silver Coin** verir; o anda Action Alan'daysanız **2**. Silver Coin'lerinizi eşya deposunda (`.depo`, Malzemeler bölümü) saklayabilirsiniz.
+Silver Coin dağıtımı durduruldu; Puan Taşı artık coin vermiyor. Elinizdeki Silver Coin'leri eşya deposunda (`.depo`, Malzemeler bölümü) saklayabilirsiniz.
 
 ## Online Kredi
 
@@ -126,7 +126,6 @@ Krediyle alınan **9 Numaralı Puzzle** alan karaktere bağlıdır (tıklayınca
 * Ölünce zehir, kanama ve bazı geçici etkiler üzerinizden kalkar.
 * Safe alanda ölünmez.
 * Cesetleriniz 7 dakika sonra kaybolur; kaybolmaz (newbie) eşyalar üzerinizde kalır.
-* Öldükten sonraki **4 saniye** cesediniz kesilemez.
 
 ## İsim değiştirme
 
@@ -155,7 +154,7 @@ Krediyle alınan **9 Numaralı Puzzle** alan karaktere bağlıdır (tıklayınca
 
 Safe alandaki **Boya Tüpleri** ile eşyalarınızı boyayabilirsiniz. Her tüpün rengi farklıdır. Tüpe çift tıklayıp boyanacak eşyayı seçin; eşya üzerinizde ya da çantanızda olmalıdır.
 
-Boyanabilen eşyalar: kıyafetler, deri zırhlar, Tessen, çanta (bag) ve spellbook.
+Boyanabilen eşyalar: kıyafetler, deri zırhlar, Tessen, Staff of Mage, çanta (bag) ve spellbook.
 
 ## Aile
 
@@ -187,7 +186,7 @@ Güç Yüzüğü sunucuda **tek** olan bir yüzüktür ve takana ek STR verir.
 * **Güç Yüzüğü Dragonu** Moonglow bölgesinde çıkar (çıktığında duyurulur). Dragona **en çok hasarı veren** oyuncu yüzüğü alır.
 * Yüzüğün bir **enerjisi** vardır (başlangıçta 600). Safe alanda ve evlerde durduğunuz her saniye 1 azalır; diğer yerlerde saniyede 3 artar (en fazla 3.600). Yüzüğe tıklayınca enerjisi görünür.
 * Enerji biterse yüzük yerine döner ve dragon yeniden çıkar.
-* Taşıyıcıyı bir **oyuncu** öldürürse yüzük o oyuncuya geçer. Taşıyıcı bir binek ya da NPC tarafından öldürülürse yüzük yerine döner.
+* Taşıyıcıyı bir **oyuncu** öldürürse yüzük o oyuncuya geçer. Taşıyıcıyı bir oyuncunun **bineği** öldürürse yüzük bineğin sahibine geçer. NPC ya da sahipsiz bir yaratık öldürürse yüzük yerine döner ve dragon yeniden çıkar.
 * Taşıyıcı oyundan çıkıp **5 dakika** içinde geri gelmezse yüzük yerine döner.
 * `.yuzukcikar` (sadece safe alanda) yüzüğü bırakır; 60 saniye içinde yüzük yerine döner.
 * Yüzüğü taşıyanın adı, bölgesi ve koordinatı yardım menüsünde herkese görünür; bulunduğu bölge zaman zaman sunucuya duyurulur.

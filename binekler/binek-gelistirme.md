@@ -6,9 +6,9 @@ Bineklerin STR, DEX ve armor değerleri belgelerle yükseltilebilir. Bu sayfada 
 
 Belgeler sadece **geliştirilebilir** türdeki bineklere basılır. Diğerlerinde "Belirlenen listede yoktur." mesajı çıkar.
 
-| Geliştirilebilir                                                                        | Geliştirilemez                                                                                                                                                                                                                                         |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Raptor, Fire Steed, Silver Steed, Silvercorn, Cu Sidhe (Wolf), Manticore, Glacier Steed | Simurg, Huma, Nemea, Bloodwing, Armored Steed, Grayer, Gryphon, Hipogrif, Pixiu, T-Rash, Mysterious Horn, Fiura, Lamassu, Unicorn, Nightmare, Ferrin, Primal Raptor, Percheron, Ordeal, Arctic Bear, Evil Wolf, Evil Horse, Shire, Mustang, Mid Ostard |
+| Geliştirilebilir                                                                        | Geliştirilemez                                                                                                                                                                                                              |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Raptor, Fire Steed, Silver Steed, Silvercorn, Cu Sidhe (Wolf), Manticore, Glacier Steed | Simurg, Huma, Nemea, Bloodwing, Armored Steed, Grayer, Gryphon, Hipogrif, Pixiu, T-Rash, Mysterious Tiger, Fiura, Lamassu, Unicorn, Nightmare, Ferrin, Primal Raptor, Percheron, Ordeal, Arctic Bear, Evil Wolf, Evil Horse |
 
 {% hint style="info" %}
 Random spawn binekleri (Unicorn ve nadir binekler T-Rash, Simurg, Huma hariç) geliştirilebilir türdedir. **Random Spawn Binekleri** sayfasındaki Master Taming Staff bonusuyla birlikte en çok geliştirilen binekler bunlardır.

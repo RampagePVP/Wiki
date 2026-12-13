@@ -22,6 +22,7 @@ Moongate menüsündeki **Köyler** butonu 6 köyü ve sahibi olan guildleri list
 * Canınız %50'nin altındayken kendi köyünüze giremezsiniz.
 * Üzerinizde poison (zehir büyüsü) varken köye giremezsiniz; önce zehri temizleyin.
 * Köyün içi safe alan gibi korunur.
+* Köy üyeleri kendi köylerinin kapı eşiğinden (köye 2 kare yakından) dışarıya ok atamaz.
 * Peşinizdeki kendi bineğiniz sizinle birlikte içeri alınır. Bineğinizi kapıda bırakmak istiyorsanız inip `all stay` deyin, dışarıda kalır.
 
 ## Köy üyelerinin hakları
@@ -71,7 +72,6 @@ Servet dileğinin ödülleri Dilek Taşı'nın menüsünde yazar.
 
 ### Diğer
 
-* Köyü olan guildin üyelerine tıklanınca guild satırının altında **\[N. Köy]** yazar. Guild satırının gizlendiği durumlarda (incognito vb.) bu satır da görünmez.
 * `.kumar` oynarken kazandığınız turlarda ek **Köy Bonus** gold'u alırsınız. Bonus safe alanda oynarken de verilir (**Kumar ve Bahis** sayfası).
 
 ## Köy Kafesi

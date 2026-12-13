@@ -40,6 +40,7 @@ Herkese takım renginde robe, bandana ve sandalet, CTF'ye özel bir kılıç, m�
 * Kendi takım arkadaşınıza saldıramazsınız.
 * Ölünce kendi karargâhınızda canı dolu olarak yeniden doğarsınız ve **15 saniye** hareket edemezsiniz.
 * Hiding ve stealth yasak; figür, golem, animal deed ve runebook kullanılamaz.
+* `.poisur` ile silaha zehir sürülemez.
 * Takımlar arasında 4 kişiden fazla fark oluşursa sistem kalabalık takımdan bir oyuncuyu diğer takıma aktarır.
 * Oyundan çıkarsanız 60 saniye içinde dönmezseniz etkinlikten çıkarılırsınız.
 

@@ -15,6 +15,11 @@ Setler armor vermenin yanında PvP'de oyunculardan aldığın silah hasarını a
 * Set tamamlanınca karakterinin üstünde `* Godness Power *`, `* Dragon Power *`, `* Ranger Power *` ya da `* Devil Power *` yazar.
 * Set belgeleri (Set Deed) çantanda çift tıklanınca parçalar doğrudan üstüne giydirilir.
 
+## Set görünümleri
+
+* **Godness:** `.godness` yazın ya da giyili bir Godness parçasına çift tıklayın. Beş görünümden birini seçersiniz: **Fire, Earth, Cindermaw, Eski Godness** ve **Blackrock**. Ücretsizdir ve istediğiniz zaman değiştirebilirsiniz; sadece görünüm değişir. Blackrock'ta boyanmamış parçalar Blackrock rengini alır, başka görünüme geçince renk geri alınır. Kendi boyadığınız parçalar rengini korur.
+* **Dragon:** Dragon seti Bloodrock görünümündedir. Giyili bir Dragon parçasına çift tıklayınca kafalık menüsü açılır. Dragon Helm için **Plate Helm, Closed Helm, Helmet, Bascinet, Nose Helm** ya da **Chainmail Coif** görünümünü seçersiniz. Ücretsizdir; seçiminiz sonradan giydiğiniz Dragon Helm'e de uygulanır.
+
 ## Setlerin sıralaması
 
 Her sınıfta setler en güçlüden en zayıfa şöyle sıralanır:
@@ -67,8 +72,8 @@ Armoru **20 ve altında** olan oyuncu vuruşlardan **normalden fazla** hasar al�
 
 ## Diğer zırhlar
 
-| Zırh           | Parçalar  | Not                                                                                           |
-| -------------- | --------- | --------------------------------------------------------------------------------------------- |
-| Armorer Helm's | Tek parça | Sadece Warlock ve Mage (Magery 99.1 üstü). Bonus absorb şarjı eklenebilir (bkz. **Upgrade**). |
+| Zırh           | Parçalar  | Not                                        |
+| -------------- | --------- | ------------------------------------------ |
+| Armorer Helm's | Tek parça | Sadece Warlock ve Mage (Magery 99.1 üstü). |
 
 Robeler ve sınıfa özel kalkanlar için **Robeler** ve **Kalkan ve Savunma** sayfalarına bakın.

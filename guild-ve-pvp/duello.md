@@ -49,6 +49,8 @@ Poison **yasak** ayarlıysa düello sırasında zehirli bir silahı kuşandığ�
 
 **Yasaklı eşyalar:** Runebook, Animal Deed, golem ve binek figürleri.
 
+**Poison Bow:** Düello başlarken elinizdeyse çantanıza alınır; düello boyunca kuşanılamaz ve çantadan alınamaz.
+
 ## Düellonun sonu
 
 * Ölen oyuncu **gerçekten ölmez**: canı dolar ve iki oyuncu da düello alanının dışına ışınlanır. Eşya kaybı (loot) yoktur.

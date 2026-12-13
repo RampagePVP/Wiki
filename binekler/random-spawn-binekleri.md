@@ -4,7 +4,7 @@ Random spawn, dünya haritasında rastgele bir yerde beliren güçlü bir vahşi
 
 ## Ne zaman ve nerede çıkar?
 
-* Sistem **4 saatte bir** kontrol eder. Haritada **2'den az** random spawn varsa **1 yeni binek** çıkar. Aynı anda en fazla 2 random spawn olur.
+* Sistem **3 saatte bir** kontrol eder. Haritada **2'den az** random spawn varsa **1 yeni binek** çıkar. Aynı anda en fazla 2 random spawn olur.
 * Bunlardan ayrı olarak yaklaşık **3 günde bir** **nadir binek** çıkar (aşağıda). Nadir binek 2'lik sınıra sayılmaz, normal spawn'ları engellemez.
 * Çıktığında bütün sunucuya duyurulur: "RANDOM SPAWN: 1 adet random spawn dünya haritasında aktif olmuştur."
 * Binek, dünya haritasında rastgele bir **açık arazide** (çimenlik bir yerde) belirir. Şehirler, korumalı bölgeler, safe alan, evler, zindanlar ve etkinlik alanlarında çıkmaz. Belirdiği yerin çevresinde dolaşır.

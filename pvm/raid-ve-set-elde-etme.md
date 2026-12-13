@@ -27,7 +27,7 @@ Dark Blood Monk, dungeonlarda birçok noktada sürekli yeniden çıkan güçlü 
 | Her zaman   | Puzzle Parça Çantası                                                                                                                                                                                                  |
 | Sık         | 25k gold çeki, Binek Res Scroll, **Deed of Storm**                                                                                                                                                                    |
 | Ara sıra    | Belirsiz Sandık, Upgrade Scroll (+12), Armorer Helm (Orc), Solo Dungeon Key, Değerli Hazine Sandığı, Silah Çantası (+12), Upgrade Scroll (+15), Mage Scroll (Arch), Binek Armor / Dex / Str Deed, Armorer Helm (Bone) |
-| Nadir       | Random Egg, Silah Çantası (+15), Party Statue, Armor Helm Upgrade Scroll, Magic Log, **Ranger set parçası**, **Godness set parçası**, Ender Hazine                                                                    |
+| Nadir       | Random Egg, Silah Çantası (+15), Party Statue, Magic Log, **Ranger set parçası**, **Godness set parçası**, Ender Hazine                                                                                               |
 | Çok nadir   | Golem (Advanced), Stat Full Deed                                                                                                                                                                                      |
 
 {% hint style="info" %}

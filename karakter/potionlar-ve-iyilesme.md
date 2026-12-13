@@ -38,6 +38,7 @@ Safe alandaki **Potion Stone**'a çift tıklayınca (en fazla 5 kare uzaktan) ç
 * Sürülen zehir belli sayıda vuruş işler: **Warrior** ünvanlı oyuncunun sürdüğü zehir **4**, diğerlerinin **3** vuruş. Kaç vuruş kaldığı silaha tıklayınca yazar.
 * Hedef zehirli değilse zehir **kesin** işler ve 1 vuruş hakkı düşer. Hedef zaten zehirliyse hak harcanmaz. Bütün sınıflara aynı şekilde işler.
 * Zehir kademelidir: ilk vuruş **Deadly**, aradakiler **Extremely sick**, son vuruş **Very ill**. Vurduğunda hangi seviyenin işlediği ve kalan hak yazar.
+* Silahtan bulaşan zehir hedefte **8 saniyede bir** işler.
 * Parablow çıkan vuruşta zehir işlemez.
 * Haklar bitince "Silahınızdaki zehir bitti." yazar, silah zehirsiz olur.
 * Silaha tıklayınca `[Zehirli]` yazar.
@@ -63,14 +64,14 @@ Zehirli silahların zehri çok güçlüdür; Cure büyüsü böyle zehirlerde ç
 
 Bandaja çift tıklayıp kendini ya da en fazla 4 kare uzaktaki birini seçersin. Bandaj çantanda olmalı.
 
-| İşlem           | Gereken                         | Notlar                                                                                               |
-| --------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Can doldurma    | —                               | Healing ve Anatomy yükseldikçe daha çok can doldurur                                                 |
-| Zehir temizleme | Healing ve Anatomy 60           | Zayıf zehri her zaman, güçlü zehri çoğunlukla temizler. Kendinde başkasına göre daha başarılıdır.    |
-| Kanama durdurma | Healing ve Anatomy 70           | Çoğunlukla başarılı; kendinde başkasına göre daha başarılıdır                                        |
-| Diriltme        | Healing ve Anatomy 80, 5 bandaj | Ev içinde ya da ev içinden yapılamaz; ölen kişi ölümünden sonraki ilk 4 saniye bandajla diriltilemez |
+| İşlem           | Gereken                         | Notlar                                                                                            |
+| --------------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Can doldurma    | —                               | Healing ve Anatomy yükseldikçe daha çok can doldurur                                              |
+| Zehir temizleme | Healing ve Anatomy 60           | Zayıf zehri her zaman, güçlü zehri çoğunlukla temizler. Kendinde başkasına göre daha başarılıdır. |
+| Kanama durdurma | Healing ve Anatomy 70           | Çoğunlukla başarılı; kendinde başkasına göre daha başarılıdır                                     |
+| Diriltme        | Healing ve Anatomy 80, 5 bandaj | Ev içinde ya da ev içinden yapılamaz                                                              |
 
-* Bandaj sürerken **3 saniye büyü atamazsın**. Bandaj işlemeden önce büyüye başlarsan bandajın yırtılır ("Büyüye başladığınız için bandajınız yırtıldı.").
+* Bandaj sürerken **3 saniye büyü atamazsın**. Bandaj işlemeden önce büyüye başlarsan bandajın yırtılır ("Büyüye başladığınız için bandajınız yırtıldı."). **Magic Arrow** bandajı yırtmaz.
 * Bandaj sürerken hasar alırsan bandaj yırtılabilir ("bandajları yırtılır"); armorun yüksekse bu daha az olur. Harm büyüsü bandajı daha sık yırtar.
 * Parablow ile felçliyken bandaj kullanamazsın.
 * Bandaj yaklaşık 4 saniyede işler. İşledikten sonra yeni bandaj için beklemen gerekir: kendine bandajda **10 saniye**, başkasına bandajda **8 saniye** (DEX'in 35'in altındaysa 12 / 9 saniye).

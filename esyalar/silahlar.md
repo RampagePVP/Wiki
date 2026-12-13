@@ -38,6 +38,7 @@ STR'in stat eşyalarıyla çok yükselirse vuruşların biraz yavaşlar.
 
 * Kritik vuruş arada bir çıkar; o vuruş normalden daha fazla hasar verir (`* Critical Damage *`).
 * Sadece **oyunculara** karşı çalışır.
+* Elinde **Critical Darbe Block** bonuslu Order/Chaos Shield olan hedefe kritik işlemez; vuruş normal hasarla iner.
 * Kritikli silaha tıklayınca **\[Kritik]** yazısı görünür.
 * Taş sadece +15 (Vanquishing) silahlara basılır ve bir silaha bir kez basılır.
 * Kryss'in kendi bonusu **Critical Shoot** ayrıdır (bkz. **Silah Bonusları**).

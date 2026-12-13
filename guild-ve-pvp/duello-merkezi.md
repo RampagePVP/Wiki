@@ -41,6 +41,9 @@ Menünün sekmeleri:
 * Girişte runebook, figür, animal deed, golem, kendi iksir, bandaj, TP ve yağlarınız bankanızdaki **Düello Emaneti** çantasına konur, maç sonunda çantanıza geri gelir.
 * Arena herkese aynı seti verir: Greater Heal, Greater Cure, Total Refresh, Bleed, Greater Agility ve Hallucination iksirlerinden **4'er**, **7** bandaj ve **5** TP.
 * Girişte üzerinizdeki büyüler (Bless, Strength, Agility, Cunning, Protection, Reactive Armor, Magic Reflection) ve silah zehri silinir. Can, mana ve stamina dolar.
+* Takılı **sınıf tılsımı** (Talisman of Mage / Warlock / Warrior) girişte Düello Emaneti çantasına konur, maç sonunda çantanıza geri gelir (yeniden takmanız gerekir). Maç sırasında sınıf tılsımı takılamaz.
+* **Poison Bow** düelloda kullanılamaz: giyili ya da çantadaki yaylar girişte Düello Emaneti çantasına konur, maç sonunda çantanıza geri gelir. Maç sırasında kuşanılamaz ve alınamaz.
+* Maç sırasında silaha zehir sürülemez.
 
 ## Maç
 

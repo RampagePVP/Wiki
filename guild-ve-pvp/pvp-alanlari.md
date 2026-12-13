@@ -4,7 +4,7 @@ Serbest PvP için iki ana alan vardır: her gün belli saatlerde açılan **Deat
 
 ## Deathmatch (Ölümsüz Alan)
 
-Her gün 00:00 - 20:01 arasında açık olan, ölünce eşya kaybetmediğiniz PvP alanı. Saatler, ölüm cezası ve kurallar **Deathmatch** sayfasında.
+Hafta içi 02:00 – 21:00, hafta sonu 02:30 – 21:00 arasında açık olan, ölünce eşya kaybetmediğiniz PvP alanı. Saatler, ölüm cezası ve kurallar **Deathmatch** sayfasında.
 
 ## Action Alanı
 
@@ -13,7 +13,6 @@ Action Alanı, yetkililerin belirlediği şehirde (Moonglow, Britain, Buccaneer'
 * Moongate menüsündeki **ACTİON ALAN** butonu sizi o anki action şehrinde rastgele bir noktaya ışınlar. Butonun altında alanda kaç kişi olduğu yazar.
 * Action alanına girişiniz bütün sunucuya duyurulur.
 * Moongate'i kullanmak için canınız tam olmalı, zehirli olmamalısınız ve etrafınızda kendinize ait en fazla 3 binek/pet olmalıdır.
-* Oyundaki herkes 10 dakikada bir **Silver Coin** alır; action alanındaki oyuncular **1 yerine 2** Silver Coin alır.
 
 ## İşe yarayan komutlar
 

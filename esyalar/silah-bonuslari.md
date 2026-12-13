@@ -51,6 +51,8 @@ Elinde silah yokken wrestling vuruşlarında çalışan iki bonus komutla açıl
 
 Hedefin canı çok azken bu bonuslar çıkmaz. Komutu tekrar yazınca bonus kapanır.
 
+Silahsız (yumrukla) vuruşlar çok az hasar verir.
+
 ## Yay bonusları
 
 | Yay        | Etkisi                                                                  |
@@ -66,11 +68,11 @@ Yay bonusları sadece oyunculara çıkar.
 
 | Bonus             | Korunma yolu                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Bleeding          | Armorer Helm **Bleed Absorb** şarjı; Order/Chaos Shield'da **Bleeding Block**                                             |
-| Parablow          | Armorer Helm **Parablow Absorb** şarjı; Order/Chaos Shield'da **Paradarbe Block**                                         |
-| Dismount          | Armorer Helm **Dismount Absorb** şarjı; Grayer ya da Bucephalus bineği                                                    |
+| Bleeding          | Order/Chaos Shield'da **Bleeding Block**                                                                                  |
+| Parablow          | Order/Chaos Shield'da **Paradarbe Block**                                                                                 |
+| Dismount          | Grayer ya da Bucephalus bineği                                                                                            |
 | Critical Damage   | Order/Chaos Shield'da **Critical Darbe Block** ("Critical Absorb")                                                        |
 | Binek saldırıları | Order/Chaos Shield'da **Binek Defence** ya da Animal of Belt: binek vuruşlarının bir kısmı engellenir ("Belt of Defence") |
 
-* Armorer Helm absorb şarjı bonus çıktığında bir kez emer ve 1 şarj gider ("Bleeding Absorb !", "Parablow Absorb !", "Dismount Absorb !"). Bir helme sadece bir tür absorb eklenebilir, en fazla 5 şarj.
+* Kasklardaki Bleed / Parablow / Dismount absorb şarjları oyundan kaldırıldı; kask artık bu bonuslara karşı korumaz.
 * Order/Chaos Shield bonusu **Shield Bonus Book** ile eklenir ve 24 saat sürer. Ayrıntılar **Upgrade** sayfasında.

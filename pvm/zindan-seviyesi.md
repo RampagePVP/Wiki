@@ -6,11 +6,11 @@ Sistem şu dungeonlarda geçerlidir: **Despise, Deceit, Destard, Shame, Wrong, H
 
 ## Komutlar
 
-| Komut        | Ne yapar                                                                           |
-| ------------ | ---------------------------------------------------------------------------------- |
-| `.zindan`    | Zindan Rehberi: seviyeniz, tecrübeniz, bonuslarınız ve her dungeonun uyanış durumu |
-| `.seviye`    | Seviye ödülleri ve Baihu (ödüller ve Baihu sadece safe alanda alınır)              |
-| `.seviyebar` | Seviye çubuğunu kapatır ya da yeniden açar                                         |
+| Komut        | Ne yapar                                                                                           |
+| ------------ | -------------------------------------------------------------------------------------------------- |
+| `.zindan`    | Zindan Rehberi: seviyeniz, tecrübeniz, bonuslarınız ve içinde bulunduğunuz dungeonun uyanış durumu |
+| `.seviye`    | Seviye ödülleri ve Baihu (ödüller ve Baihu sadece safe alanda alınır)                              |
+| `.seviyebar` | Seviye çubuğunu kapatır ya da yeniden açar                                                         |
 
 ## Yaratık seviyeleri
 
@@ -85,7 +85,7 @@ Toplam: **675 Rampage Coin**, 180.000.000 gold, 15 Random Egg, 21 Ender Hazine.
 
 ## Uyanış ve bosslar
 
-Bir dungeonda yaratık kestikçe o dungeonun **uyanış** sayacı dolar. Sayaç dolunca o dungeonda **Dungeon Boss** uyanır ve bütün sunucuya duyurulur. Boss **20 dakika** içinde öldürülmezse derinliklere çekilir. Sayaçları `.zindan` menüsünden takip edebilirsiniz.
+Bir dungeonda yaratık kestikçe o dungeonun **uyanış** sayacı dolar. Sayaç dolunca o dungeonda **Dungeon Boss** uyanır; uyanış yalnızca o dungeonun içindekilere duyurulur. Boss **20 dakika** içinde öldürülmezse derinliklere çekilir. `.zindan` menüsünde yalnızca içinde bulunduğunuz dungeonun sayacı görünür.
 
 9 dungeonun hepsinde aynı boss çıkar: **Dungeon Boss**, yeşil gövdeli, kızıl kanatlı dev bir ejderha. Uyandığı yerden uzaklaşmaz, peşinize düşüp zindanı dolaşmaz.
 
@@ -110,7 +110,7 @@ Bütün bosslar seviye 30'dur ve çok güçlüdür; grupla gidin.
 * Şansınız yaver giderse **2–5 Rampage Coin** (seviyeniz arttıkça şansınız artar)
 * Çantanıza **Zindan Boss Ganimeti** çantası:
   * Her zaman: 150 Lanetli Kemik, 10 Binek Resurrection Scroll, 1 Ender Hazine, 1 Random Egg
-  * Ana ödüller: Random Egg, Ranger set parçası, Godness set parçası, Ender Hazine, Upgrade Scroll, Str/Dex/Armor binek deed'leri, Armor Helm Upgrade Scroll, Stat Full Deed. Her birinin şansı ayrı atılır, birkaçı birlikte çıkabilir; hiçbiri tutmazsa biri kesin verilir. Yani her bosstan **en az bir** ana ödül alırsınız.
+  * Ana ödüller: Random Egg, Ranger set parçası, Godness set parçası, Ender Hazine, Upgrade Scroll, Str/Dex/Armor binek deed'leri, Stat Full Deed. Her birinin şansı ayrı atılır, birkaçı birlikte çıkabilir; hiçbiri tutmazsa biri kesin verilir. Yani her bosstan **en az bir** ana ödül alırsınız.
   * Ek şans (ana ödülün üstüne): **Critical Stone**, **+15 silah** ve büyük ikramiye (Ender Hazine ve Random Egg)
 * **Despise, Deceit ve Destard** bosslarında "her zaman" kısmı **iki katıdır** ve bu bosslardan nadiren **Baihu** düşer (boss başına bir tane; kazanan, ödül alanlar arasından rastgele seçilir).
 

@@ -17,7 +17,7 @@ Golemler binilemeyen, yanınızda savaşan evcil yaratıklardır ve figür olara
 * Ölürse bineklerde olduğu gibi **Binek Resurrection Scroll** ile diriltilebilir.
 * Figürüne tıklayınca statları görünür.
 
-**Nereden çıkar?** Safe alandaki **Zanaat Tezgahı**'nın **Golem** kategorisinde üretilir. Tarifte 15 golem figürü (Advanced ya da Tinker Golem, karışık olabilir) harcanır; ayrıntılar **Zanaat (Craft)** sayfasında.
+**Nereden çıkar?** Safe alandaki **Zanaatkâr**'ın zanaat menüsünde, **Golem** kategorisinde üretilir. Tarifte 15 golem figürü (Advanced ya da Tinker Golem, karışık olabilir) harcanır; ayrıntılar **Zanaat (Craft)** sayfasında.
 
 ## Golem çıkarma
 

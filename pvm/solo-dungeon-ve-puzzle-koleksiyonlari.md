@@ -44,7 +44,7 @@ Dungeon Master ölünce safe alana gönderilir ve ödül çantasını alırsın�
 
 ### Ödül çantası
 
-Çantada her zaman şunlar vardır: Silah Çantası (+12) ve (+15), 500k gold çekleri, Puzzle Parça Çantası, Değerli Hazine Sandığı, Ender Hazine, Random Egg, Armorer Helm (Orc) ve (Bone), Stat Full Deed, Magic Log, Upgrade Scroll (+12), Binek Res Scroll, Binek Armor / Dex / Str Deed ve Armor Helm Upgrade Scroll.
+Çantada her zaman şunlar vardır: Silah Çantası (+12) ve (+15), 500k gold çekleri, Puzzle Parça Çantası, Değerli Hazine Sandığı, Ender Hazine, Random Egg, Armorer Helm (Orc) ve (Bone), Stat Full Deed, Magic Log, Upgrade Scroll (+12), Binek Res Scroll ve Binek Armor / Dex / Str Deed.
 
 Şansa bağlı olarak ayrıca Ranger ya da Godness set parçası, Party Statue, Golem (Advanced) ya da bir silah (Bladed Staff, Quarter Staff, Scythe, Pike, Lance ya da Black Staff) çıkabilir.
 
@@ -128,7 +128,7 @@ Bineklerin yetenekleri **Özel Binekler** sayfasında anlatılıyor.
 
 ### Puzzle Parça Çantası (Ordeal parçaları)
 
-**Rastgele Puzzle Parça Çantası**'na çantanızdayken çift tıklayın: nadiren bir **Ordeal Puzzle parçası** çıkar. 9. parça diğerlerinden çok daha nadirdir; çantaların çoğu boş çıkar.
+**Rastgele Puzzle Parça Çantası**'na çantanızdayken çift tıklayın: nadiren bir **Ordeal Puzzle parçası** (1–8) çıkar; çantaların çoğu boş çıkar. **Puzzle 9** şansla çıkmaz: açtığınız her çanta hesabınızın sayacını bir artırır, sayaç dolunca o çanta kesin Puzzle 9 verir ve sayaç sıfırlanır. Sayaç hesaba bağlıdır (aynı hesaptaki karakterler ortak sayar) ve her açılışta ekranda görünür.
 
 **Puzzle Parça Çantası nereden çıkar?**
 

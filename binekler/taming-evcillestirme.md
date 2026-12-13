@@ -32,7 +32,7 @@ Vahşi binekleri **taming sopası** ile evcilleştirip kendinize bağlayabilirsi
 | Özel binekler       | Evcilleştiremez            | Evcilleştirir                                                               |
 | Random spawn bonusu | —                          | Şarj başına bineğin STR, DEX ve armoru artar                                |
 
-**Sadece Master Taming Staff ile evcilleştirilen binekler:** Bloodwing, Grayer, Armored Steed, Nemea, Simurg, Huma, T-Rash, Gryphon, Hipogrif, Pixiu, Mysterious Horn ve Fiura. Normal taming sopasıyla bu bineklerden birini seçerseniz "Bu tür varlıklar sadece Master Taming Staff ile tamelenmektedir" yazar.
+**Sadece Master Taming Staff ile evcilleştirilen binekler:** Bloodwing, Grayer, Armored Steed, Nemea, Simurg, Huma, T-Rash, Gryphon, Hipogrif, Pixiu, Mysterious Tiger ve Fiura. Normal taming sopasıyla bu bineklerden birini seçerseniz "Bu tür varlıklar sadece Master Taming Staff ile tamelenmektedir" yazar.
 
 **Şarj:** Master Taming Staff **8 şarjla** gelir. Şarjı tek tıklamayla görebilirsiniz. Şarj sadece **random spawn** bineklerini evcilleştirirken (ve binek hâlâ ilk statlarındayken) harcanır. Şarj eklemek için **Taming Staff Şarj** kristali kullanılır (kristale çift tıklayıp Master Taming Staff'ı seçin):
 
@@ -66,11 +66,11 @@ Ayrıca evcilleştirdiğiniz her random spawn bineği size **+1 random spawn pua
 
 Hazine haritasıyla çıkarılan hazinenin bekçisi öldürülünce, bulunduğu yerde **5 dakika** boyunca evcilleştirilebilir binekler çıkar:
 
-| Hazine                   | Çıkabilen binekler                                                       |
-| ------------------------ | ------------------------------------------------------------------------ |
-| Normal ve Değerli hazine | Cu Sidhe (Wolf)                                                          |
-| Ender Hazine             | Cu Sidhe (Wolf); nadiren **Primal Raptor**, **Lamassu** ya da **T-Rash** |
-| Özel görev hazinesi      | Evil Wolf ya da Evil Horse                                               |
+| Hazine                   | Çıkabilen binekler                                                                                             |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Normal ve Değerli hazine | Cu Sidhe (Wolf)                                                                                                |
+| Ender Hazine             | Cu Sidhe (Wolf), Silver Steed, Fire Steed, Silvercorn; nadiren **Primal Raptor**, **Lamassu** ya da **T-Rash** |
+| Özel görev hazinesi      | Evil Wolf ya da Evil Horse                                                                                     |
 
 T-Rash sadece Master Taming Staff ile evcilleştirilir; Primal Raptor ve Lamassu normal Taming Staff ile de olur.
 

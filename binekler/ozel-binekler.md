@@ -10,26 +10,26 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 
 ### `.binekbonus` yeteneği olan binekler
 
-| Binek           | Yetenek                                | Bekleme  |
-| --------------- | -------------------------------------- | -------- |
-| Bucephalus      | Hücum (+ Sarsılmaz, Demir Zırh)        | 5 dk     |
-| Baihu           | Buz Mızrağı (+ vuruşu stamina düşürür) | 5 dk     |
-| Arion           | Can Nefesi                             | 5 dk     |
-| Simurg          | Savaş Borusu                           | 5 dk     |
-| Huma            | Koruyucu Aura                          | 5 dk     |
-| Nemea           | Parçalayan Pençe (+ Avcı İçgüdüsü)     | 5 dk     |
-| Lamassu         | Blinkstrike (+ vuruşu kanatır)         | 5 dk     |
-| Armored Steed   | Armor Ignore (+ PvP koruması)          | 5 dk     |
-| Grayer          | Kan Kokusu (+ attan düşmez)            | 5 dk     |
-| Gryphon         | In Nox                                 | 5 dk     |
-| Hipogrif        | In Nox (+ alan büyüsü siler)           | 5 dk     |
-| Pixiu           | Lamb Time (körlük)                     | 5 dk     |
-| T-Rash          | Gate siler (+ Parablow/Stun daha sık)  | 5 dk     |
-| Mysterious Horn | Mysterious Shield (dokunulmazlık)      | \~7,5 dk |
-| Fiura           | Klon + görünmezlik                     | \~7,5 dk |
-| Ferrin          | Absorb the Energy + `.ferrinheal`      | 7,5 dk   |
-| Percheron       | Percheron Healing (+ büyü bağışıklığı) | 5 dk     |
-| Ordeal          | In Flam Power                          | 5 dk     |
+| Binek            | Yetenek                                | Bekleme  |
+| ---------------- | -------------------------------------- | -------- |
+| Bucephalus       | Hücum (+ Sarsılmaz, Demir Zırh)        | 5 dk     |
+| Baihu            | Buz Mızrağı (+ vuruşu stamina düşürür) | 5 dk     |
+| Arion            | Can Nefesi                             | 5 dk     |
+| Simurg           | Savaş Borusu                           | 5 dk     |
+| Huma             | Koruyucu Aura                          | 5 dk     |
+| Nemea            | Parçalayan Pençe (+ Avcı İçgüdüsü)     | 5 dk     |
+| Lamassu          | Blinkstrike (+ vuruşu kanatır)         | 5 dk     |
+| Armored Steed    | Armor Ignore (+ PvP koruması)          | 5 dk     |
+| Grayer           | Kan Kokusu (+ attan düşmez)            | 5 dk     |
+| Gryphon          | In Nox                                 | 5 dk     |
+| Hipogrif         | In Nox (+ alan büyüsü siler)           | 5 dk     |
+| Pixiu            | Lamb Time (körlük)                     | 5 dk     |
+| T-Rash           | Gate siler (+ Parablow/Stun daha sık)  | 5 dk     |
+| Mysterious Tiger | Mysterious Shield (dokunulmazlık)      | \~7,5 dk |
+| Fiura            | Klon + görünmezlik                     | \~7,5 dk |
+| Ferrin           | Absorb the Energy + `.ferrinheal`      | 7,5 dk   |
+| Percheron        | Percheron Healing (+ büyü bağışıklığı) | 5 dk     |
+| Ordeal           | In Flam Power                          | 5 dk     |
 
 ### Kendi komutu olan binekler
 
@@ -63,7 +63,7 @@ Ghost Ostard için **Binek Taşı ve Yumurtalar** sayfasına bakın.
 
 ### Bineklerin kendini iyileştirmesi
 
-Birçok binek (Bucephalus, Bloodwing, Baihu, Arion, Armored Steed, Grayer, Gryphon, Hipogrif, Pixiu, T-Rash, Mysterious Horn, Fiura, Ferrin, Percheron, Ordeal, Fire Steed, Silver Steed, Silvercorn, Evil Wolf, Evil Horse) savaşırken canı çok azalınca kendini bir miktar iyileştirir ve üzerindeki zehri temizler. Bu, bir bineğin ömrü boyunca **en fazla 3 kez** olur (figüre çevirmek hakkı sıfırlamaz).
+Birçok binek (Bucephalus, Bloodwing, Baihu, Arion, Armored Steed, Grayer, Gryphon, Hipogrif, Pixiu, T-Rash, Mysterious Tiger, Fiura, Ferrin, Percheron, Ordeal, Fire Steed, Silver Steed, Silvercorn, Evil Wolf, Evil Horse) savaşırken canı çok azalınca kendini bir miktar iyileştirir ve üzerindeki zehri temizler. Bu, bir bineğin ömrü boyunca **en fazla 3 kez** olur (figüre çevirmek hakkı sıfırlamaz).
 
 Bucephalus, Grayer, Bloodwing ve Percheron vuruş yediklerinde zehri her zaman temizler, bu 3 hakkı harcamaz.
 
@@ -82,7 +82,7 @@ Sunucunun en güçlü savaş atı.
 * **Sarsılmaz:** Attan düşmezsiniz (Dismount bonusu, ok bonusu, Earth Bow ve binek vuruşları sizi düşüremez). Paralyze ve Paralyze Field büyüleri size işlemez, Frozier'in Paralyze bonusu size atılamaz. Paradarbe ve Stun silah bonusları yine işler.
 * **Demir Zırh:** Oyuncuların silah vuruşlarına karşı ek PvP koruması kazanırsınız (Armored Steed'inkinden fazla).
 
-**Hücum** (5 dakikada bir): **4 kare** içindeki, görüş alanınızdaki bir oyuncunun yanına atılırsınız ve ona hasar verirsiniz. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz; donmuşken kullanılamaz. Hedef 2 dakika binek bonusu korumasına girer.
+**Hücum** (5 dakikada bir): **10 kare** içindeki, görüş alanınızdaki bir oyuncuya uzaktan hücum eder ve ona hasar verirsiniz; siz yerinizden kıpırdamazsınız. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz; donmuşken kullanılamaz. Hedef 2 dakika binek bonusu korumasına girer.
 
 **Bucephalus'un kendisi** Poison büyüsünden etkilenmez, vuruş yediğinde zehri hep temizler. Vuruşlarında ek hasar verir.
 
@@ -119,7 +119,7 @@ Simurg'un beyaz hali. **Koruyucu Aura** (5 dakikada bir): Siz ve **6 kare** içi
 * **Nereden:** Random Egg (nadir çıkar), Ender Hazine koruyucusu öldürülünce nadiren yabani çıkar (**Hazine** sayfası)
 * **Komut:** `.binekbonus` ya da `.blinkstrike`
 
-Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş alanınızdaki bir oyuncunun yanına ışınlanır ve ona hasar verirsiniz. Safe alandaki ve ölü oyunculara atılamaz; donmuşken (paralyze) kullanılamaz. Hedef 2 dakika binek bonusu korumasına girer.
+Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **8 kare** içindeki, görüş alanınızdaki bir oyuncuya ışık oku fırlatır ve ona hasar verirsiniz; siz yerinizden kıpırdamazsınız. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz; donmuşken (paralyze) kullanılamaz. Hedef 2 dakika binek bonusu korumasına girer.
 
 **Kanatma** (sürekli): Lamassu'nun kendi vuruşları ara sıra hedefi kanatır (normal Bleeding etkisi). Hedef zaten kanıyorsa ya da canı çok azsa kanatmaz. Grayer'dan daha seyrek kanatır ve ek hasar vurmaz.
 
@@ -201,9 +201,9 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **4 kare** içindeki, görüş
 
 **Binince:** Parablow ve Stun bonuslarınız daha sık çıkar.
 
-## Mysterious Horn
+## Mysterious Tiger
 
-![Mysterious Horn](../.gitbook/assets/binek-mysterious-horn-1079.png)
+![Mysterious Tiger](../.gitbook/assets/binek-mysterious-horn-1079.png)
 
 * **Komut:** `.binekbonus` ya da `.horn`
 
@@ -298,14 +298,14 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 * **Nereden:** Binek Taşı **15.000.000 gold**, random spawn
 * **Komut:** `.unires`
 
-**Unicorn Res** (5 dakikada bir): Ölüyken (hayaletken) `.unires` yazıp **kendi Unicorn'unuzu** seçerseniz sizi diriltir. Evlerin içinde kullanılamaz.
+**Unicorn Res** (5 dakikada bir): Ölüyken (hayaletken) `.unires` yazıp **kendi Unicorn'unuzu** seçerseniz sizi diriltir. Unicorn en fazla **8 kare** uzakta olmalı ve sizi görebilmeli (arada duvar olmamalı). Siz ya da bineğiniz evin içindeyken kullanılamaz.
 
 ## Silvercorn
 
 * **Nereden:** Random spawn, Random Egg, Animal Book
 * **Komut:** `.cornres`
 
-**Silvercorn Res** (5 dakikada bir): Unicorn ile aynı; ölüyken `.cornres` yazıp **kendi Silvercorn'unuzu** seçerseniz sizi diriltir. Evlerin içinde kullanılamaz.
+**Silvercorn Res** (5 dakikada bir): Unicorn ile aynı; ölüyken `.cornres` yazıp **kendi Silvercorn'unuzu** seçerseniz sizi diriltir. Aynı kurallar geçerlidir: en fazla **8 kare** uzaklık, görüş hattı ve ev içinde kullanılamaz.
 
 ## Manticore
 

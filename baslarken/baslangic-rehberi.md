@@ -115,7 +115,7 @@ Paperdoll'daki **Help** butonu Rampage yardım menüsünü açar:
 
 * **Yetkili Çağrısı:** Oyundaki bir yetkiliye mesaj gönderir (ayrıntılar **Kurallar ve Cezalar** sayfasında).
 * **Stuck:** Sıkıştığınızda kullanılır. "Safe Alan" ya da "Guild'e Git" seçersiniz; **60 saniye** donarsınız, sonra ışınlanırsınız. Başlangıç alanında, etkinliklerde, deathmatch'te ve cezalıyken kullanılamaz. Çevrenizde size ait 3'ten fazla hayvan varken de çalışmaz.
-* **Komutlar:** Komut listesini gösterir.
+* **Komutlar:** Oyun Menüsü'nü açar; komutları sekmelere ayrılmış olarak gösterir, butona basınca komut çalışır.
 * **Sıralama:** Sıralama menüsünü açar.
 * Menünün altında yetkili duyurusu, oyuncu rekoru, aktif oyuncu sayısı, bekleyen çağrı sayısı, Random Spawn durumu, Güç Yüzüğü taşıyıcısı ve sunucunun ne kadar süredir açık olduğu yazar.
 

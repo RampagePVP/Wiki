@@ -1,18 +1,18 @@
 # Deathmatch
 
-Deathmatch (Ölümsüz Alan), her gün 00:00 – 20:01 arasında açık olan serbest PvP alanıdır; burada ölünce eşya kaybetmezsiniz.
+Deathmatch (Ölümsüz Alan), hafta içi 02:00 – 21:00, hafta sonu 02:30 – 21:00 arasında açık olan serbest PvP alanıdır; burada ölünce eşya kaybetmezsiniz.
 
 ## Genel bilgi
 
-|                     |                                                                                          |
-| ------------------- | ---------------------------------------------------------------------------------------- |
-| Açık olduğu saatler | Her gün 00:00 – 20:01 (gate gece 00:00'da açılır; GM'ler bu saatler dışında da açabilir) |
-| Yer                 | Serpent's Hold çevresindeki geniş Deathmatch alanı                                       |
-| Giriş               | Safe alandaki kırmızı **DEATHMAC** gate'i                                                |
-| Eşya                | Kendi eşyalarınızla                                                                      |
+|                     |                                                                                                                                                          |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Açık olduğu saatler | Hafta içi (Pazartesi–Cuma) 02:00 – 21:00, hafta sonu (Cumartesi ve Pazar) 02:30 – 21:00. Gate bu saatlerde açılır; GM'ler bu saatler dışında da açabilir |
+| Yer                 | Serpent's Hold çevresindeki geniş Deathmatch alanı                                                                                                       |
+| Giriş               | Safe alandaki kırmızı **DEATHMAC** gate'i                                                                                                                |
+| Eşya                | Kendi eşyalarınızla                                                                                                                                      |
 
 * Gate açıkken safe alandaki gate'e çift tıklayın. Gate'e tek tıklayınca alanda kaç kişi olduğunu görürsünüz.
-* 20:01'de gate kaldırılır; alanın içindekiler kalmaya devam edebilir.
+* 21:00'de gate kaldırılır; alanın içindekiler kalmaya devam edebilir.
 * Alanda herkes herkese saldırabilir.
 
 ## Ölünce ne olur?

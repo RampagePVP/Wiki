@@ -127,4 +127,3 @@ Safe alandaki heykellere tıklayınca güncel birinciler görünür:
 | En İyi Guild           | Aylık puanı en yüksek guild (dakikada bir güncellenir) |
 | Pvp Commander - King   | Şu anki PvP Ligi kralı                                 |
 | Pvp Turnuvası Kazananı | Son 1vs1 PvP turnuvasının kazananı                     |
-| Guild Wars             | Britain Mezarı'nın sahibi guild                        |
