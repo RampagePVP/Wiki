@@ -8,14 +8,14 @@ Safe alandaki **Dungeon Stone**'a tıklayınca zindanın boş ya da dolu olduğu
 
 Girmek için parti lideri taşa çift tıklar. Şartlar:
 
-| Şart         | Açıklama                                                                     |
-| ------------ | ---------------------------------------------------------------------------- |
-| Parti        | Tam **4 kişilik** parti, taşı **parti lideri** kullanır                      |
-| Party Statue | Liderin çantasında en az **20 Party Statue**; girişte **15** tanesi harcanır |
-| Mesafe       | Bütün üyeler taşa en fazla **5 kare** yakın olmalı                           |
-| Binek        | Hiçbir üye bineğin üzerinde olmamalı                                         |
-| IP           | Partide aynı IP'den bağlanan oyuncu olmamalı                                 |
-| Bekleme      | Taş 10 saniyede bir kullanılabilir                                           |
+| Şart         | Açıklama                                                                  |
+| ------------ | ------------------------------------------------------------------------- |
+| Parti        | Tam **4 kişilik** parti, taşı **parti lideri** kullanır                   |
+| Party Statue | Liderin çantasında **20 Party Statue**; girişte **20** tanesi de harcanır |
+| Mesafe       | Bütün üyeler taşa en fazla **5 kare** yakın olmalı                        |
+| Binek        | Hiçbir üye bineğin üzerinde olmamalı                                      |
+| IP           | Partide aynı IP'den bağlanan oyuncu olmamalı                              |
+| Bekleme      | Taş 10 saniyede bir kullanılabilir                                        |
 
 Şartlar tutarsa bütün parti zindana ışınlanır; canınız, mananız ve staminanız dolar, üzerinizdeki büyüler silinir. Bütün sunucuya hangi partinin girdiği duyurulur.
 

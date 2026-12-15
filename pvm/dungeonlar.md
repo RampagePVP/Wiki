@@ -28,11 +28,11 @@ Moongate'i kullanmak için canınızın dolu olması ve zehirli olmamanız gerek
 
 ## Özel dungeonlar
 
-| Dungeon                           | Kişi            | Giriş                           | Süre      | Sayfa                                     |
-| --------------------------------- | --------------- | ------------------------------- | --------- | ----------------------------------------- |
-| Solo Dungeon (Expedition Dungeon) | 1               | 20 Solo Dungeon Key             | 6 dakika  | **Solo Dungeon ve Puzzle Koleksiyonları** |
-| Storm Dungeon                     | 1 (3 oda)       | 1 Deed of Storm                 | 6 dakika  | **Solo Dungeon ve Puzzle Koleksiyonları** |
-| Zindan (parti dungeonu)           | 4 kişilik parti | 20 Party Statue (15'i harcanır) | 20 dakika | **Zindan (Parti Dungeonu)**               |
+| Dungeon                           | Kişi            | Giriş                            | Süre      | Sayfa                                     |
+| --------------------------------- | --------------- | -------------------------------- | --------- | ----------------------------------------- |
+| Solo Dungeon (Expedition Dungeon) | 1               | 20 Solo Dungeon Key              | 6 dakika  | **Solo Dungeon ve Puzzle Koleksiyonları** |
+| Storm Dungeon                     | 1 (3 oda)       | 1 Deed of Storm                  | 6 dakika  | **Solo Dungeon ve Puzzle Koleksiyonları** |
+| Zindan (parti dungeonu)           | 4 kişilik parti | 20 Party Statue (hepsi harcanır) | 20 dakika | **Zindan (Parti Dungeonu)**               |
 
 ## Dungeon Chest
 
