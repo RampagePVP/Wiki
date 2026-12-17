@@ -22,6 +22,10 @@ Shame, Covetous ve Ice Isle'da da Dark Blood Monk, Hazine Ejderhası ve Daemon o
 **Zindan Seviyesi:** Bu dungeonlarda (Ice Isle hariç) yaratık kestikçe zindan seviyesi kazanır, ödül alır, dungeon bosslarını uyandırırsınız. Ayrıntılar: [Zindan Seviyesi](zindan-seviyesi.md) · Komutlar: `.zindan`, `.seviye`
 {% endhint %}
 
+{% hint style="warning" %}
+Bu dungeonların içinde (Despise, Deceit, Destard, Shame, Wrong, Hythloth, Covetous, Ice Dungeon, Fire Dungeon) çantanızdaki **binek, golem ya da pet figürü açılamaz** ("Zindanlarda binek, golem ya da pet çıkartamazsınız."). Figürünüzü dungeona girmeden önce açın.
+{% endhint %}
+
 {% hint style="info" %}
 Moongate'i kullanmak için canınızın dolu olması ve zehirli olmamanız gerekir.
 {% endhint %}

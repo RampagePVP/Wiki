@@ -51,7 +51,7 @@ Elinde silah yokken wrestling vuruşlarında çalışan iki bonus komutla açıl
 
 Hedefin canı çok azken bu bonuslar çıkmaz. Komutu tekrar yazınca bonus kapanır.
 
-Silahsız (yumrukla) vuruşlar çok az hasar verir.
+Silahsız (yumrukla) vuruşlar çok az hasar verir ve DEX'iniz ne olursa olsun **yaklaşık 1 saniyede bir** vurur. Elinizde sadece büyü kitabı ya da kalkan varken de yumruk sayılır.
 
 ## Yay bonusları
 

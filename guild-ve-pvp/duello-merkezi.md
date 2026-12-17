@@ -1,6 +1,6 @@
 # Düello Merkezi
 
-Düello Merkezi, **1v1, 2v2 ve 3v3** puanlı düello ligidir. Rakibinizi sistem bulur, kazandıkça **Şan** toplar ve rütbe atlarsınız. Kurallar herkes için aynıdır, oyuncu ayar seçmez. Her ay sonunda sezon biter ve rütbenize göre ödül alırsınız.
+Düello Merkezi, **1v1, 2v2 ve 3v3** puanlı düello ligidir. Rakibinizi sistem bulur, kazandıkça **Şan** toplar ve rütbe atlarsınız. Kurallar herkes için aynıdır; sadece 1v1 davette maçın lootlu olup olmayacağı seçilebilir. Her ay sonunda sezon biter ve rütbenize göre ödül alırsınız.
 
 {% hint style="info" %}
 Bu sayfa puanlı düello ligini anlatır. Lord British'in yanındaki bahisli düello ayrı bir sistemdir, bkz. [Düello](duello.md).
@@ -34,6 +34,15 @@ Menünün sekmeleri:
 **Rakip Seç (1v1)**
 
 * Belirli bir oyuncuya davet gönderirsiniz. Rakip **30 saniye** içinde kabul ya da reddeder. Kurallar aynıdır.
+* **Lootlu davet:** Davet göndermeden önce 1v1 sekmesindeki **Loot** düğmesiyle **Var** seçebilirsiniz. Rakip davet penceresinde maçın lootlu olduğunu görür. Aynı IP'den ya da aynı bilgisayar grubundan hesaplar arasında lootlu davet gönderilemez ve kabul edilemez.
+
+**Lootlu düello**
+
+* Elenen (ya da maçta oyundan çıkan) oyuncunun üzerindeki ve çantasındaki eşyalar, gold dahil, ganimet olur. Maç bitince ganimet **kazananın bankasına** konur.
+* Alınmayanlar: kaybolmaz (newbie) ve sabit eşyalar, arenanın verdiği iksir/bandaj/TP/yağ, runebook, figür, deed ve golem. Kapların kendisi kalır, içindekiler alınır.
+* Maç berabere biterse ya da iptal olursa eşyalar sahiplerinin çantasına geri döner.
+* Şan her zamanki gibi işler.
+* **Rakip Ara** ile bulunan maçlar ve 2v2 / 3v3 her zaman lootsuzdur.
 
 ## Eşyalar
 
@@ -48,7 +57,7 @@ Menünün sekmeleri:
 ## Maç
 
 * **Arenalar:** Her mod için üç ayrı kapalı arena vardır (1v1, 2v2 ve 3v3, toplam 9). Takımlar karşılıklı başlangıç noktalarına yerleşir.
-* **Lootsuz:** Ölen eşya kaybetmez, elenir ve Safe alana döner.
+* **Lootsuz:** Ölen eşya kaybetmez, elenir ve Safe alana döner (lootlu davet hariç, yukarıya bakın).
 * **Bineksiz:** Girerken bineğinizden inersiniz, bineğiniz Safe alanın dönüş noktasında sizi bekler.
 * Takım maçlarında takımlar **Kırmızı** ve **Mavi**'dir. Takım arkadaşınıza saldıramazsınız.
 * Maç başlamadan önce **30 saniye** hazırlık vardır. Bu sürede kıpırdayamaz ve saldıramazsınız ama destek büyüleri (heal, cure, bless, protection vb.) atabilirsiniz.
@@ -57,7 +66,7 @@ Menünün sekmeleri:
 * Maç bitince **5 saniye** sonra Safe alana dönersiniz.
 
 {% hint style="warning" %}
-Arenadan çıkılamaz. Maç sırasında oyundan çıkan oyuncu **elenir** (eşyası düşmez).
+Arenadan çıkılamaz. Maç sırasında oyundan çıkan oyuncu **elenir** (eşyası düşmez; lootlu davette eşyaları ganimet olur).
 {% endhint %}
 
 ### Maçta kullanılamayanlar

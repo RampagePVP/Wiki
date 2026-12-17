@@ -5,7 +5,7 @@ Castelo Savaşı, guildlerin **Rampage Castelo** kalesinde birbirine karşı sav
 ## Kayıt
 
 * Hangi guildlerin savaşacağını GM'ler belirler ve Klan 1–6 sıralarına kaydeder; guildiniz kayıtlı değilse giremezsiniz.
-* Savaş en az **2**, en fazla **6** klan arasında yapılır. Her klandan alana en fazla **10** kişi girebilir.
+* Savaş en az **2**, en fazla **6** klan arasında yapılır. Her klandan alana en fazla **15** kişi girebilir.
 * Guildi olmayan oyuncular katılamaz.
 
 ## Katılım
@@ -37,7 +37,9 @@ Her başlangıç noktasında bir **Potion Taşı** ve bir **Castelo Kontrol** ta
 * GM savaşı başlatınca gate kalkar ve "Castelo Savaşı başladı!" duyurusu yapılır. Savaş, alanda canlı oyuncusu olan en az 2 klanla başlar.
 * Katılımcılara tıklayınca adlarının üstünde klan renginde **\[Klan N] \[guild kısaltması]** yazar.
 * **Ölürseniz alanda hayalet olarak kalırsınız**; klan arkadaşınız sizi diriltebilir. Savaştan çıkmak isterseniz `.reslen` yazın. Onay penceresinde "Evet"i seçerseniz safe alanda dirilirsiniz ama **savaştan elenirsiniz**.
-* Alandan çıkan ya da oyundan çıkan oyuncu elenir. Elendikten sonra ya da savaş dışında Castelo alanında oyuna girerseniz safe alana gönderilirsiniz.
+* Alandan çıkan oyuncu elenir.
+* **Oyundan çıkarsanız ya da bağlantınız koparsa** hemen elenmezsiniz: **100 saniye** içinde geri girerseniz kaldığınız yerden devam edersiniz. Bu sürede karakteriniz alanda kalır ve öldürülebilir; klanınız sizi sayar. 100 saniyede dönmezseniz elenirsiniz. Toplu kopmalarda süresi birlikte dolan klanlar aynı anda elenir.
+* Elendikten sonra ya da savaş dışında Castelo alanında oyuna girerseniz safe alana gönderilirsiniz.
 * **Canlı oyuncusu kalmayan klan elenir.** Bütün sunucuya duyurulur; o klanın alandaki hayaletleri diriltilip safe alana gönderilir.
 * GM'ler kurallara uymayan oyuncuyu savaştan çıkarabilir ya da savaşı iptal edebilir.
 
@@ -53,4 +55,4 @@ Bu kurallar Rampage Castelo alanında savaş olmasa da her zaman geçerlidir:
 ## Kazanan ve ödül
 
 * Tek klan kalınca savaş biter. Kazanan klan bütün sunucuya duyurulur ve herkes safe alana gönderilir (hayaletler diriltilir). Son klanlar aynı anda düşerse kazanan çıkmaz.
-* Ödülü GM'ler verir ve duyurur.
+* Ödülü GM'ler verir ve duyurur. Ödüllerden biri Castelo'ya özel **Castello Ödül Bineği**'dir ([Özel Binekler](../binekler/ozel-binekler.md)).

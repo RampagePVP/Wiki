@@ -114,6 +114,8 @@ Ghost Ostard, siz üstündeyken öldürdüğünüz canavarlarla güçlenen ve so
 * Ghost Ostard ölürse, figür olarak bankanıza gönderilirse (zindan girişi, moongate, yarışma) ya da safe alanda bırakıldığı için silinirse çantasındaki eşyalar bankanıza konur. Kendi çantanıza aldığınız eşyalar ise siz ölünce cesedinizde kalır.
 * Poison büyüsünden etkilenmez.
 * Reslenemez.
+* **Başkasının evine ya da kalesine giremez.** Girerse 1 saniye içinde tabelanın önüne çıkarılır ve sahibine mesaj gider. Kendi evinizde ya da ortağı/arkadaşı olduğunuz evde kalabilir. Ev Binek Bağlama taşıyla bağlanamaz.
+* **Köylere giremez:** Köy kapısı Ghost Ostard'ı içeri almaz, yürüyerek giren kapının dışına atılır ve kafeslenmez. Köyü tutan guildin üyelerinin Ghost Ostard'ı girebilir.
 
 ### Güçlenme
 

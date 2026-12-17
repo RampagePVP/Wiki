@@ -24,7 +24,7 @@ Ana menüde şunlar bulunur:
 | Üye Davet Et                | Guildmaster                     | Hedeflediğiniz oyuncuya guild daveti gönderir                                        |
 | Guild Eşyaları              | Üyeler                          | Guild kalkanı, pelerini ve bayrağı                                                   |
 | Guild Market                | Üyeler                          | Guild kudretine göre açılan eşyalar                                                  |
-| Master Menü                 | Guildmaster                     | İsim, kısa isim, destek yönü, devretme, yıkma, haber, nick rengi                     |
+| Master Menü                 | Guildmaster                     | İsim, kısa isim, destek yönü, devretme, yıkma, haber, guild rengi                    |
 | Guildden Ayrıl              | Üyeler                          | Guildden çıkar                                                                       |
 
 Menünün üst kısmında guild başkanı, destek yönü, **kudret seviyesi** (ilerleme çubuğuyla), üye sayısı ve guildin savaş puanı yazar.
@@ -51,7 +51,7 @@ Menünün üst kısmında guild başkanı, destek yönü, **kudret seviyesi** (i
 | Guild devret            | Hedeflediğiniz guild üyesi yeni guildmaster olur                                          |
 | Guildi Yık              | Onay ister, geri alınamaz. Bütün sunucuya duyurulur. Köyü olan guild yıkılamaz.           |
 | Haber ekle              | Haberler sayfasındaki yazıyı değiştirir                                                   |
-| Guild nick rengi seç    | Aşağıdaki "Guild nick rengi" bölümüne bakın                                               |
+| Guild rengi seç         | Aşağıdaki "Guild rengi" bölümüne bakın                                                    |
 
 ## Destek yönü (Order / Chaos / Tarafsız)
 
@@ -97,7 +97,7 @@ Kudret 10 en yüksek seviyedir. Guild kudret sıralaması `.top10` menüsünden 
 
 ## Guild eşyaları
 
-Guild menüsünde "Guild Eşyaları" bölümünden ücretsiz alınır. Sadece Order ya da Chaos guildleri alabilir.
+Guild menüsünde "Guild Eşyaları" bölümünden ücretsiz alınır. Kalkan, pelerin ve bayrağı sadece Order ya da Chaos guildleri alabilir; Pazu Bandı bütün guildlere açıktır.
 
 | Eşya           | Kim alabilir       | Açıklama                                                                                                                                                                                                      |
 | -------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -108,6 +108,27 @@ Guild menüsünde "Guild Eşyaları" bölümünden ücretsiz alınır. Sadece Or
 {% hint style="info" %}
 Order ve Chaos kalkanları sadece ana çantanızda taşınabilir; sandıklara ya da çanta içindeki çantalara konamaz.
 {% endhint %}
+
+### Guild Pazu Bandı
+
+Guild Eşyaları sayfasındaki **"Guild Pazu Bandı"** ile alınır. Tarafsız guildler dahil **bütün guildlerin** üyeleri alabilir.
+
+* Kolunuzda guildin rengiyle görünür ve guildin adını taşır. Stat vermez, sadece görünümdür.
+* Guildin rengi değişince bant da değişir. Rengi seçilmemiş guildlerde bant renksizdir.
+* Sadece guild üyeleri takabilir. Guildden ayrılınca ya da atılınca çantaya düşer.
+* Bandı görmek için güncel istemci dosyaları gerekir.
+
+### Guild Atı
+
+Her guild üyesinin guilde özel bir atı vardır. Guildmaster'ın atı üyelerinkinden farklı görünür.
+
+* **Çağırma:** Guild taşının menüsünde 2. sayfadaki **"Guild Atı"** butonuna basın (taşa en fazla 2 kare yakın olmalısınız). At gelir ve üstüne binersiniz. Başka bir bineğe biniyorsanız önce inin.
+* **Gönderme:** At üstündeyken aynı butona basarsanız iner ve at geri gönderilir. Kendinize çift tıklayıp inerseniz at yerde kalır; butona basınca o at gelir.
+* At guildin rengini taşır; yerdeyken sadece zırhı ve örtüsü boyalıdır.
+* Her üyenin tek atı olur. Güçlü statlarla gelir, belgelerle **geliştirilemez**. Başkası binemez, ölürse diriltilemez (taştan yenisi çağrılır).
+* **Küçültme:** Animal Deed ile sadece sahibi küçültebilir. Figür size bağlıdır: yalnız siz açabilirsiniz, takas edilemez, başkasına ya da satıcıya verilemez, yere bırakılamaz; sadece kendi çantanızda ya da bankanızda durur. Taştan yeni at çağırırsanız figür geri alınır.
+* Guildden ayrılınca ya da atılınca at ve figürü silinir. Guildmaster olduğunuzda ya da guildmaster'lıktan çıktığınızda atınızı taştan yeniden çağırırsınız.
+* Atı görmek için güncel istemci dosyaları gerekir.
 
 ### Kalkana bonus ekleme (Shield Bonus Book)
 
@@ -138,9 +159,9 @@ Guild Market'ten 5'li paket halinde alınır (kudret 5, 250.000 gold).
 * Çantanızda olmalıdır. Etkisi sürerken ikinci potion içilemez; kalan süre yazılır.
 * 1vs1 PvP turnuvasına girerken etkisi kalkar.
 
-## Guild nick rengi
+## Guild rengi
 
-Guildmaster, Master Menü'deki **"Guild nick rengi seç"** ile guildine bir renk seçer. Üyelere tıklanınca guild yazısı ve isim bu renkte görünür.
+Guildmaster, Master Menü'deki **"Guild rengi seç"** ile guildine bir renk seçer (24 renk). Üyelere tıklanınca **guild yazısı** bu renkte görünür; oyuncunun ismi normal renginde kalır. Aynı renk guild üyelerinin **Pazu Bandı**'nda ve **Guild Atı**'nda da görünür.
 
 * Ücretsizdir. Her renk aynı anda tek bir guilde ait olabilir. Başka guildin kullandığı renk "Dolu" olarak görünür.
 * "Guild rengini kaldır" ile renk bırakılır. Guild yıkılınca rengi boşa çıkar.

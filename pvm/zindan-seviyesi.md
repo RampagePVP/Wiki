@@ -4,6 +4,8 @@ Dungeonlarda yaratık kestikçe **Zindan Tecrübesi** kazanır, **30 seviyeye** 
 
 Sistem şu dungeonlarda geçerlidir: **Despise, Deceit, Destard, Shame, Wrong, Hythloth, Covetous, Ice Dungeon, Fire Dungeon**.
 
+**Solo Dungeon** ve **Parti Dungeonu**'nda kesilen yaratıklar da tecrübe verir ve buralarda puan **2 katıdır**. Bu iki zindanın bossları seviye 30 sayılır. Uyanış sayacı ve Dungeon Boss ödülleri ise yalnız yukarıdaki 9 dungeonda vardır.
+
 ## Komutlar
 
 | Komut        | Ne yapar                                                                                           |
@@ -85,7 +87,7 @@ Toplam: **675 Rampage Coin**, 180.000.000 gold, 15 Random Egg, 21 Ender Hazine.
 
 ## Uyanış ve bosslar
 
-Bir dungeonda yaratık kestikçe o dungeonun **uyanış** sayacı dolar. Sayaç dolunca o dungeonda **Dungeon Boss** uyanır; uyanış yalnızca o dungeonun içindekilere duyurulur. Boss **20 dakika** içinde öldürülmezse derinliklere çekilir. `.zindan` menüsünde yalnızca içinde bulunduğunuz dungeonun sayacı görünür.
+Bir dungeonda yaratık kestikçe o dungeonun **uyanış** sayacı dolar. Sayaç dolunca o dungeonda **Dungeon Boss** uyanır; uyanış yalnızca o dungeonun içindekilere duyurulur. Boss **20 dakika** içinde öldürülmezse derinliklere çekilir. Sayacı dolduran son yaratığı kesen oyuncuya "Bossu siz uyandırdınız!" yazar ve ekranında bossun yerini gösteren bir **harita oku** çıkar; ok boss ölünce ya da çekilince kalkar, oka sağ tıklayarak da kapatabilirsiniz. `.zindan` menüsünde yalnızca içinde bulunduğunuz dungeonun sayacı görünür.
 
 9 dungeonun hepsinde aynı boss çıkar: **Dungeon Boss**, yeşil gövdeli, kızıl kanatlı dev bir ejderha. Uyandığı yerden uzaklaşmaz, peşinize düşüp zindanı dolaşmaz.
 

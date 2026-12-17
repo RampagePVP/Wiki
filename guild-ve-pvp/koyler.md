@@ -4,7 +4,7 @@ Köyler, guildlerin kiralayabildiği özel alanlardır. Köyü olan guildin üye
 
 ## Köy kiralama
 
-* 6 köy vardır. Bir guild aynı anda yalnızca bir köy tutabilir.
+* 7 köy vardır. Bir guild aynı anda yalnızca bir köy tutabilir.
 * Köyleri staff verir. Köy kiralamak için staff ile iletişime geçin.
 * Köy kiralanınca guild taşınız köye taşınır. Moongate'teki **Guilde git!** butonu sizi köydeki guild taşına götürür.
 * Köyün sahibi guildin üyeleri köy taşına çift tıklayınca guildi, lideri, üye sayısını ve köyün kalan süresini görür.
@@ -13,7 +13,7 @@ Köyler, guildlerin kiralayabildiği özel alanlardır. Köyü olan guildin üye
 * Köyü olan guild yıkılamaz.
 
 {% hint style="info" %}
-Moongate menüsündeki **Köyler** butonu 6 köyü ve sahibi olan guildleri listeler. Bir köye tıklayınca köyün girişine ışınlanırsınız.
+Moongate menüsündeki **Köyler** butonu 7 köyü ve sahibi olan guildleri listeler. Bir köye tıklayınca köyün girişine ışınlanırsınız.
 {% endhint %}
 
 ## Köye giriş
@@ -89,6 +89,7 @@ Servet dileğinin ödülleri Dilek Taşı'nın menüsünde yazar.
 * Sahibinin peşinden gelen, bekleyen ya da etrafta dolaşan binek kafeslenmez.
 * Saldırmadan köye giren yabancı binek kapının dışına geri gönderilir, sahibine mesaj gelir.
 * Köyün önünde iki yabancı oyuncunun kavgası köye saldırı sayılmaz.
+* Ghost Ostard kafeslenmez; yabancı Ghost Ostard köye alınmaz, kapının dışına atılır.
 
 {% hint style="warning" %}
 Bineğinizi başka bir guildin köyündekilere ya da kapı eşiğinde duran köy üyelerine saldırtmayın. Saldıran binek kafeslenir ve 24 saat içinde çıkarılmazsa sahipsiz kalır.

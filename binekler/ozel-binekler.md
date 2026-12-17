@@ -10,35 +10,36 @@ Bir bineğin statlarını, ölünce kaç Binek Resurrection Scroll ile dirildiğ
 
 ### `.binekbonus` yeteneği olan binekler
 
-| Binek            | Yetenek                                | Bekleme  |
-| ---------------- | -------------------------------------- | -------- |
-| Bucephalus       | Hücum (+ Sarsılmaz, Demir Zırh)        | 5 dk     |
-| Baihu            | Buz Mızrağı (+ vuruşu stamina düşürür) | 5 dk     |
-| Arion            | Can Nefesi                             | 5 dk     |
-| Simurg           | Savaş Borusu                           | 5 dk     |
-| Huma             | Koruyucu Aura                          | 5 dk     |
-| Nemea            | Parçalayan Pençe (+ Avcı İçgüdüsü)     | 5 dk     |
-| Lamassu          | Blinkstrike (+ vuruşu kanatır)         | 5 dk     |
-| Armored Steed    | Armor Ignore (+ PvP koruması)          | 5 dk     |
-| Grayer           | Kan Kokusu (+ attan düşmez)            | 5 dk     |
-| Gryphon          | In Nox                                 | 5 dk     |
-| Hipogrif         | In Nox (+ alan büyüsü siler)           | 5 dk     |
-| Pixiu            | Lamb Time (körlük)                     | 5 dk     |
-| T-Rash           | Gate siler (+ Parablow/Stun daha sık)  | 5 dk     |
-| Mysterious Tiger | Mysterious Shield (dokunulmazlık)      | \~7,5 dk |
-| Fiura            | Klon + görünmezlik                     | \~7,5 dk |
-| Ferrin           | Absorb the Energy + `.ferrinheal`      | 7,5 dk   |
-| Percheron        | Percheron Healing (+ büyü bağışıklığı) | 5 dk     |
-| Ordeal           | In Flam Power                          | 5 dk     |
+| Binek                | Yetenek                                | Bekleme  |
+| -------------------- | -------------------------------------- | -------- |
+| Bucephalus           | Hücum (+ Sarsılmaz, Demir Zırh)        | 5 dk     |
+| Baihu                | Buz Mızrağı (+ vuruşu stamina düşürür) | 5 dk     |
+| Arion                | Can Nefesi                             | 5 dk     |
+| Simurg               | Savaş Borusu                           | 5 dk     |
+| Huma                 | Koruyucu Aura                          | 5 dk     |
+| Nemea                | Parçalayan Pençe (+ Avcı İçgüdüsü)     | 5 dk     |
+| Lamassu              | Blinkstrike (+ vuruşu kanatır)         | 5 dk     |
+| Armored Steed        | Armor Ignore (+ PvP koruması)          | 5 dk     |
+| Grayer               | Kan Kokusu (+ attan düşmez)            | 5 dk     |
+| Gryphon              | In Nox                                 | 5 dk     |
+| Hipogrif             | In Nox (+ alan büyüsü siler)           | 5 dk     |
+| Pixiu                | Lamb Time (körlük)                     | 5 dk     |
+| T-Rash               | Gate siler (+ Parablow/Stun daha sık)  | 5 dk     |
+| Mysterious Tiger     | Mysterious Shield (dokunulmazlık)      | \~7,5 dk |
+| Fiura                | Klon + görünmezlik                     | \~7,5 dk |
+| Ferrin               | Absorb the Energy + `.ferrinheal`      | 7,5 dk   |
+| Percheron            | Percheron Healing (+ büyü bağışıklığı) | 5 dk     |
+| Ordeal               | In Flam Power                          | 5 dk     |
+| Castello Ödül Bineği | Kale Duruşu (kendine PvP koruması)     | 5 dk     |
 
 ### Kendi komutu olan binekler
 
-| Binek        | Komut         | Bekleme |
-| ------------ | ------------- | ------- |
-| Fire Steed   | `.steedfire`  | 2 dk    |
-| Silver Steed | `.steedlight` | 2 dk    |
-| Unicorn      | `.unires`     | 5 dk    |
-| Silvercorn   | `.cornres`    | 5 dk    |
+| Binek        | Komut                 | Bekleme |
+| ------------ | --------------------- | ------- |
+| Fire Steed   | `.steedfire`          | 2 dk    |
+| Silver Steed | `.steedlight`         | 2 dk    |
+| Unicorn      | `.unires`, `.uniheal` | 5 dk    |
+| Silvercorn   | `.cornres`            | 5 dk    |
 
 ### Sadece binince bonus veren binekler
 
@@ -264,6 +265,15 @@ Zindanların beyaz kaplanı. **Buz Mızrağı** (5 dakikada bir): **8 kare** iç
 
 **Baihu'nun kendisi:** Vuruşları ara sıra **Buz Pençesi** ile ek hasar verir ve rakibin staminasını düşürür.
 
+## Castello Ödül Bineği
+
+* **Nereden:** [Castelo Savaşı](../etkinlikler/castelo-savasi.md) ödülü
+* **Komut:** `.binekbonus` ya da `.kaledurusu`
+
+Castelo Savaşı'nın ödül bineği. **Kale Duruşu** (5 dakikada bir): **8 saniye** boyunca oyuncuların silah vuruşlarına karşı ek koruma alırsınız. Sadece binene işler, guilde yayılmaz. Huma'nın Koruyucu Aura'sıyla üst üste binmez. Safe alanda kullanılamaz.
+
+Geliştirilemez. Sadece sahibi yeniden evcilleştirebilir.
+
 ## Fire Steed
 
 * **Nereden:** Random spawn, Random Egg, Animal Book
@@ -296,7 +306,9 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 ![Unicorn](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FrazVgzxMUFCcI6pJtRkY%2Fbinek-unicorn.png?alt=media)
 
 * **Nereden:** Binek Taşı **15.000.000 gold**, random spawn
-* **Komut:** `.unires`
+* **Komut:** `.unires`, `.uniheal`
+
+**Unicorn Heal** (5 dakikada bir): Unicorn'a binmişken canınız azaldığında `.uniheal` yazarsanız canınızı bir miktar doldurur. Zehirliyken kullanılamaz.
 
 **Unicorn Res** (5 dakikada bir): Ölüyken (hayaletken) `.unires` yazıp **kendi Unicorn'unuzu** seçerseniz sizi diriltir. Unicorn en fazla **8 kare** uzakta olmalı ve sizi görebilmeli (arada duvar olmamalı). Siz ya da bineğiniz evin içindeyken kullanılamaz.
 

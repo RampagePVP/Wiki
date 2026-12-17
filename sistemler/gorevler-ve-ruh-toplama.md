@@ -19,9 +19,9 @@ Gold Key yapma ve geçiş kapısı sadece safe alanda çalışır.
 
 ### Görev almak ve teslim etmek
 
-1. Safe alandaki **Martie Peterson**'a (Quest Master) çift tıklayın (en fazla 3 kare). Sıradaki görevin hikâyesi, hedefi ve ödülü görünür; **Görevi Kabul et** deyin.
+1. Safe alandaki **Martie Peterson**'a (Quest Master) çift tıklayın (en fazla 3 kare). Sıradaki görevin hikâyesi, hedefi ve ödülü görünür; **Görevi Kabul et** deyin. Görevi kabul edince ekranınızda görev yerini gösteren bir **harita oku** çıkar. Oka sağ tıklayarak kapatabilirsiniz; oyundan çıkıp girince ok kaybolursa `.gorev` yazınca yeniden gösterilir.
 2. Hedef yaratıkları öldürün. Her öldürmede üzerinizde sayaç çıkar (örneğin "Phoenix 3/7").
-3. Görev bitince "Görevinizi bitirdiniz, Martie Peterson'a geri dönün" yazar. Martie Peterson'a çift tıklayınca ödülünüz çantanıza gelir ve bir sonraki görevi alabilirsiniz.
+3. Görev bitince "Görevinizi bitirdiniz, Martie Peterson'a geri dönün" yazar ve ok kalkar. Martie Peterson'a çift tıklayınca ödülünüz çantanıza gelir ve bir sonraki görevi alabilirsiniz.
 
 `.gorev` ya da `.quest` yazarak aktif görevinizin hedefini, yerini ve kaç tane öldürdüğünüzü görebilirsiniz.
 

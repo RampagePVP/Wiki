@@ -58,7 +58,7 @@ Rampage PvP'de büyülerin çoğu klasik UO gibi çalışır ama PvP için önem
 
 ## Teleport (Rel Por)
 
-* Mana 15, Magery 30, büyü süresi 1,2 sn.
+* Mana 9, Magery 30, büyü süresi 1,2 sn.
 * Işınlanacağın yer bulunduğun yerden en fazla 5 birim yüksekte olabilir; hedef en fazla 14 kare uzakta olmalı.
 * **Oyuncuların üstüne teleport olunamaz.** Bu kural herkes için geçerlidir; Manticore'a binmiş olsan da oyuncuya ışınlanamazsın.
 * **Hayvanlara, bineklere ve korunan canavarlara** teleport olmak için **Manticore**'a binmiş olman gerekir.

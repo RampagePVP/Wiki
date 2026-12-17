@@ -34,6 +34,7 @@ Safe alandaki **Potion Stone**'a çift tıklayınca (en fazla 5 kare uzaktan) ç
 ## Silaha zehir sürme (Deadly Poison)
 
 * Deadly Poison'a çift tıklayıp çantandaki bir kılıç ya da fencing türü silahı seç. Baltalardan sadece **Executioner's Axe**, **Large Battle Axe** ve **War Axe**'a sürülebilir; **Axe**, **Battle Axe**, **Double Axe** ve **Two Handed Axe**'a zehir sürülemez. Topuz silahlarına da zehir sürülemez.
+* War modundayken zehir sürülemez ("War modunda zehir sürülemez."); önce Peace'e geç. Potion harcanmaz.
 * Zehir **2 saniyede** sürülür. Bu sırada büyü yaparsan, yetenek kullanırsan, hasar alırsan ya da War/Peace değiştirirsen işlem iptal olur.
 * Sürülen zehir belli sayıda vuruş işler: **Warrior** ünvanlı oyuncunun sürdüğü zehir **4**, diğerlerinin **3** vuruş. Kaç vuruş kaldığı silaha tıklayınca yazar.
 * Hedef zehirli değilse zehir **kesin** işler ve 1 vuruş hakkı düşer. Hedef zaten zehirliyse hak harcanmaz. Bütün sınıflara aynı şekilde işler.
@@ -72,7 +73,7 @@ Bandaja çift tıklayıp kendini ya da en fazla 4 kare uzaktaki birini seçersin
 | Diriltme        | Healing ve Anatomy 80, 5 bandaj | Ev içinde ya da ev içinden yapılamaz                                                              |
 
 * Bandaj sürerken **3 saniye büyü atamazsın**. Bandaj işlemeden önce büyüye başlarsan bandajın yırtılır ("Büyüye başladığınız için bandajınız yırtıldı."). **Magic Arrow** bandajı yırtmaz.
-* Bandaj sürerken hasar alırsan bandaj yırtılabilir ("bandajları yırtılır"); armorun yüksekse bu daha az olur. Harm büyüsü bandajı daha sık yırtar.
+* Bandaj sürerken hasar alırsan bandaj yırtılabilir ("bandajları yırtılır"); armorun yüksekse bu daha az olur. Silah vuruşları bandajı büyü hasarından çok daha seyrek yırtar. Harm büyüsü bandajı daha sık yırtar, Fire Field her zaman yırtar.
 * Parablow ile felçliyken bandaj kullanamazsın.
 * Bandaj yaklaşık 4 saniyede işler. İşledikten sonra yeni bandaj için beklemen gerekir: kendine bandajda **10 saniye**, başkasına bandajda **8 saniye** (DEX'in 35'in altındaysa 12 / 9 saniye).
 * Katil ya da suçlu birini iyileştiren ya da dirilten oyuncu criminal olur.

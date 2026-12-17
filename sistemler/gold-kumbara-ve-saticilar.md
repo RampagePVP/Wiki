@@ -173,12 +173,13 @@ Magic Ingot oyundan kaldırıldı; elinizdeki ve deponuzdaki Magic Ingot'lar ayn
 
 **Ödüller** (sadece safe alanda alınır):
 
-| Ödül                             | Hediye bileti |
-| -------------------------------- | ------------- |
-| 20 Değerli Hazine                | 2.500         |
-| 1.000 Binek Res Scroll           | 3.250         |
-| Rastgele bir Ranger set parçası  | 15.000        |
-| Rastgele bir Godness set parçası | 15.000        |
+| Ödül                                | Hediye bileti |
+| ----------------------------------- | ------------- |
+| 20 Değerli Hazine                   | 2.500         |
+| 1.000 Binek Res Scroll              | 3.250         |
+| Rastgele bir Ranger set parçası     | 15.000        |
+| Rastgele bir Godness set parçası    | 15.000        |
+| 1 adet +15 Bag (rastgele +15 silah) | 500           |
 
 {% hint style="warning" %}
 Çevirme işlemi geri alınamaz. Listede olmayan eşyalar çevrilmez; yanlış eşyayı seçmemeye dikkat edin.

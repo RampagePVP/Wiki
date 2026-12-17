@@ -58,7 +58,7 @@ Safe Alan'a dönünce `.depo` menüsündeki **Hepsini Yatır**'a basın. Hazine 
 | Ganimet      | Her hazine için ayrı bir **Define Avcisi Ganimeti** çantasıyla bankanıza gelir; kasayı kendiniz açtığınızdakiyle aynıdır                                        |
 | Aynı anda    | İki tür birlikte en fazla **20** hazine yolda olabilir                                                                                                          |
 | Kabul edilen | Açılmamış Ender Hazine ve Değerli Hazine sandıkları (haritaya çevrilmiş sandıklar, Belirsiz Sandık ve Görev Kasası alınmaz)                                     |
-| Yabani binek | Avcıyla açılan hazinelerde çıkmaz                                                                                                                               |
+| Binek        | Ender Hazinede avcı, koruyucunun çıkaracağı bineği de aynı şansla seçip figür olarak ganimet çantasına koyar. Değerli Hazine Sandığında binek gelmez.           |
 | Kim kullanır | Sadece eşyanın sahibi                                                                                                                                           |
 | Süre bitince | Yeni sandık verilemez; yoldaki hazineler yine gelir                                                                                                             |
 
