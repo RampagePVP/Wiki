@@ -77,4 +77,5 @@ Bandaja çift tıklayıp kendini ya da en fazla 4 kare uzaktaki birini seçersin
 * Parablow ile felçliyken bandaj kullanamazsın.
 * Bandaj yaklaşık 4 saniyede işler. İşledikten sonra yeni bandaj için beklemen gerekir: kendine bandajda **10 saniye**, başkasına bandajda **8 saniye** (DEX'in 35'in altındaysa 12 / 9 saniye).
 * Katil ya da suçlu birini iyileştiren ya da dirilten oyuncu criminal olur.
+* Order ve Chaos guildlerinin üyeleri başka guildlerin üyelerine, Tarafsız guild üyeleri ve guildsiz oyuncular da Order/Chaos guild üyelerine bandaj yapamaz (bkz. **Guild** sayfası, "Order / Chaos yardım engeli").
 * Golemler bandajla iyileştirilemez. Hayvanlar için Veterinary ve Animal Lore kullanılır.

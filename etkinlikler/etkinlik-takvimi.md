@@ -31,6 +31,7 @@ Bu etkinliklerin sabit bir saati yoktur. GM'ler açtığında bütün oyunculara
 | Etkinlik               | Tür                                 | Sayfa                                  |
 | ---------------------- | ----------------------------------- | -------------------------------------- |
 | Capture The Flag (CTF) | Takım, bayrak kapma                 | CTF sayfası                            |
+| Takım Turnuvası        | 2vs2 / 3vs3 / 4vs4 eleme turnuvası  | Takım Turnuvası sayfası                |
 | Köprü Savaşı           | Takımlı binek savaşı (GM açar)      | Köprü Savaşı sayfası                   |
 | Zar                    | GM'nin yönettiği zar oyunu          | Mini Etkinlikler sayfası               |
 | Survivor of Ilshenar   | Hazır kitle hayatta kalma savaşı    | Survivor of Ilshenar sayfası           |
@@ -93,7 +94,7 @@ Mini etkinliklerin çoğunda kazanan şu ödülleri alır (her etkinliğin sayfa
 
 | Ödül         | Açıklama                                               |
 | ------------ | ------------------------------------------------------ |
-| Banka Checki | **5.000.000** gold                                     |
+| Banka Checki | **2.500.000** gold                                     |
 | Random Egg   | **2** adet; safe alanda açılır, rastgele binek çıkarır |
 
-CTF ve Köprü Savaşı'nda kazanan takımın her üyesi **3.000.000** gold check ve **1** Random Egg alır.
+CTF ve Köprü Savaşı'nda kazanan takımın her üyesi **1.500.000** gold check ve **1** Random Egg alır.

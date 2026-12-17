@@ -45,7 +45,7 @@ Safe Alan'a dönünce `.depo` menüsündeki **Hepsini Yatır**'a basın. Hazine 
 
 ## Define Avcısı
 
-**Define Avcısı**, Ender Hazine ve Değerli Hazine sandıklarınızı sizin yerinize açan 7 günlük bir eşyadır. Dövüşmenize gerek yoktur: siz oyundayken (AFK olsanız bile) hazinelerinizi açar ve ganimeti bankanıza getirir.
+**Define Avcısı**, Ender Hazine ve Değerli Hazine sandıklarınızı sizin yerinize açan 7 günlük bir eşyadır. Dövüşmenize gerek yoktur: siz **safe alanda** ve oyundayken (AFK olsanız bile) hazinelerinizi açar ve ganimeti bankanıza getirir.
 
 1. Ender Hazine ya da Değerli Hazine sandıklarınızı çantanıza koyun.
 2. Define Avcısı'na çantanızdayken çift tıklayın. Menüde kalan süre, yoldaki hazineler ve çantanızdaki sandık sayıları yazar.
@@ -63,7 +63,7 @@ Safe Alan'a dönünce `.depo` menüsündeki **Hepsini Yatır**'a basın. Hazine 
 | Süre bitince | Yeni sandık verilemez; yoldaki hazineler yine gelir                                                                                                             |
 
 {% hint style="warning" %}
-Avcı sadece **siz oyundayken** çalışır. Oyundan çıkarsanız (bağlantı kopması dahil) o ana kadar gelen ganimetler bankanızda kalır; açılmamış sandıklar bankanıza, ücretleri kumbaranıza geri verilir.
+Avcı sadece **siz safe alandayken ve oyundayken** çalışır; sandıkları da yalnız safe alanda verebilirsiniz. Safe alandan çıkarsanız ya da oyundan çıkarsanız (bağlantı kopması dahil) o ana kadar gelen ganimetler bankanızda kalır; açılmamış sandıklar bankanıza, ücretleri kumbaranıza geri verilir.
 {% endhint %}
 
 ## Ganimet
@@ -78,7 +78,7 @@ Her kasadan bazı eşyalar her zaman çıkar, bazıları ise şansa bağlıdır.
 ### Değerli Hazine Sandığı
 
 * **Her zaman:** gold çeki, Belirsiz Sandık, Armorer Helm (Bone), Olgun Ostard Egg, Binek Res Scroll, Upgrade Scroll (+12), Binek Armor / Dex / Str belgeleri.
-* **Şansa bağlı:** Random Egg, Armorer Helm (Orc), +12 ve +15 silah çantası, Light Bow, Mage Shield, Solo Dungeon Key, Party Statue, Magic Log.
+* **Şansa bağlı:** Armorer Helm (Orc), +12 ve +15 silah çantası, Light Bow, Mage Shield, Solo Dungeon Key, Party Statue, Magic Log.
 * **Nadir:** Advanced Golem figürü, Stat Full belgesi.
 
 ### Görev Kasası
@@ -89,7 +89,7 @@ Her kasadan bazı eşyalar her zaman çıkar, bazıları ise şansa bağlıdır.
 ### Ender Hazine
 
 * **Her zaman:** Değerli Hazine Sandığı, Random Egg, +15 silah çantası, Upgrade Scroll (+15), Solo Dungeon Key, Advanced Golem figürü, Puzzle Parça Çantası, Mage Scroll (Arch), gold çeki, Deed of Storm, Binek Res Scroll, Magic Log, Str / Dex / Binek Armor belgeleri.
-* **Şansa bağlı:** fazladan Random Egg, Ranger ve Godness set parçası, Critical Stone, Stat Full belgesi.
+* **Şansa bağlı:** Ranger ve Godness set parçası, Critical Stone, Stat Full belgesi.
 
 ## Hazine yükseltme (Haydut)
 

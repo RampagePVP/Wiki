@@ -15,21 +15,21 @@ Guild kudret puanının ne işe yaradığı **Guild** sayfasında anlatılıyor.
 
 ## Önemli canavarlar
 
-| Canavar                 | Nerede                                                           | Ganimet                                                                   |
-| ----------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Dark Blood Monk (güçlü) | Neredeyse bütün dungeonlar                                       | Set belgeleri, scroll, sandık… (**Raid ve Set Elde Etme** sayfası)        |
-| Daemon of Might (güçlü) | 10 dungeonda birer tane                                          | 25k gold çeki, Belirsiz Sandık (**Bosslar** sayfası)                      |
-| Hazine Ejderhası        | Dungeonlar                                                       | Puzzle Parça Çantası, 5k gold çeki, Belirsiz Sandık (**Bosslar** sayfası) |
-| Gyrados (güçlü)         | Despise, Deceit, Destard, Fire, Ice, Hythloth, Wrong, Wastelands | 5k gold çeki ve Binek Res Scroll                                          |
-| Brahman (güçlü)         | Despise, Wrong, Hythloth, Deceit, Destard, Fire, Wastelands      | 5k gold çeki; bazen Str, Dex ya da Binek Armor Deed                       |
-| Hashade (güçlü)         | Despise, Wrong, Deceit, Destard, Ice, Hythloth, Fire, Wastelands | 5k gold çeki; bazen Str, Dex ya da Binek Armor Deed                       |
-| Planar (güçlü)          | Despise, Deceit, Ice, Hythloth, Wrong, Destard, Wastelands       | 5k gold çeki; bazen Upgrade Scroll (+9, daha nadir +12)                   |
-| Penon (güçlü)           | Destard, Fire, Hythloth, Despise, Deceit, Ice, Wrong, Wastelands | 5k gold çeki                                                              |
-| Uruk-Hai                | Destard                                                          | 25k gold çeki ve Belirsiz Sandık                                          |
-| Spawn Koruyucu          | Ilshenar, Wastelands, Ocllo Island                               | —                                                                         |
-| Spawn Büyücüsü          | Ilshenar, Wastelands, Ocllo Island                               | Robe, şapka ve bot (değersiz)                                             |
-| Rotting Corpse          | Hemen her dungeon, Ilshenar, Wastelands                          | Gold                                                                      |
-| Orc Bomber              | Ilshenar, Wastelands, Destard, Deceit, Ice Dungeon ve diğerleri  | Biraz gold, elma                                                          |
+| Canavar                 | Nerede                                                           | Ganimet                                                                     |
+| ----------------------- | ---------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Dark Blood Monk (güçlü) | Neredeyse bütün dungeonlar                                       | Set belgeleri, scroll, sandık… (**Raid ve Set Elde Etme** sayfası)          |
+| Daemon of Might (güçlü) | 10 dungeonda birer tane                                          | 12,5k gold çeki, Belirsiz Sandık (**Bosslar** sayfası)                      |
+| Hazine Ejderhası        | Dungeonlar                                                       | Puzzle Parça Çantası, 2,5k gold çeki, Belirsiz Sandık (**Bosslar** sayfası) |
+| Gyrados (güçlü)         | Despise, Deceit, Destard, Fire, Ice, Hythloth, Wrong, Wastelands | 2,5k gold çeki ve Binek Res Scroll                                          |
+| Brahman (güçlü)         | Despise, Wrong, Hythloth, Deceit, Destard, Fire, Wastelands      | 2,5k gold çeki; bazen Str, Dex ya da Binek Armor Deed                       |
+| Hashade (güçlü)         | Despise, Wrong, Deceit, Destard, Ice, Hythloth, Fire, Wastelands | 2,5k gold çeki; bazen Str, Dex ya da Binek Armor Deed                       |
+| Planar (güçlü)          | Despise, Deceit, Ice, Hythloth, Wrong, Destard, Wastelands       | 2,5k gold çeki; bazen Upgrade Scroll (+9, daha nadir +12)                   |
+| Penon (güçlü)           | Destard, Fire, Hythloth, Despise, Deceit, Ice, Wrong, Wastelands | 2,5k gold çeki                                                              |
+| Uruk-Hai                | Destard                                                          | 12,5k gold çeki ve Belirsiz Sandık                                          |
+| Spawn Koruyucu          | Ilshenar, Wastelands, Ocllo Island                               | —                                                                           |
+| Spawn Büyücüsü          | Ilshenar, Wastelands, Ocllo Island                               | Robe, şapka ve bot (değersiz)                                               |
+| Rotting Corpse          | Hemen her dungeon, Ilshenar, Wastelands                          | Gold                                                                        |
+| Orc Bomber              | Ilshenar, Wastelands, Destard, Deceit, Ice Dungeon ve diğerleri  | Biraz gold, elma                                                            |
 
 Gyrados, Brahman, Hashade, Planar ve Penon; Flamestrike, Energy Bolt, Harm, Fireball ve Poison atar. Üzerlerine tıklayınca ne düşürdükleri ("\[Loot: …]") görünür.
 

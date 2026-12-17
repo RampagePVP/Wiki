@@ -74,16 +74,16 @@ Bir zindan yaratığına vurmaya başlayınca ekranın sol altında **seviye çu
 
 `.seviye` menüsünden, safe alanda alınır. Her ödül **hesap başına bir kez** alınır. Rampage Coin hesabınıza eklenir; eşyalar bankanızdaki "Zindan Seviye N Ödülü" çantasına konur.
 
-| Seviye | Ödül                                                             |
-| ------ | ---------------------------------------------------------------- |
-| 5      | 10.000.000 gold, 2 Random Egg, 1 Ender Hazine                    |
-| 10     | 50 Rampage Coin, 20.000.000 gold, 2 Ender Hazine                 |
-| 15     | 75 Rampage Coin, 3 Random Egg, 3 Ender Hazine                    |
-| 20     | 100 Rampage Coin, 50.000.000 gold, 4 Ender Hazine                |
-| 25     | 150 Rampage Coin, 5 Random Egg, 5 Ender Hazine                   |
-| 30     | 300 Rampage Coin, 100.000.000 gold, 5 Random Egg, 6 Ender Hazine |
+| Seviye | Ödül                                                            |
+| ------ | --------------------------------------------------------------- |
+| 5      | 5.000.000 gold, 2 Random Egg, 1 Ender Hazine                    |
+| 10     | 50 Rampage Coin, 10.000.000 gold, 2 Ender Hazine                |
+| 15     | 75 Rampage Coin, 3 Random Egg, 3 Ender Hazine                   |
+| 20     | 100 Rampage Coin, 25.000.000 gold, 4 Ender Hazine               |
+| 25     | 150 Rampage Coin, 5 Random Egg, 5 Ender Hazine                  |
+| 30     | 300 Rampage Coin, 50.000.000 gold, 5 Random Egg, 6 Ender Hazine |
 
-Toplam: **675 Rampage Coin**, 180.000.000 gold, 15 Random Egg, 21 Ender Hazine.
+Toplam: **675 Rampage Coin**, 90.000.000 gold, 15 Random Egg, 21 Ender Hazine.
 
 ## Uyanış ve bosslar
 
@@ -108,13 +108,13 @@ Bütün bosslar seviye 30'dur ve çok güçlüdür; grupla gidin.
 **Boss ödülleri** (bossa vuran ilk 5 oyuncunun her birine ayrı ayrı):
 
 * Zindan Puanı (boss seviyesi × 15)
-* **1.000.000 gold** çeki
+* **500.000 gold** çeki
 * Şansınız yaver giderse **2–5 Rampage Coin** (seviyeniz arttıkça şansınız artar)
 * Çantanıza **Zindan Boss Ganimeti** çantası:
   * Her zaman: 150 Lanetli Kemik, 10 Binek Resurrection Scroll, 1 Ender Hazine, 1 Random Egg
   * Ana ödüller: Random Egg, Ranger set parçası, Godness set parçası, Ender Hazine, Upgrade Scroll, Str/Dex/Armor binek deed'leri, Stat Full Deed. Her birinin şansı ayrı atılır, birkaçı birlikte çıkabilir; hiçbiri tutmazsa biri kesin verilir. Yani her bosstan **en az bir** ana ödül alırsınız.
   * Ek şans (ana ödülün üstüne): **Critical Stone**, **+15 silah** ve büyük ikramiye (Ender Hazine ve Random Egg)
-* **Despise, Deceit ve Destard** bosslarında "her zaman" kısmı **iki katıdır** ve bu bosslardan nadiren **Baihu** düşer (boss başına bir tane; kazanan, ödül alanlar arasından rastgele seçilir).
+* **Despise, Deceit ve Destard** bosslarında "her zaman" kısmındaki Lanetli Kemik ve Binek Resurrection Scroll **iki katıdır** ve bu bosslardan nadiren **Baihu** düşer (boss başına bir tane; kazanan, ödül alanlar arasından rastgele seçilir).
 
 ## Baihu (zindan bineği)
 

@@ -34,6 +34,8 @@ Bütün binek yumurtaları **çantanızda** ve **safe alanda** açılır. Yumurt
 
 Random Egg'den nadiren **market binekleri** de çıkabilir.
 
+**Nadir binek garantisi:** Lamassu ve market binekleri nadir sayılır. Hesabınızda son nadir binekten sonra açtığınız **200. yumurtadan** kesin nadir binek çıkar; sayaç hesap başınadır ve nadir binek çıkınca (şansla ya da garantiyle) sıfırlanır. Normal binek çıktığında ekrana nadir şansı, son nadirden beri açtığınız yumurta sayısı ve garantiye kalan yumurta sayısı yazar.
+
 **Nereden:** Satın almanın tek yolu **Binek Eritme Taşı**'dır (aşağıda). Ayrıca CTF ve birçok etkinliğin ödülü, haftalık taming birinciliği, boss'lar ve dungeon ödülleri.
 
 ### Diğer yumurtalar

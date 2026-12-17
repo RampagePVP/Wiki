@@ -37,18 +37,23 @@ Kumbara 1.900.000.000'a ulaştığında kumbaraya çift tıklarsanız fazlası *
 
 ## Banka çekleri
 
-Banka çekleri, üzerinde gold tutarı yazan belgelerdir. Tıklayınca tutar görünür.
+Banka çekleri, üzerinde gold tutarı yazan belgelerdir. Tıklayınca tutar görünür. Ödül ve ganimetlerden çıkan gold çekleri 17.12.2026'da yarıya indirildi.
 
-| Çek               | Tutar                                                      |
-| ----------------- | ---------------------------------------------------------- |
-| Banka Checki 5k   | 5.000                                                      |
-| Banka Checki 25k  | 25.000                                                     |
-| Banka Checki 100k | 100.000                                                    |
-| Banka Checki 250k | 250.000                                                    |
-| Banka Checki 500k | 500.000                                                    |
-| Banka Checki 1m   | 1.000.000                                                  |
-| Banka Checki 5M   | 5.000.000                                                  |
-| Banka Checki      | Kumbara menüsünden ya da sistemden çıkan istediğiniz tutar |
+| Çek                | Tutar                                                      |
+| ------------------ | ---------------------------------------------------------- |
+| Banka Checki 2.5k  | 2.500                                                      |
+| Banka Checki 5k    | 5.000                                                      |
+| Banka Checki 12.5k | 12.500                                                     |
+| Banka Checki 25k   | 25.000                                                     |
+| Banka Checki 50k   | 50.000                                                     |
+| Banka Checki 100k  | 100.000                                                    |
+| Banka Checki 125k  | 125.000                                                    |
+| Banka Checki 250k  | 250.000                                                    |
+| Banka Checki 500k  | 500.000                                                    |
+| Banka Checki 1m    | 1.000.000                                                  |
+| Banka Checki 2.5M  | 2.500.000                                                  |
+| Banka Checki 5M    | 5.000.000                                                  |
+| Banka Checki       | Kumbara menüsünden ya da sistemden çıkan istediğiniz tutar |
 
 * **Bozdurmak:** Çeke çift tıklayın, tutar kumbaranıza eklenir. Bankanızda kumbara olmalıdır.
 * Kumbara menüsünde oluşturulan çekler kaybolmaz (newbie) özelliktedir.
@@ -148,28 +153,28 @@ Magic Ingot oyundan kaldırıldı; elinizdeki ve deponuzdaki Magic Ingot'lar ayn
 
 **Eşya çevirmek:** Menüde **Çöp at**'a basın, çantanızdaki eşyayı seçin (kutuya en fazla 2 kare uzakta olmalısınız). Eşya silinir, karşılığı kadar hediye bileti çantanıza gelir. Hedef imleci kendiliğinden yeniden açılır.
 
-| Eşya                                                 | Hediye bileti      |
-| ---------------------------------------------------- | ------------------ |
-| +15 silahlar (Heavy Crossbow ve Quarter Staff hariç) | 100                |
-| Black Staff of Might                                 | 100                |
-| +12 silahlar                                         | 7–15 (silaha göre) |
-| +9 silahlar                                          | 2–7 (silaha göre)  |
-| Heavy Crossbow +9 / +12                              | 20 / 30            |
-| Lance +9 / +12                                       | 12 / 7             |
-| Mage Shield                                          | 25                 |
-| Armorer Helm                                         | 5                  |
-| Stat Full belgesi                                    | 100                |
-| Advanced Golem figürü                                | 20                 |
-| Olgun Ostard Egg                                     | 20                 |
-| Gold Key                                             | 30                 |
-| Değerli Hazine Sandığı                               | 10                 |
-| Belirsiz Sandık                                      | 2                  |
-| Solo Dungeon Key, Deed of Storm                      | 10                 |
-| Upgrade Scroll +15                                   | 5                  |
-| Upgrade Scroll +12                                   | 4                  |
-| Mage Scroll (Arch)                                   | 7                  |
-| Magic Log                                            | 7                  |
-| Binek Armor, Str ve Dex belgeleri                    | 2                  |
+| Eşya                              | Hediye bileti      |
+| --------------------------------- | ------------------ |
+| +15 silahlar                      | 100                |
+| Black Staff of Might              | 100                |
+| +12 silahlar                      | 7–15 (silaha göre) |
+| +9 silahlar                       | 2–7 (silaha göre)  |
+| Heavy Crossbow +9 / +12           | 20 / 30            |
+| Lance +9 / +12                    | 12 / 7             |
+| Mage Shield                       | 25                 |
+| Armorer Helm                      | 5                  |
+| Stat Full belgesi                 | 100                |
+| Advanced Golem figürü             | 20                 |
+| Olgun Ostard Egg                  | 20                 |
+| Gold Key                          | 30                 |
+| Değerli Hazine Sandığı            | 10                 |
+| Belirsiz Sandık                   | 2                  |
+| Solo Dungeon Key, Deed of Storm   | 10                 |
+| Upgrade Scroll +15                | 5                  |
+| Upgrade Scroll +12                | 4                  |
+| Mage Scroll (Arch)                | 7                  |
+| Magic Log                         | 7                  |
+| Binek Armor, Str ve Dex belgeleri | 2                  |
 
 **Ödüller** (sadece safe alanda alınır):
 

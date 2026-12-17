@@ -72,9 +72,9 @@ Parti liderinin çantasına bir **Zindan Bitirici** konur. Çift tıklanırsa zi
 
 Big Boss öldüğünde bütün sunucuya duyuru yapılır ve zindandaki **her parti üyesi** şunları alır:
 
-* **25.000 gold** Banka Çeki
+* **12.500 gold** Banka Çeki
 * **Zindan ödül çantası**
 
 Ardından parti 10 saniye içinde safe alana gönderilir.
 
-**Zindan ödül çantasından çıkanlar:** Puzzle Parça Çantası, 1m gold çekleri, Silah Çantası (+15), Ranger set parçası, Godness set parçası, Random Egg, Golem (Advanced), Stat Full Deed, Değerli Hazine Sandığı, Ender Hazine, Armorer Helm (Orc) ve (Bone), Solo Dungeon Key, Binek Res Scroll ve Binek Armor / Dex / Str Deed.
+**Zindan ödül çantasından çıkanlar:** Puzzle Parça Çantası, 1m gold çeki, Silah Çantası (+15), Ranger set parçası, Godness set parçası, Random Egg, Golem (Advanced), Stat Full Deed, Değerli Hazine Sandığı, Ender Hazine, Armorer Helm (Orc) ve (Bone), Solo Dungeon Key, Binek Res Scroll ve Binek Armor / Dex / Str Deed.

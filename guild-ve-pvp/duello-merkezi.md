@@ -110,11 +110,11 @@ Arenadan çıkılamaz. Maç sırasında oyundan çıkan oyuncu **elenir** (eşya
 
 | Rütbe     | Ödül                                                                          |
 | --------- | ----------------------------------------------------------------------------- |
-| Savaşçı   | 6.250.000 gold                                                                |
-| Gladyatör | 12.500.000 gold                                                               |
-| Şampiyon  | 25.000.000 gold                                                               |
-| Efsane    | 37.500.000 gold + Random Egg                                                  |
-| Rampage   | 50.000.000 gold + [Bloodwing](../binekler/ozel-binekler.md) + 500 Honor Point |
+| Savaşçı   | 3.125.000 gold                                                                |
+| Gladyatör | 6.250.000 gold                                                                |
+| Şampiyon  | 12.500.000 gold                                                               |
+| Efsane    | 18.750.000 gold + Random Egg                                                  |
+| Rampage   | 25.000.000 gold + [Bloodwing](../binekler/ozel-binekler.md) + 500 Honor Point |
 
 ## Düelloları izlemek
 

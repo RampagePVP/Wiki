@@ -8,6 +8,7 @@ Rampage PvP'de büyülerin çoğu klasik UO gibi çalışır ama PvP için önem
 * Büyüye başlarken elinde büyü kitabı varsa sol elin boşaltılır; değilse elindeki silah ve kalkan çıkarılır. Staff of Mage ve büyü asası türü silahlar elinde kalır.
 * Safe alandaki (koruma alanındaki) bir oyuncuya saldırı büyüsü atılamaz. Duvar ve alan büyüleri (Wall of Stone, Fire Field, Poison Field, Paralyze Field, Energy Field) safe alana, evlerin 10 kare, moongate'lerin 7 kare ve dispeller'ların 9 kare çevresine atılamaz.
 * Bandaj kullanırken 3 saniye büyü atamazsın; bandajla birini dirilttikten sonra da kısa bir süre büyü atamazsın.
+* Order ve Chaos guildlerinin üyeleri başka guildlerin üyelerine; Tarafsız guild üyeleri ve guildsiz oyuncular da Order/Chaos guild üyelerine **Heal, Greater Heal, Cure, Arch Cure ve Resurrection** atamaz (bkz. **Guild** sayfası, "Order / Chaos yardım engeli").
 * Oyuncunun başlattığı bazı büyüler kapalıdır ("Kapali."):
 
 | Kapalı büyüler                                                                                                                                                                                                                            |

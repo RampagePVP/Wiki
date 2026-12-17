@@ -33,7 +33,7 @@ Bu yaratıklara karşı Flamestrike, Energy Bolt, Explosion gibi doğrudan hasar
 * Flamestrike, Energy Bolt ve Poison atar. Üzerine tıklayınca son saldıranın adı görünür.
 * Öldüğünde kaç kişinin saldırdığı ve **en çok hasarı veren** oyuncu bütün sunucuya duyurulur.
 
-**Ganimet:** Ender Hazine, 500k ve 250k gold çekleri, Silah Çantası (+15), Golem (Advanced), Random Egg, Solo Dungeon Key; nadiren Stat Full Deed.
+**Ganimet:** Ender Hazine, 500k ve 250k gold çeki, Silah Çantası (+15), Golem (Advanced), Solo Dungeon Key; nadiren Stat Full Deed.
 
 ## Sargeras
 
@@ -46,7 +46,7 @@ Ghost Ostard'ı tam güce ulaşmış bir oyuncunun bineği öldürülürse, Ghos
 * Canı çok azalınca kendini iyileştirir.
 * Öldüğünde onu kesen oyuncu bütün sunucuya duyurulur.
 
-**Ganimet:** 1m gold çekleri, Stat Full Deed, Ranger ve Godness set parçaları, Silah Çantası (+15), Ender Hazine, Puzzle Parça Çantası, Random Egg, Solo Dungeon Key, Party Statue, Binek Res Scroll, Upgrade Scroll (+12) ve Magic Log.
+**Ganimet:** 500k gold çekleri, Stat Full Deed, Ranger ve Godness set parçaları, Silah Çantası (+15), Ender Hazine, Puzzle Parça Çantası, Random Egg, Solo Dungeon Key, Party Statue, Binek Res Scroll, Upgrade Scroll (+12) ve Magic Log.
 
 ## Dark Blood Monk
 
@@ -58,14 +58,14 @@ Dungeonlarda en sık karşılaşılan boss türü yaratıktır ve set belgelerin
 * Çok dayanıklıdır; Explosion atar. Tıklayınca "\[Loot: Guild Kudret]" yazar.
 * Öldüren oyuncunun guildine diğer yaratıklardan çok daha fazla **guild kudret puanı** kazandırır. Öldüren oyuncu ayrıca fame kazanır.
 
-**Ganimet:** 25k gold çeki ve Belirsiz Sandık. Öldüren oyuncunun çantasına ayrıca bol miktarda **Lanetli Kemik** ve 1 **Daemon Kemiği** gelir (**Zanaat (Craft)** sayfası).
+**Ganimet:** 12,5k gold çeki ve Belirsiz Sandık. Öldüren oyuncunun çantasına ayrıca bol miktarda **Lanetli Kemik** ve 1 **Daemon Kemiği** gelir (**Zanaat (Craft)** sayfası).
 
 ## Hazine Ejderhası
 
 * Dungeonlarda birçok noktada çıkar. Tıklayınca "(Hazine Haritası)" ve ejderhanın adı görünür.
 * Energy Bolt ve Explosion atar.
 
-**Ganimet:** Her zaman Puzzle Parça Çantası ve 5k gold çeki; çoğu zaman Belirsiz Sandık.
+**Ganimet:** Her zaman Puzzle Parça Çantası ve 2,5k gold çeki; çoğu zaman Belirsiz Sandık.
 
 ## Ghost Ostard ile avlanmak
 

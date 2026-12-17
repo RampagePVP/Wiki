@@ -50,6 +50,7 @@
 * [Etkinlikler](etkinlikler/README.md)
   * [Etkinlik Takvimi](etkinlikler/etkinlik-takvimi.md)
   * [PvP Turnuvası](etkinlikler/pvp-turnuvasi.md)
+  * [Takım Turnuvası](etkinlikler/takim-turnuvasi.md)
   * [Capture The Flag (CTF)](etkinlikler/capture-the-flag-ctf.md)
   * [Quest ve Champion](etkinlikler/quest-ve-champion.md)
   * [Deathmatch](etkinlikler/deathmatch.md)

@@ -63,6 +63,15 @@ Destek yönü, guildin hangi guild eşyalarını kullanabileceğini belirler:
 | Guild pelerini | Yok      | Var          | Var          |
 | Guild bayrağı  | Yok      | Var          | Var          |
 
+### Order / Chaos yardım engeli
+
+Order ve Chaos guildlerinin üyeleri diğer guildlerle yardımlaşamaz. Engellenen yardımlar: **Heal**, **Greater Heal**, **Cure**, **Arch Cure**, **Resurrection** büyüleri ve **bandaj** (iyileştirme ve diriltme).
+
+* Order ya da Chaos guildinin üyesi, **başka bir guildin** üyesine bu yardımları yapamaz.
+* **Tarafsız** guildlerin üyeleri ve **guildsiz** oyuncular, Order ya da Chaos guildinin üyesine bu yardımları yapamaz.
+* Serbest olanlar: kendinize ve kendi guildinize yardım; Order/Chaos üyesinin guildsiz oyuncuya yardımı; guildsiz ve Tarafsız oyuncuların birbirine yardımı; NPC'lere ve bineklere yardım.
+* Engellenen büyü atılmadan kesilir, mana gitmez; bandaj harcanmaz. Arch Cure alanındaki engelli oyuncular temizlenmez, diğerleri temizlenir.
+
 ## Guild kudreti
 
 Guild kudreti guildin seviyesidir (1-10). Kudret arttıkça Guild Market'te yeni eşyalar açılır ve guild pelerini güçlenir. Kudret yükselince bütün sunucuya duyurulur.
@@ -125,7 +134,8 @@ Her guild üyesinin guilde özel bir atı vardır. Guildmaster'ın atı üyeleri
 * **Çağırma:** Guild taşının menüsünde 2. sayfadaki **"Guild Atı"** butonuna basın (taşa en fazla 2 kare yakın olmalısınız). At gelir ve üstüne binersiniz. Başka bir bineğe biniyorsanız önce inin.
 * **Gönderme:** At üstündeyken aynı butona basarsanız iner ve at geri gönderilir. Kendinize çift tıklayıp inerseniz at yerde kalır; butona basınca o at gelir.
 * At guildin rengini taşır; yerdeyken sadece zırhı ve örtüsü boyalıdır.
-* Her üyenin tek atı olur. Güçlü statlarla gelir, belgelerle **geliştirilemez**. Başkası binemez, ölürse diriltilemez (taştan yenisi çağrılır).
+* Her üyenin tek atı olur. Başkası binemez, ölürse diriltilemez (taştan yenisi çağrılır).
+* **Geliştirme:** At düşük statla gelir; Binek Armor, Str, Dex ve Stat Full belgeleriyle diğer binekler gibi geliştirilir. Geliştirme size kaydedilir: at silinip taştan yeniden çağrıldığında, figürden açıldığında ya da rütbeniz değişip at türü değiştiğinde statları korunur.
 * **Küçültme:** Animal Deed ile sadece sahibi küçültebilir. Figür size bağlıdır: yalnız siz açabilirsiniz, takas edilemez, başkasına ya da satıcıya verilemez, yere bırakılamaz; sadece kendi çantanızda ya da bankanızda durur. Taştan yeni at çağırırsanız figür geri alınır.
 * Guildden ayrılınca ya da atılınca at ve figürü silinir. Guildmaster olduğunuzda ya da guildmaster'lıktan çıktığınızda atınızı taştan yeniden çağırırsınız.
 * Atı görmek için güncel istemci dosyaları gerekir.
@@ -161,7 +171,7 @@ Guild Market'ten 5'li paket halinde alınır (kudret 5, 250.000 gold).
 
 ## Guild rengi
 
-Guildmaster, Master Menü'deki **"Guild rengi seç"** ile guildine bir renk seçer (24 renk). Üyelere tıklanınca **guild yazısı** bu renkte görünür; oyuncunun ismi normal renginde kalır. Aynı renk guild üyelerinin **Pazu Bandı**'nda ve **Guild Atı**'nda da görünür.
+Guildmaster, Master Menü'deki **"Guild rengi seç"** ile guildine bir renk seçer (43 renk). Üyelere tıklanınca **guild yazısı** bu renkte görünür; oyuncunun ismi normal renginde kalır. Aynı renk guild üyelerinin **Pazu Bandı**'nda ve **Guild Atı**'nda da görünür.
 
 * Ücretsizdir. Her renk aynı anda tek bir guilde ait olabilir. Başka guildin kullandığı renk "Dolu" olarak görünür.
 * "Guild rengini kaldır" ile renk bırakılır. Guild yıkılınca rengi boşa çıkar.

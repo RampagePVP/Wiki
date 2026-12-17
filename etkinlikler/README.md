@@ -4,6 +4,7 @@ Otomatik ve GM etkinlikleri: takvim, kurallar ve ödüller.
 
 * [Etkinlik Takvimi](etkinlik-takvimi.md)
 * [PvP Turnuvası](pvp-turnuvasi.md)
+* [Takım Turnuvası](takim-turnuvasi.md)
 * [Capture The Flag (CTF)](capture-the-flag-ctf.md)
 * [Quest ve Champion](quest-ve-champion.md)
 * [Deathmatch](deathmatch.md)

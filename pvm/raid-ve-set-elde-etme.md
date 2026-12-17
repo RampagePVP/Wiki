@@ -25,9 +25,9 @@ Dark Blood Monk, dungeonlarda birçok noktada sürekli yeniden çıkan güçlü 
 | Ne sıklıkla | Eşya                                                                                                                                                                                                                  |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Her zaman   | Puzzle Parça Çantası                                                                                                                                                                                                  |
-| Sık         | 25k gold çeki, Binek Res Scroll, **Deed of Storm**                                                                                                                                                                    |
+| Sık         | 12,5k gold çeki, Binek Res Scroll, **Deed of Storm**                                                                                                                                                                  |
 | Ara sıra    | Belirsiz Sandık, Upgrade Scroll (+12), Armorer Helm (Orc), Solo Dungeon Key, Değerli Hazine Sandığı, Silah Çantası (+12), Upgrade Scroll (+15), Mage Scroll (Arch), Binek Armor / Dex / Str Deed, Armorer Helm (Bone) |
-| Nadir       | Random Egg, Silah Çantası (+15), Party Statue, Magic Log, **Ranger set parçası**, **Godness set parçası**, Ender Hazine                                                                                               |
+| Nadir       | Silah Çantası (+15), Party Statue, Magic Log, **Ranger set parçası**, **Godness set parçası**, Ender Hazine                                                                                                           |
 | Çok nadir   | Golem (Advanced), Stat Full Deed                                                                                                                                                                                      |
 
 {% hint style="info" %}
@@ -39,7 +39,6 @@ Armorer Helm, içinde tam sağlam eşya olan ayrı bir çanta ("Loot Bag") olara
 ### Devil Set Deed ve Dragon Set Deed
 
 * Safe alandaki **Armor Stone** (gold ile; fiyatlar **Safe Alan Taşları ve Diğer Eşyalar** sayfasında)
-* Günlük Quest (21:00) ve GM'lerin açtığı ek Quest'lerin ödül çantaları (bkz. **Quest ve Champion**)
 * Survivor of Ilshenar (giriş kitinde sınıfına göre ve ödül çantasında)
 
 ### Ranger Set Deed ve Godness Set Deed: Ranger ve Godness Box
@@ -64,7 +63,7 @@ Belge almak için kutu ana çantanızda olmalıdır. Kutuya eklenen parça geri 
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Rastgele Ranger parçası  | Dark Blood Monk, Dungeon Chest, Solo Dungeon ödülü, Zindan ödülü, Sargeras, Ender Hazine, Rampage UO Reward (15.000 hediye bileti), Balık Etkinliği marketi |
 | Rastgele Godness parçası | Dark Blood Monk, Dungeon Chest, Solo Dungeon ödülü, Zindan ödülü, Sargeras, Ender Hazine, Rampage UO Reward (15.000 hediye bileti), Maden Etkinliği marketi |
-| Rastgele Dragon parçası  | Değerli Hazine Sandığı (çok nadir)                                                                                                                          |
+| Rastgele Dragon parçası  | Survivor of Ilshenar ödül çantası                                                                                                                           |
 
 **Rampage UO Reward** (Hediye Stoğu), safe alanda duran ödül kutusudur. Hediye biletleriyle sadece safe alanda alışveriş yapılır. Biletlerin nasıl kazanıldığı **Gold, Kumbara ve Satıcılar** sayfasında anlatılıyor.
 

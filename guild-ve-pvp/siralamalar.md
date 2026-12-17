@@ -13,6 +13,7 @@ Menüyü açtığınızda kendi sıranız da güncellenir. Sıranız görünmüy
 | Sekme                 | Neye göre sıralanır        | Sıfırlanma         | Birinciye ödül |
 | --------------------- | -------------------------- | ------------------ | -------------- |
 | Oyuncu Sıralaması     | Haftalık PvP puanı         | Her Pazar 23:30    | Var (ilk 3)    |
+| Deathmatch Sıralaması | Haftalık Deathmatch puanı  | Her Pazar 23:30    | —              |
 | Guild Sıralaması      | Guildin aylık puanı        | Her ayın 1'i 00:00 | Var            |
 | Duello Sıralaması     | Düello puanı               | Sıfırlanmaz        | —              |
 | Taming Sıralaması     | Haftalık taming puanı      | Her Pazar 23:30    | Var            |
@@ -29,11 +30,11 @@ Sütunlar: Oyuncu, Guild, **Haftalık P.**, **Genel P.**
 * **Genel puan** sıfırlanmaz; rütbenizi belirler (aşağıdaki "Rütbeler" bölümü).
 * Sıfırlamada haftanın **ilk 3** oyuncusunun bankasına bir ödül çantası gönderilir ve bütün sunucuya duyurulur. Oyunda olmayan oyuncular da alır.
 
-| Sıra | Ödül                                                                    |
-| ---- | ----------------------------------------------------------------------- |
-| 1.   | **15.000.000 gold check**, **5 Random Egg**, **6 Ender Hazine** sandığı |
-| 2.   | **10.000.000 gold check**, **3 Random Egg**                             |
-| 3.   | **5.000.000 gold check**, **2 Random Egg**                              |
+| Sıra | Ödül                                                                   |
+| ---- | ---------------------------------------------------------------------- |
+| 1.   | **7.500.000 gold check**, **5 Random Egg**, **6 Ender Hazine** sandığı |
+| 2.   | **5.000.000 gold check**, **3 Random Egg**                             |
+| 3.   | **2.500.000 gold check**, **2 Random Egg**                             |
 
 ## PvP öldürme puanı
 
@@ -55,6 +56,18 @@ Bir oyuncuyu öldürdüğünüzde puan almanız için:
 | Guild puanı (farklı guildden birini öldürdüyseniz) | +1     |
 
 Ölen oyuncu puan kaybetmez. Her öldürme bütün sunucuya duyurulur.
+
+{% hint style="info" %}
+**Deathmatch**'teki öldürmeler Oyuncu Sıralaması'na ve guild puanına sayılmaz; ayrı **Deathmatch Sıralaması**'na yazılır (aşağıda). Fame ve Honor Point yine kazanılır.
+{% endhint %}
+
+## Deathmatch Sıralaması
+
+`.top10` menüsündeki **Deathmatch Sıralaması** butonu ayrı bir pencere açar. Sütunlar: Oyuncu, Guild, **Haftalık P.**, **Toplam**. Pencerenin altında kendi puanınız ve sıfırlamaya kalan süre yazar.
+
+* Deathmatch alanında bir oyuncuyu öldürünce üstünüzde "+1 DEATHMATCH PUANI" yazar. Puan şartları yukarıdaki PvP öldürme puanıyla aynıdır (fame en az 7000, aynı kişiden 5 dakikada bir, kendi karakterleriniz sayılmaz).
+* Öldüren oyuncu yine **+250 fame** ve **5 Honor Point** alır; Oyuncu Sıralaması puanı ve guild puanı verilmez.
+* Haftalık puan her **Pazar 23:30**'da Oyuncu Sıralaması ile birlikte sıfırlanır. Toplam puan sıfırlanmaz.
 
 ## Rütbeler
 
@@ -97,7 +110,7 @@ Sütunlar: Oyuncu, Guild, **Binek Sayı** (bu hafta ehlileştirilen binek), **Pu
 
 * Binek ehlileştirdikçe bineğin türüne göre **1, 2 ya da 4** taming puanı kazanılır.
 * Her **Pazar 23:30**'da sıfırlanır.
-* Haftanın birincisine **10.000.000 gold check, Random Egg, Master Taming Staff ve 5 şarjlık taming staff şarjı** bankasına gönderilir.
+* Haftanın birincisine **5.000.000 gold check, Random Egg, Master Taming Staff ve 5 şarjlık taming staff şarjı** bankasına gönderilir.
 
 ## Etkinlik Sıralaması
 

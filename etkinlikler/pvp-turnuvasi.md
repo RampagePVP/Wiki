@@ -71,11 +71,11 @@ Her maç başında verilen potion çantasından önce **çantanızdaki bütün p
 | Kayıt olunca              | +1 PvP lig puanı                                                                  |
 | Kazandığınız her maç      | +1 PvP lig puanı                                                                  |
 | Şampiyon                  | +3 PvP lig puanı ve bir ödül çantası (sırt çantanıza konur)                       |
-| İkinci (finalde kaybeden) | **5.000.000 gold** Banka Checki, **1 Random Egg** (bankanıza) ve +1 PvP lig puanı |
+| İkinci (finalde kaybeden) | **2.500.000 gold** Banka Checki, **1 Random Egg** (bankanıza) ve +1 PvP lig puanı |
 
 **Şampiyonun ödül çantası:**
 
-* 1 Banka Checki (**10.000.000 gold**)
+* 1 Banka Checki (**5.000.000 gold**)
 * **3 Random Egg**
 * 1 Olgun Ostard Egg (açınca Frenzied Ostard çıkar)
 * 1 Advanced Golem figürü

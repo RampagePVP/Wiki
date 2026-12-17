@@ -30,11 +30,11 @@ Lig sıralaması `.top10` menüsündeki **Pvp Lig Sıralaması** sekmesinde gör
 
 Haftanın birincisi şunları alır:
 
-| Ödül                                                                      | Nereye gelir |
-| ------------------------------------------------------------------------- | ------------ |
-| "Pvp lig Birinciliği" çantası: **1.000.000 gold check** ve **Random Egg** | Banka        |
-| **Pvp Commander kanadı**                                                  | Banka        |
-| Kral unvanı ve kral komutları (bir hafta)                                 | Karakter     |
+| Ödül                                                                    | Nereye gelir |
+| ----------------------------------------------------------------------- | ------------ |
+| "Pvp lig Birinciliği" çantası: **500.000 gold check** ve **Random Egg** | Banka        |
+| **Pvp Commander kanadı**                                                | Banka        |
+| Kral unvanı ve kral komutları (bir hafta)                               | Karakter     |
 
 ### Pvp Commander kanadı
 

@@ -40,10 +40,10 @@ Köyün içindeki Dilek Taşı'na en fazla 4 kare uzaktan çift tıklayın. Her 
 * Üç dilekten birini seçersiniz: **Servet**, **Binek** ya da **Bereket**.
 * Zar atılır ve dileğiniz **Sıradan**, **İyi** ya da **Efsane** gelir.
 
-| Dilek   | Sıradan           | İyi                                     | Efsane               |
-| ------- | ----------------- | --------------------------------------- | -------------------- |
-| Binek   | 2 Random Egg      | 5 Random Egg                            | Dilek Bineği belgesi |
-| Bereket | 250.000 gold çeki | 1.000.000 gold çeki ve 1 Değerli Hazine | 5.000.000 gold çeki  |
+| Dilek   | Sıradan           | İyi                                   | Efsane               |
+| ------- | ----------------- | ------------------------------------- | -------------------- |
+| Binek   | 2 Random Egg      | 5 Random Egg                          | Dilek Bineği belgesi |
+| Bereket | 125.000 gold çeki | 500.000 gold çeki ve 1 Değerli Hazine | 2.500.000 gold çeki  |
 
 Servet dileğinin ödülleri Dilek Taşı'nın menüsünde yazar.
 

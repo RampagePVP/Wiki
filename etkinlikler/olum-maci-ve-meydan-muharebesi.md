@@ -49,6 +49,6 @@ Kırmızı ve Mavi iki takımın binekli savaşıdır. Rakip takımdan **20 öld
 
 **Bitiş ve ödül:** Skoru ilk **20** olan takım kazanır. Herkes safe alana döner, verilen atlar silinir. Kazanan takımın her üyesine:
 
-* 250.000 gold Banka Checki
+* 125.000 gold Banka Checki
 * 1 Random Egg
 * +5 etkinlik puanı

@@ -23,6 +23,10 @@ Deathmatch (Ölümsüz Alan), hafta içi 02:00 – 21:00, hafta sonu 02:30 – 2
 * **Zehirli binek safe alana gitmez.** Zehirli bir bineğin üstündeyseniz önce indirilirsiniz; size ait zehirli binekler sizi takip ediyor olsa bile ("all come") Deathmatch alanında kalır. "Zehirli bineğiniz Deathmatch alanında kaldı." yazar.
 * Tekrar girmek için **10 saniye** beklemelisiniz.
 
+## Deathmatch puanı
+
+Deathmatch'te öldürdüğünüz oyuncular Oyuncu Sıralaması'na ve guild puanına sayılmaz; ayrı **Deathmatch Sıralaması**'na yazılır (`.top10` → Deathmatch Sıralaması). Her öldürmede üstünüzde "+1 DEATHMATCH PUANI" yazar; fame ve Honor Point yine kazanılır. Şartlar ve sıfırlama **Sıralamalar** sayfasında.
+
 ## Kurallar
 
 * Runebook kullanılamaz.

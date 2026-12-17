@@ -113,7 +113,7 @@ Oyunda geçirdiğiniz her dakika hesabınıza **1 Online Kredi** ekler ("Kredi P
 | ---------------------------------------------- | ------ |
 | 150 adet Str Deed Belgesi (çanta içinde)       | 1.500  |
 | Ender Hazine Haritası                          | 4.000  |
-| 5M Gold Check                                  | 5.000  |
+| 2,5M Gold Check                                | 5.000  |
 | 10.000 Binek Res Scroll (çanta içinde)         | 8.000  |
 | 1 Hafta Abone Deed (7 günlük abonelik belgesi) | 15.000 |
 | 9 Numaralı Puzzle                              | 30.000 |
