@@ -92,7 +92,7 @@ Safe Alan'daki **Tüccar** (Kara Borsa) özel eşyalar satar. Çift tıklayınca
 | Ürün                | Açıklama                                         | Fiyat           |
 | ------------------- | ------------------------------------------------ | --------------- |
 | Ender Hazine        | 1 Ender Hazine sandığı                           | 50.000.000 gold |
-| Donate Npc Bow      | NPC'lere karşı güçlü yay, 7 gün                  | 1.500.000 gold  |
+| Market Npc Bow      | NPC'lere karşı güçlü yay, 7 gün                  | 1.500.000 gold  |
 | Animal Belt         | Binek saldırılarının bir kısmını engeller, 7 gün | 1.000.000 gold  |
 | Full Stat Deed      | Binek Stat Full belgesi                          | 10.000.000 gold |
 | Archery of Infinity | 7 gün                                            | 1.000.000 gold  |
