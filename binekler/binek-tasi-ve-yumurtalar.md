@@ -9,9 +9,12 @@ Safe alandaki **Binek Stone**'a çift tıklayınca **Rampage - Binek Menü** aç
 | Ürün            | Fiyat      | Stok (her yenilemede) |
 | --------------- | ---------- | --------------------- |
 | Animal Book     | 3.000.000  | 5                     |
-| Cu Sidhe (Wolf) | 500.000    | 1                     |
+| Cu Sidhe (Wolf) | 2.000.000  | 1                     |
 | Unicorn         | 15.000.000 | 1                     |
 | Raptor          | 30.000.000 | 1                     |
+| Silver Steed    | 4.000.000  | 1                     |
+| Fire Steed      | 10.000.000 | 1                     |
+| Silvercorn      | 10.000.000 | 1                     |
 | Primal Raptor   | 50.000.000 | 1                     |
 | Ferrin          | 60.000.000 | 1                     |
 
@@ -30,11 +33,10 @@ Bütün binek yumurtaları **çantanızda** ve **safe alanda** açılır. Yumurt
 
 ### Random Egg
 
-Şu bineklerden biri çıkar: Manticore, Cu Sidhe (Wolf), Silver Steed, Silvercorn, Fire Steed, Frenzied Ostard ve **Lamassu**. Lamassu diğerlerinden daha nadir çıkar.
+Random Egg'e çift tıklayınca bir seçim menüsü açılır; menüde çantanızdaki yumurta sayısı yazar.
 
-Random Egg'den nadiren **market binekleri** de çıkabilir.
-
-**Nadir binek garantisi:** Lamassu ve market binekleri nadir sayılır. Hesabınızda son nadir binekten sonra açtığınız **200. yumurtadan** kesin nadir binek çıkar; sayaç hesap başınadır ve nadir binek çıkınca (şansla ya da garantiyle) sıfırlanır. Normal binek çıktığında ekrana nadir şansı, son nadirden beri açtığınız yumurta sayısı ve garantiye kalan yumurta sayısı yazar.
+* **1 yumurta aç:** Şu normal bineklerden biri çıkar: Manticore, Cu Sidhe (Wolf), Silver Steed, Silvercorn, Fire Steed ve Frenzied Ostard.
+* **250 yumurta ver:** Çantanızdan 250 Random Egg alınır ve rastgele bir **market bineği** çıkar (Lamassu, T-Rash, Mysterious Tiger, Hipogrif, Gryphon, Simurg). Küçük bir şansla **2 market bineği** çıkar. Yumurtalar ana çantanızda ya da içindeki çantalarda olmalıdır; bankadakiler sayılmaz.
 
 **Nereden:** Satın almanın tek yolu **Binek Eritme Taşı**'dır (aşağıda). Ayrıca CTF ve birçok etkinliğin ödülü, haftalık taming birinciliği, boss'lar ve dungeon ödülleri.
 

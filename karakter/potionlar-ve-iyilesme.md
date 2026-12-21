@@ -17,7 +17,7 @@ Aşağıdaki potionlardan birini içince **14 saniye** boyunca bu listedeki hiç
 
 ## Potion Stone
 
-Safe alandaki **Potion Stone**'a çift tıklayınca (en fazla 5 kare uzaktan) çantandaki potionlar, bandajlar, Oil Cloth'lar ve Pouch Trapped'lar silinir ve yerine yeni set verilir. Tekrar kullanmak için **20 saniye** beklemen gerekir.
+Safe alandaki **Potion Stone**'a çift tıklayınca (en fazla 5 kare uzaktan) çantandaki potionlar, bandajlar ve Oil Cloth'lar silinir ve yerine yeni set verilir. Pouch Trapped'lar silinmez; 5'ten azsa 5'e tamamlanır. Tekrar kullanmak için **20 saniye** beklemen gerekir.
 
 | Verilen                          | Adet                                                    |
 | -------------------------------- | ------------------------------------------------------- |
@@ -28,7 +28,7 @@ Safe alandaki **Potion Stone**'a çift tıklayınca (en fazla 5 kare uzaktan) ç
 | Bleed Potion                     | 100                                                     |
 | Bandaj                           | 200                                                     |
 | Oil Cloth                        | 50                                                      |
-| Pouch Trapped                    | 5                                                       |
+| Pouch Trapped                    | 5'e tamamlanır                                          |
 | Deadly Poison ve Greater Agility | 100'er (Archery, Fencing ve Tactics 98.1 üstü olanlara) |
 
 ## Silaha zehir sürme (Deadly Poison)

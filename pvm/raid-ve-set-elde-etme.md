@@ -28,7 +28,7 @@ Dark Blood Monk, dungeonlarda birçok noktada sürekli yeniden çıkan güçlü 
 | Sık         | 12,5k gold çeki, Binek Res Scroll, **Deed of Storm**                                                                                                                                                                  |
 | Ara sıra    | Belirsiz Sandık, Upgrade Scroll (+12), Armorer Helm (Orc), Solo Dungeon Key, Değerli Hazine Sandığı, Silah Çantası (+12), Upgrade Scroll (+15), Mage Scroll (Arch), Binek Armor / Dex / Str Deed, Armorer Helm (Bone) |
 | Nadir       | Silah Çantası (+15), Party Statue, Magic Log, **Ranger set parçası**, **Godness set parçası**, Ender Hazine                                                                                                           |
-| Çok nadir   | Golem (Advanced), Stat Full Deed                                                                                                                                                                                      |
+| Çok nadir   | Golem (Advanced), Stat Full Deed, Holy Robe                                                                                                                                                                           |
 
 {% hint style="info" %}
 Armorer Helm, içinde tam sağlam eşya olan ayrı bir çanta ("Loot Bag") olarak düşer.

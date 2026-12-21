@@ -117,7 +117,7 @@ Simurg'un beyaz hali. **Koruyucu Aura** (5 dakikada bir): Siz ve **6 kare** içi
 
 ![Lamassu](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2F09DSPxUOujpNQGuUGVBi%2Fbinek-lamassu.png?alt=media)
 
-* **Nereden:** Random Egg (nadir çıkar), Ender Hazine koruyucusu öldürülünce nadiren yabani çıkar (**Hazine** sayfası)
+* **Nereden:** Random Egg (250 yumurtalık market bineği seçeneği), Ender Hazine koruyucusu öldürülünce nadiren yabani çıkar (**Hazine** sayfası)
 * **Komut:** `.binekbonus` ya da `.blinkstrike`
 
 Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **8 kare** içindeki, görüş alanınızdaki bir oyuncuya ışık oku fırlatır ve ona hasar verirsiniz; siz yerinizden kıpırdamazsınız. Safe alandaki, ölü ve Frozier'e binmiş oyunculara atılamaz; donmuşken (paralyze) kullanılamaz. Hedef 2 dakika binek bonusu korumasına girer.
@@ -204,8 +204,9 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **8 kare** içindeki, görüş
 
 ## Mysterious Tiger
 
-![Mysterious Tiger](../.gitbook/assets/binek-mysterious-horn-1079.png)
+![Mysterious Tiger](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FL4Uliq9kaJ1c3Jq9bqiL%2Fbinek-mysterious-horn-1079.png?alt=media)
 
+* **Nereden:** Random Egg (250 yumurtalık market bineği seçeneği), Ender Hazine koruyucusu öldürülünce nadiren yabani çıkar (**Hazine** sayfası). Sadece Master Taming Staff ile evcilleştirilir.
 * **Komut:** `.binekbonus` ya da `.horn`
 
 **Mysterious Shield** (yaklaşık 7,5 dakikada bir): **4 saniye** boyunca dokunulmaz olursunuz.
@@ -252,7 +253,7 @@ Kanatlı aslan. **Blinkstrike** (5 dakikada bir): **8 kare** içindeki, görüş
 * **Nereden:** Ordeal Puzzle koleksiyon ödülü (**Solo Dungeon ve Puzzle Koleksiyonları** sayfası)
 * **Komut:** `.binekbonus` ya da `.ordeal`
 
-**In Flam Power** (5 dakikada bir): **10 kare** içindeki bir oyuncuya Energy Bolt etkisi verir ve etrafında birkaç saniyelik bir **ateş çemberi** oluşturur. Hedef 2 dakika binek bonusu korumasına girer.
+**In Flam Power** (5 dakikada bir): **10 kare** içindeki bir oyuncuya Energy Bolt etkisi verir ve etrafında birkaç saniyelik bir **ateş çemberi** oluşturur. Hedef 2 dakika binek bonusu korumasına girer. Ateş alanı sizi yakmaz.
 
 ## Baihu
 
@@ -276,7 +277,7 @@ Geliştirilemez. Sadece sahibi yeniden evcilleştirebilir.
 
 ## Fire Steed
 
-* **Nereden:** Random spawn, Random Egg, Animal Book
+* **Nereden:** Random spawn, Random Egg, Animal Book, Binek Taşı
 * **Komut:** `.steedfire`
 
 **Fireball** (2 dakikada bir): **11 kare** içindeki bir hedefe ateş topu atar. Hedef 2 dakika binek bonusu korumasına girer.
@@ -285,7 +286,7 @@ Geliştirilemez. Sadece sahibi yeniden evcilleştirebilir.
 
 ![Silver Steed](https://1640369235-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FX60u1YQAtqTQWsJqUzvn%2Fuploads%2FxJasp31oAOkHh1mxhuEP%2Fbinek-silver-steed.png?alt=media)
 
-* **Nereden:** Random spawn, Random Egg, Animal Book
+* **Nereden:** Random spawn, Random Egg, Animal Book, Binek Taşı
 * **Komut:** `.steedlight`
 
 **Steedlight** (2 dakikada bir): **11 kare** içindeki bir oyuncuya Fireball büyüsü atar. Hedef 2 dakika binek bonusu korumasına girer.
@@ -314,7 +315,7 @@ Köy Bineği ile aynı kurallara bağlıdır: köyün boyalarıyla boyanır, kü
 
 ## Silvercorn
 
-* **Nereden:** Random spawn, Random Egg, Animal Book
+* **Nereden:** Random spawn, Random Egg, Animal Book, Binek Taşı
 * **Komut:** `.cornres`
 
 **Silvercorn Res** (5 dakikada bir): Unicorn ile aynı; ölüyken `.cornres` yazıp **kendi Silvercorn'unuzu** seçerseniz sizi diriltir. Aynı kurallar geçerlidir: en fazla **8 kare** uzaklık, görüş hattı ve ev içinde kullanılamaz.

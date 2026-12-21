@@ -50,7 +50,16 @@ Bu etkinliklerin sabit bir saati yoktur. GM'ler açtığında bütün oyunculara
 
 ## Dönemsel etkinlikler
 
-Yılbaşı ve bayram dönemlerinde zaman zaman özel etkinlikler açılır. Şu anda açık bir dönemsel etkinlik yoktur. Açıldıklarında kuralları ve ödülleri oyun içinde duyurulur.
+Yılbaşı ve bayram dönemlerinde zaman zaman özel etkinlikler açılır. Açıldıklarında kuralları ve ödülleri oyun içinde duyurulur.
+
+### Yılbaşı Etkinliği (açık)
+
+1. **Dev Noel Baba** dünyada belirince sunucuya hangi bölgede çıktığı duyurulur. Dev Noel Baba güçlüdür; grupla gitmeniz önerilir.
+2. Öldürülünce cesedinden **2–3 Noel Bal Kabağı** çıkar.
+3. **5 Noel Bal Kabağı** ile safe alandaki **Noel Baba**'ya çift tıklayın (en fazla 4 kare uzaktan). Bal kabakları çantanızda olmalıdır.
+4. Noel Baba her 5 bal kabağına bir hediye verir: **+15 Bag** ve **Kritik Taşı** her zaman; ayrıca rastgele bir **Ender Hazine**, **Holy Robe**, **Ranger Set Deed** ya da **Godness Set Deed**. Çok nadiren bunların yerine bir **market bineği** çıkar ve yanınızda belirir.
+
+Hediye yalnız safe alanda alınır. Eski hediye paketlerinin karşılığı yoktur; Noel Baba yalnız Noel Bal Kabağı kabul eder.
 
 ## Etkinliğe nasıl katılınır?
 

@@ -69,7 +69,7 @@ Order ve Chaos guildlerinin üyeleri diğer guildlerle yardımlaşamaz. Engellen
 
 * Order ya da Chaos guildinin üyesi, **başka bir guildin** üyesine bu yardımları yapamaz.
 * **Tarafsız** guildlerin üyeleri ve **guildsiz** oyuncular, Order ya da Chaos guildinin üyesine bu yardımları yapamaz.
-* Serbest olanlar: kendinize ve kendi guildinize yardım; Order/Chaos üyesinin guildsiz oyuncuya yardımı; guildsiz ve Tarafsız oyuncuların birbirine yardımı; NPC'lere ve bineklere yardım.
+* Serbest olanlar: kendinize ve kendi guildinize yardım; Order/Chaos üyesinin guildsiz oyuncuya yardımı; guildsiz ve Tarafsız oyuncuların birbirine yardımı; NPC'lere ve bineklere yardım; Takım Turnuvası'nda aynı takımdaki oyuncuların birbirine yardımı.
 * Engellenen büyü atılmadan kesilir, mana gitmez; bandaj harcanmaz. Arch Cure alanındaki engelli oyuncular temizlenmez, diğerleri temizlenir.
 
 ## Guild kudreti

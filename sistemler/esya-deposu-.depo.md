@@ -51,7 +51,7 @@ Menünün sağ üstündeki kutuya yazıp **Ara**'ya basınca bütün kategoriler
 | Helm ve Kalkanlar    | Armorer Helm (Orc ve Bone), Shadow Hood, Kasa, Mage Shield                                                                                                                                                                   |
 | Silahlar             | Bütün +15 (Vanquishing) silahlar                                                                                                                                                                                             |
 | Kritik Silahlar      | Critical Stone basılmış silahlar (Silahlar'ın hemen altındaki kırmızı satır; aşağıya bakın)                                                                                                                                  |
-| Robeler ve Diğer     | High Mage Robe, Perfect Robe, Notum Robe, smokin takımı (Silindir Şapka, Smokin Ceketi, Smokin Pantolonu)                                                                                                                    |
+| Robeler ve Diğer     | High Mage Robe, Holy Robe, Perfect Robe, Notum Robe, smokin takımı (Silindir Şapka, Smokin Ceketi, Smokin Pantolonu)                                                                                                         |
 | Golemler             | Advanced Golem, Tinker Golem ve Steel Golem figürleri, küçültülmüş golemler                                                                                                                                                  |
 | Binekler             | Küçültülmüş binek figürleri                                                                                                                                                                                                  |
 
@@ -66,7 +66,8 @@ Sadece depo menüsünde listelenen eşyalar depoya konabilir.
 * **Değişmemiş** (yeni çıktığı haliyle aynı) zırh, silah ve robeler de sayılarak saklanır. Depodan **orijinal renginde** çıkar; üzerindeki boya kaybolur.
 * **Özel** eşyalar (upgrade/absorb'lu, zehirli, şarjı kullanılmış, adı değiştirilmiş, tamirle en yüksek dayanıklılığı düşmüş, zanaatta üretilmiş ve imzalı) **olduğu gibi** saklanır ve aynen geri gelir. Menüde kendi türünün altında **sarı** satırda, dayanıklılığıyla görünür. Depoda en fazla **300** özel eşya olabilir.
 * Depodan çekilen +15 silahlar tam dayanıklılıkla gelir. Critical Stone basılmış (kritikli) silahlar sayılmaz, olduğu gibi saklanır.
-* **Kritik Silahlar:** Kritikli silahlar Silahlar kategorisinde değil, kendi **Kritik Silahlar** sayfasında silah türüne göre listelenir (dayanıklılıklarıyla). Bu sayfada **Bu Kategoriyi Yatır** çantanızdaki ve bankanızdaki sadece kritikli silahları yatırır. Aramada ve listede adın altında kırmızı `[Kritik]` yazar; aramaya `kritik` yazınca bütün kritikli silahlar çıkar.
+* **Kritik Silahlar:** Kritikli silahlar Silahlar kategorisinde değil, kendi **Kritik Silahlar** sayfasında durur. Her silah türü tek satırdır: depodaki ve çanta+bankanızdaki kritikli silah sayısı yazar. **Çek** yazdığınız sayıda silahı depodaki sırayla verir (seçim yapılmaz); **Yatır** çantanızdaki ve bankanızdaki o türden kritikli silahları koyar. Silahın durumuna depodan çıkardıktan sonra bakabilirsiniz. Aramaya silah adını, `kritik` ya da `bloodstone` yazınca kritik tür satırı listenin sonunda çıkar.
+* Kritikli silahın **zehri** depoya girerken ve depodan çıkarken silinir.
 * Oyuncu satıcısından (vendor) satın aldığınız eşyalar da depoya normal şekilde konur.
 
 **Küçültülmüş golemler ve binek figürleri** statları, armoru, adı ve geliştirmesiyle olduğu gibi saklanır.

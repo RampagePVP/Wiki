@@ -4,7 +4,7 @@ Köyler, guildlerin kiralayabildiği özel alanlardır. Köyü olan guildin üye
 
 ## Köy kiralama
 
-* 7 köy vardır. Bir guild aynı anda yalnızca bir köy tutabilir.
+* 9 köy vardır. Köylerin çoğu yeni haritadaki kalelerdedir; 9. köy suyun üstündeki ahşap kaledir. Bir guild aynı anda yalnızca bir köy tutabilir.
 * Köyleri staff verir. Köy kiralamak için staff ile iletişime geçin.
 * Köy kiralanınca guild taşınız köye taşınır. Moongate'teki **Guilde git!** butonu sizi köydeki guild taşına götürür.
 * Köyün sahibi guildin üyeleri köy taşına çift tıklayınca guildi, lideri, üye sayısını ve köyün kalan süresini görür.
@@ -13,7 +13,7 @@ Köyler, guildlerin kiralayabildiği özel alanlardır. Köyü olan guildin üye
 * Köyü olan guild yıkılamaz.
 
 {% hint style="info" %}
-Moongate menüsündeki **Köyler** butonu 7 köyü ve sahibi olan guildleri listeler. Bir köye tıklayınca köyün girişine ışınlanırsınız.
+Moongate menüsündeki **Köyler** butonu 9 köyü ve sahibi olan guildleri listeler. Bir köye tıklayınca köyün girişine ışınlanırsınız.
 {% endhint %}
 
 ## Köye giriş

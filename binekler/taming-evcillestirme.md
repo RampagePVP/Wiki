@@ -66,11 +66,11 @@ Ayrıca evcilleştirdiğiniz her random spawn bineği size **+1 random spawn pua
 
 Hazine haritasıyla çıkarılan hazinenin bekçisi öldürülünce, bulunduğu yerde **5 dakika** boyunca evcilleştirilebilir binekler çıkar:
 
-| Hazine                   | Çıkabilen binekler                                                                                             |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| Normal ve Değerli hazine | Cu Sidhe (Wolf)                                                                                                |
-| Ender Hazine             | Cu Sidhe (Wolf), Silver Steed, Fire Steed, Silvercorn; nadiren **Primal Raptor**, **Lamassu** ya da **T-Rash** |
-| Özel görev hazinesi      | Evil Wolf ya da Evil Horse                                                                                     |
+| Hazine                   | Çıkabilen binekler                                                                                 |
+| ------------------------ | -------------------------------------------------------------------------------------------------- |
+| Normal ve Değerli hazine | Cu Sidhe (Wolf)                                                                                    |
+| Ender Hazine             | Normal binek çıkmaz; nadiren **Primal Raptor**, **Lamassu**, **T-Rash** ya da **Mysterious Tiger** |
+| Özel görev hazinesi      | Evil Wolf ya da Evil Horse                                                                         |
 
 T-Rash sadece Master Taming Staff ile evcilleştirilir; Primal Raptor ve Lamassu normal Taming Staff ile de olur.
 

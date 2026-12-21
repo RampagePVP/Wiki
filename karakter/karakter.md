@@ -93,11 +93,11 @@ Honor Point puan sayılan her PvP öldürmesinde 5 adet olarak çantanıza gelir
 
 Talismanlar **7 gün** sürer ve sadece kendi sınıfınız (ünvanınız) tarafından takılabilir. Talismana tek tıklayınca ne işe yaradığı da yazar.
 
-| Talisman            | Takılıyken                                                      | `.talismanpower` (10 dakikada bir)                                                                             |
-| ------------------- | --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Talisman of Warrior | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Can verir, zehri ve kanamayı temizler                                                                          |
-| Talisman of Warlock | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Etrafınıza düşmanları yakalayan örümcek ağları atar, siz takılmazsınız. Safe alanda kullanılmaz                |
-| Talisman of Mage    | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Seçtiğiniz hedefi zehirler, etrafına zehir bulutu düşürür. Sadece savaş becerisi olmayan tam Mage kullanabilir |
+| Talisman            | Takılıyken                                                      | `.talismanpower` (10 dakikada bir)                                                                                                        |
+| ------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Talisman of Warrior | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Can verir, zehri ve kanamayı temizler                                                                                                     |
+| Talisman of Warlock | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Etrafınıza düşmanları yakalayan örümcek ağları atar, siz takılmazsınız. Safe alanda kullanılmaz                                           |
+| Talisman of Mage    | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Seçtiğiniz hedefi zehirler, etrafına zehir bulutu düşürür (bulutlar sizi zehirlemez). Sadece savaş becerisi olmayan tam Mage kullanabilir |
 
 Eski Full Takı Seti'ndeki **Hits Talisman** oyundan kaldırıldı; can doldurma artık sadece bu sınıf talismanlarında var.
 

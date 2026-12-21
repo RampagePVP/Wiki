@@ -1,6 +1,6 @@
 # Pazar (Oyuncu Vendorları)
 
-Pazar alanında bir vendor (tezgâhtar) kiralayıp eşyalarınızı başka oyunculara gold karşılığında satabilirsiniz. Alıcılar ödemeyi kumbaralarından yapar, satış parası vendorunuzda birikir.
+Pazar alanında bir vendor (tezgâhtar) kiralayıp eşyalarınızı başka oyunculara **gold** ya da **Rampage Coin** karşılığında satabilirsiniz. Alıcılar gold'u kumbaralarından, coin'i hesaplarından öder; satış parası vendorunuzda birikir.
 
 ## Vendor kiralamak
 
@@ -18,21 +18,24 @@ Safe Alan'daki pazar alanında **Vendor** taşları bulunur. Taşa tıklayınca 
 ## Eşya satışa koymak
 
 1. Vendorunuza çift tıklayın; vendorun çantası açılır. Satmak istediğiniz eşyaları bu çantaya koyun.
-2. **`.fiyat <miktar>`** yazın (örnek: `.fiyat 1000000`) ve fiyat vermek istediğiniz eşyayı seçin.
-   * Fiyat en az **100**, en fazla **999.999.999** gold olabilir.
-   * Fiyatı olmayan eşya satılmaz.
+2. Fiyat komutunu yazın ve fiyat vermek istediğiniz eşyayı seçin:
+   * **`.fiyat <miktar>`** gold fiyatı koyar (örnek: `.fiyat 1000000`). Fiyat en az **100**, en fazla **999.999.999** gold olabilir.
+   * **`.fiyatrc <miktar>`** Rampage Coin fiyatı koyar (örnek: `.fiyatrc 10`). En fazla **999.999** coin olabilir.
+   * Bir eşyaya iki fiyatı birden koyabilirsiniz; alıcı hangisiyle ödeyeceğini seçer.
+   * `.fiyat 0` gold fiyatını, `.fiyatrc 0` coin fiyatını kaldırır.
+   * Hiç fiyatı olmayan eşya satılmaz.
    * O sırada bir alıcının onay penceresi açık olan eşyanın fiyatı değiştirilemez.
 
 ## Eşya satın almak
 
 1. Vendora çift tıklayın, çantasındaki eşyaları görün.
 2. **`.satinal`** yazın (ya da yanında **satin al** deyin) ve almak istediğiniz eşyayı seçin.
-3. Açılan pencerede **Ürünü Al !**'a **10 saniye içinde** basın.
-4. Fiyat kumbaranızdan düşülür, eşya çantanıza gelir.
+3. Açılan pencerede eşyanın gold ve coin fiyatı yazar. **10 saniye içinde** **Gold ile al !** ya da **Rampage Coin ile al !** düğmesine basın.
+4. Gold ile alırsanız fiyat kumbaranızdan, coin ile alırsanız hesabınızdaki Rampage Coin'den düşülür; eşya çantanıza gelir.
 
-* Kumbaranızda fiyattan **fazla** gold olmalıdır.
-* Onay penceresi açıkken o eşyayı başka bir oyuncu alamaz ve vendor sahibi fiyatını değiştiremez.
-* Kendi vendorunuzdan eşya alamazsınız.
+* Kumbaranızda ya da hesabınızda en az fiyat kadar gold / coin olmalıdır.
+* Onay penceresi açıkken o eşyayı başka bir oyuncu alamaz ve vendor sahibi fiyatını değiştiremez. Fiyat değişirse eşyayı yeniden seçmeniz gerekir.
+* Kendi hesabınızdaki karakterlerin vendorlarından eşya alamazsınız.
 
 ## Global Vendor (eşya arama)
 
@@ -41,7 +44,7 @@ Safe Alan'daki **Global Vendor** NPC'sine çift tıklayın (en fazla 2 kare uzak
 * Bütün vendorlarda o isimde satılan eşyalar **en ucuzdan başlayarak** listelenir (en fazla 10 sonuç).
 * Bir sonuca tıklayınca eşyanın ayrıntıları (satıcı, fiyat, vendorun konumu ve eşyanın özellikleri) görünür.
 * **Satıcıya Git**: vendorun yerini gösteren bir ok açar. Oku iptal etmek için oka sağ tıklayın.
-* **Ürünü Satın Al**: vendora gitmeden eşyayı oradan satın alırsınız; fiyat kumbaranızdan düşer, eşya çantanıza gelir.
+* **Gold ile Al** / **Coin ile Al**: vendora gitmeden eşyayı oradan satın alırsınız; fiyat kumbaranızdan ya da hesabınızdaki Rampage Coin'den düşer, eşya çantanıza gelir. Listede eşyanın gold ve coin fiyatı birlikte yazar.
 
 ## Vendor yönetimi
 
@@ -61,14 +64,15 @@ Taşa tıklayınca vendorun kalan süresi de yazar.
 
 * Her satışta fiyatın **tamamı** vendorunuzun hasılatına eklenir; pazar kesinti almaz.
 * Hasılat menüsünde çekmek istediğiniz tutarı yazıp **"Vendordaki hasılatı çek!"**'e basın. Para **banka çeki** olarak bankanıza konur (250.000.000'dan büyük tutarlar birden fazla çeke bölünür). Bir seferde en fazla 999.999.999 gold çekilebilir; tutar 0 ile başlayamaz.
-* Bir vendorda en fazla 2.000.000.000 gold hasılat birikebilir; dolarsa vendordan alışveriş yapılamaz.
+* Bir vendorda gold hasılatı en fazla yaklaşık 1.900.000.000 gold birikebilir; dolarsa vendordan gold ile alışveriş yapılamaz.
+* Coin ile yapılan satışlar **Coin Hasılat** olarak ayrı birikir. Hasılat menüsündeki **"Coin hasılatını hesabıma aktar!"** düğmesi coin'in tamamını hesabınıza aktarır.
 
 ## Süre bitince
 
 Vendorun süresi dolduğunda (ya da vendoru terk ettiğinizde):
 
 * Vendorun çantasındaki bütün eşyalar **bankanıza** gönderilir.
-* Çekilmemiş hasılat **banka çeki** olarak bankanıza konur.
+* Çekilmemiş gold hasılatı **banka çeki** olarak bankanıza konur, coin hasılatı hesabınıza aktarılır.
 * Vendor taşı yeniden kiralanabilir hale gelir.
 
 {% hint style="info" %}

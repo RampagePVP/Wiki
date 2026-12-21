@@ -70,6 +70,22 @@ Safe alandaki **Forge of Skill**'e çift tıklayıp (en fazla 3 kare uzaktan) er
 
 Başarısız olursa eşya yine gider ("Malzemeniz Heba Oldu!").
 
+## Silah Eritme (Eritme Ustası)
+
+Kullanmadığınız **25 adet +15 silahı** eritip istediğiniz bir **+15 silahı** alabilirsiniz.
+
+1. Safe alandaki **Eritme Ustası**'na çift tıklayın ya da yanındayken `.silaherit` yazın. Menüde çantanızdaki ve bankanızdaki eritilebilir +15 silah sayısı ve seçebileceğiniz silahlar yazar.
+2. Almak istediğiniz silahı seçin, sonra eritilecek silahların bulunduğu **torbayı** hedefleyin. Torba çantanızda ya da bankanızda olabilir; ana çanta ve depo seçilemez. Yalnız torbanın içindeki silahlar sayılır, alt torbalara bakılmaz.
+3. Onay penceresinde eriyecek 25 silah adıyla yazar. Onaylarsanız silahlar silinir, yeni silah çantanıza (yer yoksa bankanıza) gelir.
+
+* Yalnız +15 silahlar erir. **Critical Stone basılmış**, süreli, kiralık ya da pazarda satılan silahlar erimez; torbada kalır.
+* Torbada 25'ten fazla silah varsa fazlası torbada kalır.
+* Ustaya en fazla 6 kare yakın olmalısınız.
+
+{% hint style="warning" %}
+Eritilen silahlar geri gelmez. Torbaya yalnız eritmek istediğiniz silahları koyun.
+{% endhint %}
+
 {% hint style="info" %}
 Magic Ingot ve yetenekleri 110'a çıkaran Skill Book'lar oyundan kaldırıldı. Elinizdeki ve deponuzdaki Magic Ingot'lar aynı sayıda Magic Log'a çevrildi; 110 olan savaş yetenekleri ve Evaluating Intelligence 100'e indirildi.
 {% endhint %}

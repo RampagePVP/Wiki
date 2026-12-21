@@ -27,11 +27,11 @@ Potion bag'inizi tek tıklamayla doldurur (20 saniyede bir, en fazla 5 kare uzak
 | Bleed Potion                     | 100                                                                 |
 | Bandage                          | 200                                                                 |
 | Oil cloth                        | 50                                                                  |
-| Pouch Trapped                    | 5 (ana çantaya)                                                     |
+| Pouch Trapped                    | 5'e tamamlanır (ana çantaya)                                        |
 | Deadly Poison ve Greater Agility | 100'er (sadece Archery, Fencing ve Tactics'i 98.1 ve üstü olanlara) |
 
 {% hint style="warning" %}
-Potion Stone kullanılmadan önce çantanızdaki **bütün** potionlar, bandajlar, Pouch Trapped'ler ve oil cloth'lar silinir, yerine yukarıdaki set konur. Çantanızda saklamak istediğiniz özel potionlar varsa önce bankaya koyun.
+Potion Stone kullanılmadan önce çantanızdaki **bütün** potionlar, bandajlar ve oil cloth'lar silinir, yerine yukarıdaki set konur. Çantanızda saklamak istediğiniz özel potionlar varsa önce bankaya koyun. **Pouch Trapped**'ler silinmez: çantanızda 5'ten az varsa 5'e tamamlanır, 5 ya da daha fazla varsa yenisi verilmez.
 {% endhint %}
 
 Pouch Trapped otomatik çalışır: paralyze yediğinizde patlayarak sizi kurtarır ve 1 adet harcanır.

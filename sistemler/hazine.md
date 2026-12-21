@@ -33,7 +33,7 @@ Sandıklar dungeon'lardan, hazine ejderhalarından, görevlerden, etkinliklerden
 | Hazine kasasının kalma süresi | Yaklaşık 200 saniye                                                                                            |
 | Başka hazine yakındayken      | 20 kare içinde çözülmemiş bir koruyucu ya da 10 kare içinde açık bir hazine kasası varken yeni hazine açılamaz |
 
-Koruyucu öldüğünde yakınlarda rastgele bir yabani binek de belirir (Görev Kasası'nda Evil Wolf ya da Evil Horse). Ender Hazine koruyucusundan nadiren **Primal Raptor**, **Lamassu** ya da **T-Rash** da çıkabilir. Çıkabilen binekler **Taming (Evcilleştirme)** sayfasında.
+Koruyucu öldüğünde yakınlarda rastgele bir yabani binek de belirir (Görev Kasası'nda Evil Wolf ya da Evil Horse). Ender Hazine koruyucusundan normal binek çıkmaz; yalnız nadiren **Primal Raptor**, **Lamassu**, **T-Rash** ya da **Mysterious Tiger** çıkabilir. Çıkabilen binekler **Taming (Evcilleştirme)** sayfasında.
 
 {% hint style="warning" %}
 Hazine kasası kısa süre sonra kaybolur. Koruyucuyu öldürdükten sonra kasayı hemen boşaltın; en hızlı yol **Hepsini Al**.
@@ -51,16 +51,16 @@ Safe Alan'a dönünce `.depo` menüsündeki **Hepsini Yatır**'a basın. Hazine 
 2. Define Avcısı'na çantanızdayken çift tıklayın. Menüde kalan süre, yoldaki hazineler ve çantanızdaki sandık sayıları yazar.
 3. Menüde iki sandık türünün ayrı satırı vardır. Kaç sandık vereceğinizi seçin: **1, 5, 10** ya da **20**. Avcı yanınızda belirir ve hazinelerinizi açmaya gider.
 
-| Kural        | Değer                                                                                                                                                           |
-| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ücret        | Ender Hazine başına **100.000 gold**, Değerli Hazine Sandığı başına **50.000 gold**; sandıkları verdiğiniz anda kumbaranızdan düşer (bankanızda kumbara olmalı) |
-| Süre         | Hazineler sırayla açılır, her biri **20 dakika** sürer; önce Ender Hazineler gelir                                                                              |
-| Ganimet      | Her hazine için ayrı bir **Define Avcisi Ganimeti** çantasıyla bankanıza gelir; kasayı kendiniz açtığınızdakiyle aynıdır                                        |
-| Aynı anda    | İki tür birlikte en fazla **20** hazine yolda olabilir                                                                                                          |
-| Kabul edilen | Açılmamış Ender Hazine ve Değerli Hazine sandıkları (haritaya çevrilmiş sandıklar, Belirsiz Sandık ve Görev Kasası alınmaz)                                     |
-| Binek        | Ender Hazinede avcı, koruyucunun çıkaracağı bineği de aynı şansla seçip figür olarak ganimet çantasına koyar. Değerli Hazine Sandığında binek gelmez.           |
-| Kim kullanır | Sadece eşyanın sahibi                                                                                                                                           |
-| Süre bitince | Yeni sandık verilemez; yoldaki hazineler yine gelir                                                                                                             |
+| Kural        | Değer                                                                                                                                                                                    |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ücret        | Ender Hazine başına **100.000 gold**, Değerli Hazine Sandığı başına **50.000 gold**; sandıkları verdiğiniz anda kumbaranızdan düşer (bankanızda kumbara olmalı)                          |
+| Süre         | Hazineler sırayla açılır, her biri **20 dakika** sürer; önce Ender Hazineler gelir                                                                                                       |
+| Ganimet      | Her hazine için ayrı bir **Define Avcisi Ganimeti** çantasıyla bankanıza gelir; kasayı kendiniz açtığınızdakiyle aynıdır                                                                 |
+| Aynı anda    | İki tür birlikte en fazla **20** hazine yolda olabilir                                                                                                                                   |
+| Kabul edilen | Açılmamış Ender Hazine ve Değerli Hazine sandıkları (haritaya çevrilmiş sandıklar, Belirsiz Sandık ve Görev Kasası alınmaz)                                                              |
+| Binek        | Ender Hazine bazen nadir bir binek de getirir: avcı, koruyucunun çıkaracağı nadir bineği aynı şansla seçip figür olarak ganimet çantasına koyar. Değerli Hazine Sandığında binek gelmez. |
+| Kim kullanır | Sadece eşyanın sahibi                                                                                                                                                                    |
+| Süre bitince | Yeni sandık verilemez; yoldaki hazineler yine gelir                                                                                                                                      |
 
 {% hint style="warning" %}
 Avcı sadece **siz safe alandayken ve oyundayken** çalışır; sandıkları da yalnız safe alanda verebilirsiniz. Safe alandan çıkarsanız ya da oyundan çıkarsanız (bağlantı kopması dahil) o ana kadar gelen ganimetler bankanızda kalır; açılmamış sandıklar bankanıza, ücretleri kumbaranıza geri verilir.
@@ -79,7 +79,7 @@ Her kasadan bazı eşyalar her zaman çıkar, bazıları ise şansa bağlıdır.
 
 * **Her zaman:** gold çeki, Belirsiz Sandık, Armorer Helm (Bone), Olgun Ostard Egg, Binek Res Scroll, Upgrade Scroll (+12), Binek Armor / Dex / Str belgeleri.
 * **Şansa bağlı:** Armorer Helm (Orc), +12 ve +15 silah çantası, Light Bow, Mage Shield, Solo Dungeon Key, Party Statue, Magic Log.
-* **Nadir:** Advanced Golem figürü, Stat Full belgesi.
+* **Nadir:** Advanced Golem figürü, Stat Full belgesi, Holy Robe.
 
 ### Görev Kasası
 

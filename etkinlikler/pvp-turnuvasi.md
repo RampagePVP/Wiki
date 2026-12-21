@@ -31,7 +31,7 @@ Turnuvada herkesin eşit şartlarda dövüşmesi için güçlü eşyalar yasakt�
 
 * Üst seviye set parçaları, kalkanları ve set deed'leri (Godness, Ranger). Devil ve Dragon setleri serbesttir.
 * Armorer Helm, zanaatla üretilen Shadow Hood ve Kasa, özel kalkanlar
-* Özel robeler ve **Arch Mage Robe** (mage'ler High Mage Robe ile girer)
+* Özel robeler, **Holy Robe** ve **Arch Mage Robe** (mage'ler High Mage Robe ile girer)
 * +9 ve üstü silahlar, özel silahlar ve özel yaylar
 * Stat ya da özel bonus veren takı, kemer, gözlük ve talisman'lar
 * Güç Yüzüğü, Pvp Commander kanadı, Guildmaster Bayrak
@@ -43,8 +43,8 @@ Liste uzundur ve güncellenebilir. Yasaklı eşyalar kayıtta bankanıza konur; 
 
 ## Turnuva nasıl işler?
 
-* Kayıt sırasına göre oyuncular ikişer ikişer eşleşir ve 4 arenadan birine alınır.
-* Arenada bir kafes ve hakem çıkar; hakem **45 saniye** geri sayar, "Başla!" deyince kafes kalkar. Bu sürede hazırlanın.
+* Turnuva yeni PvP kompleksinde yapılır. Kayıt sırasına göre oyuncular ikişer ikişer eşleşir ve 10 arenadan birine alınır; aynı anda 10 maç oynanabilir.
+* Arenada bir kafes ve hakem çıkar, hakemin iki yanına RAMPAGE yazılı duvarlar dikilir. Hakem **45 saniye** geri sayar, "Başla!" deyince kafes ve duvarlar kalkar. Bu sürede hazırlanın.
 * Her maç başında çantanıza yeni bir **potion çantası** verilir: 4 Greater Heal, 4 Greater Cure, 4 Total Refresh, 4 Greater Agility, 4 Bleed, 4 Hallucination potion ve 5 bandaj.
 * Maçı kazanan canı, manası ve staminası dolu olarak Bekleme Salonu'na döner ve bir sonraki turu bekler. Kaybeden elenir ve safe alana gönderilir; eşya kaybetmez.
 * Tek sayıda oyuncu kalırsa eşleşmeyen oyuncu maç yapmadan bir üst tura geçer.
@@ -61,6 +61,7 @@ Her maç başında verilen potion çantasından önce **çantanızdaki bütün p
 * Loot yasaktır; rakibin cesedi açılamaz. Yere atılan eşya silinir.
 * Animal deed, golem, runebook ve figür kullanılamaz.
 * Yasak büyüler: Recall, Mark, Gate Travel, Wall of Stone, Fire Field, Poison Field, Energy Field, Paralyze, Invisibility, Explosion, Chain Lightning, Earthquake, Mass Dispel, Summon, Energy Vortex, Daemon ve bütün elementaller.
+* **Rel Por** (Teleport) arenanın içinde atılabilir; arenanın dışına ya da başka bir arenaya Rel Por ile geçilemez.
 * **Arenada** oyundan çıkarsanız 30 saniye içinde geri dönmezseniz maçı kaybedersiniz.
 * **Bekleme Salonu'nda** oyundan çıkarsanız yaklaşık 25 saniye sonra elenirsiniz.
 
@@ -87,4 +88,4 @@ PvP lig puanı haftalık PvP lig sıralamasına sayılır (**PvP Ligi ve Kral** 
 
 ## Turnuvayı izlemek
 
-Turnuva sürerken safe alandaki moongate menüsünde **PVP LİG İZLE** butonu çıkar. İzleme odasında görünmez olursunuz ve hasar almazsınız. İzlemek için bineğinizden inmiş, canınız dolu ve zehirsiz olmalısınız.
+Turnuva sürerken safe alandaki moongate menüsünde **PVP LİG İZLE** butonu çıkar. İzleme odasında görünmez olursunuz ve hasar almazsınız. İzlemek için bineğinizden inmiş, canınız dolu ve zehirsiz olmalısınız. Seyirciyken tılsım (`.talismanpower`) kullanılamaz.

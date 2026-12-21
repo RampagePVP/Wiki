@@ -7,6 +7,7 @@ Robeler özellikle warlock ve mage için önemlidir: büyü bağışıklığı, 
 | Robe               | Sınıf   | Özellik                                                                                                                                              |
 | ------------------ | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **High Mage Robe** | Mage    | 1. sayfa büyülerinden etkilenmezsin. Saldırı büyülerine karşı koruma. Saldırı büyülerine ekstra hasar ekler. Arch Mage Robe olarak geliştirilebilir. |
+| **Holy Robe**      | Mage    | Ek armor verir. 1. sayfa büyülerinden etkilenmezsin. Ekstra büyü hasarı vermez. **Holy Heal** ile can doldurur (aşağıda).                            |
 | **Perfect Robe**   | Warlock | Warlock'a özel büyü koruması (`* Warlock Power *`).                                                                                                  |
 | **Notum Robe**     | Warrior | 1. sayfa büyülerinden etkilenmezsin. Mind Blast şarjı (aşağıda). Giyince üzerindeki Protection ve Reactive Armor silinir.                            |
 
@@ -14,11 +15,20 @@ Robeler özellikle warlock ve mage için önemlidir: büyü bağışıklığı, 
 
 ### Mage robe şartı
 
-High Mage Robe için Magery, Meditation ve Evaluating Intelligence 99.1 üstü, bütün savaş yetenekleri 20 altı olmalı. Arch Mage Robe için de Evaluating Intelligence **100** yeterlidir.
+High Mage Robe ve Holy Robe için Magery, Meditation ve Evaluating Intelligence 99.1 üstü, bütün savaş yetenekleri 20 altı olmalı. Arch Mage Robe için de Evaluating Intelligence **100** yeterlidir.
 
 {% hint style="warning" %}
-**PvP Turnuvası**'na Arch Mage Robe ile girilmez; kayıtta çantanızdaki ve üzerinizdeki Arch Mage Robe bankanıza konur. Turnuvaya High Mage Robe ile girin.
+**PvP Turnuvası**'na Arch Mage Robe ile girilmez; kayıtta çantanızdaki ve üzerinizdeki Arch Mage Robe bankanıza konur. Holy Robe PvP Turnuvası'nda ve Takım Turnuvası'nda giyilemez. Turnuvaya High Mage Robe ile girin.
 {% endhint %}
+
+## Holy Robe ve Holy Heal
+
+* Robe giyiliyken üzerine çift tıklayınca **Holy Heal** çalışır: Greater Heal gibi can doldurur ve 1 şarj harcar.
+* Robenin en fazla **5 şarjı** vardır. Holy Heal **25 saniyede bir** kullanılabilir.
+* Canınız doluyken, zehirliyken, kanamanız varken ya da üzerinizde birden fazla Holy Robe varken kullanılamaz.
+* PvP turnuvasında, Takım Turnuvası'nda, düelloda, Düello Merkezi'nde ve 5vs5'te kullanılamaz. Castelo, zindanlar, Takım Savaşı, CTF ve guild savaşlarında açıktır.
+* **Şarj doldurma:** Robeyi çantanıza alın (giyili olmasın) ve Repair Stone'un yanında çift tıklayın. Açılan menüden 1 şarj ya da tümünü doldurabilirsiniz. 1 şarj **500.000 gold**'dur; önce çantanızdaki gold, yetmezse bankadaki kumbaranız kullanılır.
+* Holy Robe nadiren Değerli Hazine Sandığı'ndan ve raid yaratığı Dark Blood Monk'tan çıkar; Yılbaşı etkinliğinde Noel Baba'nın hediyesinden de çıkabilir. Eşya Deposu'na konabilir; şarjı eksik robe aynı şarjla geri çıkar.
 
 ## Mage robelerinin ekstra büyü hasarı
 

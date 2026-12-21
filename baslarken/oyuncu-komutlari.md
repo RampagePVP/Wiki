@@ -3,7 +3,7 @@
 Rampage PvP'de oyuncuların kullanabildiği bütün nokta (`.`) komutları aşağıda konularına göre listelenmiştir. Komutlar sohbet satırına yazılır, örneğin `.online`. Aynı işi yapan komutlar aynı satırda gösterilmiştir.
 
 {% hint style="info" %}
-Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** düğmesi **Oyun Menüsü**'nü açar: komutlar 8 sekmede (PvP, Savaş, Binek, Market, Şans Oyunları, Köy ve Zindan, Guild ve Aile, Hesap) toplanmıştır ve butona basınca komut çalışır. Mesaj ya da fiyat isteyen komutlar (`.g`, `.ac`, `.fiyat`) yazılarak kullanılır.
+Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** düğmesi **Oyun Menüsü**'nü açar: komutlar 8 sekmede (PvP, Savaş, Binek, Market, Şans Oyunları, Köy ve Zindan, Guild ve Aile, Hesap) toplanmıştır ve butona basınca komut çalışır. Mesaj ya da fiyat isteyen komutlar (`.g`, `.ac`, `.fiyat`, `.fiyatrc`) yazılarak kullanılır.
 {% endhint %}
 
 ## Hesap ve karakter
@@ -52,19 +52,19 @@ Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** d�
 
 ## Ölüm ve iyileşme
 
-| Komut                         | Açıklama                                                                                                                                                 |
-| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `.res`, `.reslen`             | Ölüyken canlanma menüsü; onaylarsanız safe alanda tam canla dirilirsiniz                                                                                 |
-| `.heal`, `.gheal`             | Çantadaki Greater Heal potionunu içer                                                                                                                    |
-| `.cure`, `.gcure`             | Zehirliyken Greater Cure potionunu içer                                                                                                                  |
-| `.ref`, `.refresh`, `.gref`   | Staminanız dolu değilse Total Refresh potionunu içer                                                                                                     |
-| `.agi`, `.gagi`               | Greater Agility potionunu içer                                                                                                                           |
-| `.bleed`, `.gbleed`           | Kanamanız varsa Bleed potionunu içer                                                                                                                     |
-| `.halu`, `.halupot`, `.ghalu` | Hallucination etkisindeyken Hallucination potionunu içer                                                                                                 |
-| `.bandaj`                     | Bandaj kullanır                                                                                                                                          |
-| `.inlor`                      | Night Sight (aydınlanma)                                                                                                                                 |
-| `.medi`                       | Meditasyona başlar. Saf mage'lerde mana daha hızlı dolar (1vs1 PvP turnuvasında ve 2vs2'de hızlanma yok). Warlock ve warrior'da normal meditasyon başlar |
-| `.kralres`                    | Sadece PvP lig kralı: ölüyken kendini diriltir (30 dakikada bir, evde kullanılamaz)                                                                      |
+| Komut                         | Açıklama                                                                                                                                                     |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `.res`, `.reslen`             | Ölüyken canlanma menüsü; onaylarsanız safe alanda tam canla dirilirsiniz                                                                                     |
+| `.heal`, `.gheal`             | Çantadaki Greater Heal potionunu içer                                                                                                                        |
+| `.cure`, `.gcure`             | Zehirliyken Greater Cure potionunu içer                                                                                                                      |
+| `.ref`, `.refresh`, `.gref`   | Staminanız dolu değilse Total Refresh potionunu içer                                                                                                         |
+| `.agi`, `.gagi`               | Greater Agility potionunu içer                                                                                                                               |
+| `.bleed`, `.gbleed`           | Kanamanız varsa Bleed potionunu içer                                                                                                                         |
+| `.halu`, `.halupot`, `.ghalu` | Hallucination etkisindeyken Hallucination potionunu içer                                                                                                     |
+| `.bandaj`                     | Bandaj kullanır                                                                                                                                              |
+| `.inlor`                      | Night Sight (aydınlanma)                                                                                                                                     |
+| `.medi`                       | Meditasyona başlar. Saf mage'lerde mana %50 daha hızlı dolar (1vs1 PvP turnuvasında ve 2vs2'de hızlanma yok). Warlock ve warrior'da normal meditasyon başlar |
+| `.kralres`                    | Sadece PvP lig kralı: ölüyken kendini diriltir (30 dakikada bir, evde kullanılamaz)                                                                          |
 
 ## Savaş
 
@@ -147,12 +147,14 @@ Bineklerin yetenekleri ve bekleme süreleri **Özel Binekler** sayfasında anlat
 
 ## Ev ve ticaret
 
-| Komut                           | Açıklama                                                             |
-| ------------------------------- | -------------------------------------------------------------------- |
-| `.evcik`, `.evdencik`, `.ayril` | 10 saniye sonra bulunduğunuz evden çıkarılırsınız                    |
-| `.satinal`                      | Hedeflediğiniz oyuncu satıcısından (vendor) eşya satın alır          |
-| `.fiyat <miktar>`               | Kendi vendorunuzdaki bir eşyaya fiyat koyar (100 - 999.999.999 gold) |
-| `.runebook`                     | Çantanızdaki runebook'u kopyalar (60 saniyede bir)                   |
+| Komut                           | Açıklama                                                                                                          |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `.evcik`, `.evdencik`, `.ayril` | 10 saniye sonra bulunduğunuz evden çıkarılırsınız                                                                 |
+| `.satinal`                      | Hedeflediğiniz oyuncu satıcısından (vendor) eşya satın alır                                                       |
+| `.fiyat <miktar>`               | Kendi vendorunuzdaki bir eşyaya gold fiyatı koyar (100 - 999.999.999 gold). `.fiyat 0` gold fiyatını kaldırır     |
+| `.fiyatrc <miktar>`             | Kendi vendorunuzdaki bir eşyaya Rampage Coin fiyatı koyar (en fazla 999.999). `.fiyatrc 0` coin fiyatını kaldırır |
+| `.runebook`                     | Çantanızdaki runebook'u kopyalar (60 saniyede bir)                                                                |
+| `.silaherit`                    | Eritme Ustası'nın yanındayken Silah Eritme menüsünü açar (**Upgrade** sayfası)                                    |
 
 ## Görev ve etkinlik
 

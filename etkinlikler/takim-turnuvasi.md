@@ -4,14 +4,14 @@ Takım Turnuvası, **2vs2**, **3vs3** ya da **4vs4** oynanan eleme usulü bir Pv
 
 ## Genel bilgi
 
-|               |                                                                                  |
-| ------------- | -------------------------------------------------------------------------------- |
-| Mod           | 2vs2, 3vs3 ya da 4vs4 (duyuruda yazar)                                           |
-| Katılım       | Safe alandaki turnuva gate'ine çift tıklayın, kuralları okuyup **Katıl**'a basın |
-| Kayıt süresi  | **5 dakika**                                                                     |
-| Kontenjan     | En fazla **36** kişi                                                             |
-| En az katılım | **3 takım**; daha az olursa turnuva iptal edilir                                 |
-| Eşya          | Kendi eşyalarınızla girersiniz                                                   |
+|               |                                                                          |
+| ------------- | ------------------------------------------------------------------------ |
+| Mod           | 2vs2, 3vs3 ya da 4vs4 (duyuruda yazar)                                   |
+| Katılım       | Takımınızı safe alandaki turnuva gate'inde kurun, takımca birlikte girin |
+| Kayıt süresi  | **5 dakika**                                                             |
+| Kontenjan     | En fazla **36** kişi                                                     |
+| En az katılım | **3 takım**; daha az olursa turnuva iptal edilir                         |
+| Eşya          | Kendi eşyalarınızla girersiniz                                           |
 
 * Her bilgisayardan yalnızca bir karakter katılabilir. Hayaletken katılamazsınız.
 * Bineğiniz küçültülüp bankanıza gönderilir. Çantanızdaki pot ve bandajlar silinir; her maçta size pot çantası verilir.
@@ -19,18 +19,21 @@ Takım Turnuvası, **2vs2**, **3vs3** ya da **4vs4** oynanan eleme usulü bir Pv
 
 ## Takım kurmak
 
-Gate'ten herkes **tek başına** girer ve bekleme odasına gider.
+Turnuvaya tek başına girilmez; takım gate'in yanında kurulur ve birlikte girer.
 
-1. Bekleme odasında `.takim` yazın. Takım menüsünde takımı olmayan kayıtlı oyuncular listelenir.
-2. Takım arkadaşı olmasını istediğiniz oyuncuyu davet edin. Davet **60 saniye** geçerlidir; oyuncu kabul ederse takımınıza katılır.
-3. Menüden takımdan ayrılabilir ya da turnuvadan çıkabilirsiniz.
+1. Takım lideri gate'e çift tıklar ve **Arkadaş Seç** düğmesiyle gate'in yanında (en fazla 3 kare) duran bir oyuncuyu seçer.
+2. Seçilen oyuncuya davet penceresi gider. Davet **60 saniye** geçerlidir; kabul eden takıma katılır. 3vs3 ve 4vs4'te lider takım dolana kadar arkadaş seçmeye devam eder.
+3. Takım tamamlanınca kayıt kendiliğinden başlar; lider gate menüsündeki **Takımı Kaydet** düğmesiyle de deneyebilir. Bütün üyeler şartları sağlarsa takım birlikte bekleme salonuna girer. Biri sağlamazsa (ör. gate'ten uzaklaştıysa ya da aynı bilgisayardan ikinci karakterse) kimse girmez ve sebebi yazılır.
+4. Lider **Takımı Dağıt**, üyeler **Takımdan Ayrıl** düğmesini kullanabilir. Başka bir takımdaki oyuncu davet edilemez.
 
-Kayıt bitince oyunda olmayanlar düşer. **Eksik takımlar ve tek girenler rastgele tamamlanır**; bir takıma sığmayan artan oyuncular turnuvaya giremez. Bekleme odasında oyundan çıkarsanız kaydınız silinir.
+Bekleme salonunda görünmez beklersiniz; salonda saldırı ve büyü yoktur. Salondaki Stat, Silah, Armor ve Diğer Eşyalar taşlarını kullanabilirsiniz. `.takim` menüsünde takımınızı görür, turnuvadan çıkabilirsiniz.
+
+Kayıt bitince oyunda olmayanlar düşer. Kayıt sırasında takımından biri düşen ya da çıkan takım **eksik kadroyla** oynar. Bekleme salonunda oyundan çıkarsanız kaydınız silinir.
 
 ## Maçlar
 
 * Turnuva eleme usulüdür: kaybeden takım elenir, kazanan takım bir sonraki tura geçer. Her tur takımlar karıştırılır; tek kalan takım o turu **bay** geçer.
-* İki arenada aynı anda maç yapılır. Sıranız gelince arenaya ışınlanırsınız; `.takim` menüsünde arenalarda kimin dövüştüğü görünür.
+* Turnuva yeni PvP kompleksindeki dört arenada yapılır; dört maç aynı anda oynanabilir. Sıranız gelince arenaya ışınlanırsınız; `.takim` menüsünde arenalarda kimin dövüştüğü görünür.
 * Maç başlamadan önce **10 saniye** hazırlık vardır: hareket edemezsiniz, sadece destek büyüsü atabilirsiniz.
 * Maç en fazla **5 dakika** sürer. Süre dolarsa ayakta kalan oyuncusu çok olan takım kazanır; eşitse toplam canı yüksek olan, o da eşitse kura.
 * Takımından kimse maça gelmeyen takım hükmen kaybeder.
@@ -38,8 +41,12 @@ Kayıt bitince oyunda olmayanlar düşer. **Eksik takımlar ve tek girenler rast
 ### Kurallar
 
 * **Ölüm yoktur:** maçta ölen oyuncu maçtan çıkar ve bekleme odasına ışınlanır. Ceset oluşmaz, eşyanız düşmez. Takımınız kazanırsa bir sonraki maçta yine dövüşürsünüz.
-* Takım arkadaşınıza vuruşunuz ve zararlı büyünüz işlemez.
+* Takım arkadaşınıza vuruşunuz ve zararlı büyünüz işlemez. Farklı faction guildlerinden olsanız da takım arkadaşınıza bandaj ve iyileştirme büyüsü atabilirsiniz.
 * Hiding ve stealth yasaktır. 2vs2'deki yasak büyüler burada da kullanılamaz; silaha zehir sürülemez.
+* **Rel Por** arenanın içinde atılabilir; arenanın dışına ya da başka bir arenaya geçilemez.
+* Holy Robe giyilemez.
+
+Turnuvayı moongate menüsündeki **2VS2 PVP İZLE** butonuyla izleyebilirsiniz. Seyirciyken tılsım kullanılamaz.
 
 ## Ödüller
 
