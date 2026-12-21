@@ -36,7 +36,7 @@ Bütün binek yumurtaları **çantanızda** ve **safe alanda** açılır. Yumurt
 Random Egg'e çift tıklayınca bir seçim menüsü açılır; menüde çantanızdaki yumurta sayısı yazar.
 
 * **1 yumurta aç:** Şu normal bineklerden biri çıkar: Manticore, Cu Sidhe (Wolf), Silver Steed, Silvercorn, Fire Steed ve Frenzied Ostard.
-* **250 yumurta ver:** Çantanızdan 250 Random Egg alınır ve rastgele bir **market bineği** çıkar (Lamassu, T-Rash, Mysterious Tiger, Hipogrif, Gryphon, Simurg). Küçük bir şansla **2 market bineği** çıkar. Yumurtalar ana çantanızda ya da içindeki çantalarda olmalıdır; bankadakiler sayılmaz.
+* **250 yumurta ver:** Çantanızdan 250 Random Egg alınır ve rastgele bir **market bineği** çıkar (Lamassu, T-Rash, Mysterious Tiger, Hipogrif, Gryphon, Simurg, Huma, Nemea). Küçük bir şansla **2 market bineği** çıkar. Yumurtalar ana çantanızda ya da içindeki çantalarda olmalıdır; bankadakiler sayılmaz.
 
 **Nereden:** Satın almanın tek yolu **Binek Eritme Taşı**'dır (aşağıda). Ayrıca CTF ve birçok etkinliğin ödülü, haftalık taming birinciliği, boss'lar ve dungeon ödülleri.
 
