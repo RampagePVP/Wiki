@@ -15,7 +15,7 @@ Sınıfını ilk girişte Başlangıç taşından, sonradan da safe alandaki **S
 * Snooping ve Stealing her sınıfta 0'dır.
 * Skill Stone'dan sınıf değiştirince üzerindeki büyüler silinir, giyili eşyaların çantana düşer ve binekten inersin. Safe alanda inilen binek 30 dakika içinde tekrar binilmezse silinir; sınıf değiştirdikten sonra bineğine tekrar binmeyi unutma.
 * Yetenekler en fazla **100.0** olur; yetenekleri 100'ün üstüne çıkaran Skill Book'lar kaldırıldı.
-* Seçtiğin sınıf karakterinin ünvanı olur (Warrior / Warlock / Mage). Bazı eşyalar (ör. Stat Potion) ve Deadly Poison'un warrior bonusu bu ünvana bakar.
+* Seçtiğin sınıf karakterinin ünvanı olur (Warrior / Warlock / Mage). Bazı eşyalar (ör. sınıf talismanları) ve Deadly Poison'un warrior bonusu bu ünvana bakar.
 
 ## Eşyalar sınıfı nasıl tanır?
 
@@ -59,12 +59,11 @@ Oyuna girişte statlarının toplamı, 225'i ve giydiğin stat eşyalarının bo
 
 Bu eşyalar giyildiğinde stat verir, çıkarıldığında ya da süresi dolduğunda verdiği statı geri alır.
 
-| Eşya                       | Bonus                              | Not                                                    |
-| -------------------------- | ---------------------------------- | ------------------------------------------------------ |
-| Guild Pelerin / Guild Cape | Guild kudretine göre bütün statlar | Sadece taraf seçmiş guildlerin üyeleri giyebilir       |
-| Pvp Commander kanadı       | Bütün statlar                      | Sadece PvP lig kralı giyebilir                         |
-| Stat Potion                | Bütün statlar, 10 dakika           | Sadece Warrior ve Warlock içebilir; aynı anda bir tane |
-| Godness seti               | STR                                | Bütün parçalar giyiliyken                              |
+| Eşya                       | Bonus                              | Not                                              |
+| -------------------------- | ---------------------------------- | ------------------------------------------------ |
+| Guild Pelerin / Guild Cape | Guild kudretine göre bütün statlar | Sadece taraf seçmiş guildlerin üyeleri giyebilir |
+| Pvp Commander kanadı       | Bütün statlar                      | Sadece PvP lig kralı giyebilir                   |
+| Godness seti               | STR                                | Bütün parçalar giyiliyken                        |
 
 {% hint style="info" %}
 Shirt of Stat Defense, Earrings of Stat Defense (Stat Küpesi), Mana Sandals ve Hits Talisman oyundan kaldırıldı. Takı setinden sadece **Animal Belt** kaldı.

@@ -43,12 +43,13 @@ Paperdoll'daki **Help** butonuyla açılan yardım menüsündeki **Komutlar** d�
 
 ## Sohbet
 
-| Komut                         | Açıklama                                                                   |
-| ----------------------------- | -------------------------------------------------------------------------- |
-| `.g <mesaj>`, `.gc <mesaj>`   | Guild sohbeti                                                              |
-| `.ac <mesaj>`                 | Aile sohbeti                                                               |
-| `.kufur`, `.ihbar`, `.bildir` | Küfür eden bir oyuncuyu bildirir (**Kurallar ve Cezalar** sayfasına bakın) |
-| `.kralduyuru <mesaj>`         | Sadece PvP lig kralı: bütün sunucuya duyuru (30 dakikada bir)              |
+| Komut                         | Açıklama                                                                                                                                             |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `.g <mesaj>`, `.gc <mesaj>`   | Guild sohbeti                                                                                                                                        |
+| `.ac <mesaj>`                 | Aile sohbeti                                                                                                                                         |
+| `.kufur`, `.ihbar`, `.bildir` | Küfür eden bir oyuncuyu bildirir (**Kurallar ve Cezalar** sayfasına bakın)                                                                           |
+| `.mutele`                     | Seçtiğiniz oyuncunun yazdıklarını artık görmezsiniz; aynı oyuncuyu tekrar seçince kalkar. Büyü sözleri görünmeye devam eder. Yetkililer susturulamaz |
+| `.kralduyuru <mesaj>`         | Sadece PvP lig kralı: bütün sunucuya duyuru (30 dakikada bir)                                                                                        |
 
 ## Ölüm ve iyileşme
 
@@ -143,7 +144,7 @@ Bineklerin yetenekleri ve bekleme süreleri **Özel Binekler** sayfasında anlat
 | `.koyodul`                                                   | Köy üyeleri: köyün içinde günlük köy ödülünü alır (**Köyler** sayfası)                           |
 | `.kafesler`                                                  | Köy üyeleri: köyünüzdeki kafesli binekleri ve sahipsiz kalmalarına kalan süreyi listeler         |
 | `.kafesle`                                                   | Köy üyeleri: köyünüzde kafessiz duran yabancı bir bineği kafesler                                |
-| `.kafesac`                                                   | Köyün guildmaster'ı: seçtiğiniz bineğin kafesini açar                                            |
+| `.kafesac`                                                   | Köyün guildmaster'ı ve yardımcısı: seçtiğiniz bineğin kafesini açar                              |
 
 ## Ev ve ticaret
 

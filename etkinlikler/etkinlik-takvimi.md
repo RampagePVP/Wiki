@@ -55,7 +55,7 @@ Yılbaşı ve bayram dönemlerinde zaman zaman özel etkinlikler açılır. Aç�
 ### Yılbaşı Etkinliği (açık)
 
 1. **Dev Noel Baba** dünyada belirince sunucuya hangi bölgede çıktığı duyurulur. Dev Noel Baba güçlüdür; grupla gitmeniz önerilir.
-2. Öldürülünce cesedinden **2–3 Noel Bal Kabağı** çıkar.
+2. Öldürülünce cesedinden **2–3 Noel Bal Kabağı** çıkar. Ghost Ostard bal kabaklarını toplamaz; cesetten elle alın.
 3. **5 Noel Bal Kabağı** ile safe alandaki **Noel Baba**'ya çift tıklayın (en fazla 4 kare uzaktan). Bal kabakları çantanızda olmalıdır.
 4. Noel Baba her 5 bal kabağına bir hediye verir: **+15 Bag** ve **Kritik Taşı** her zaman; ayrıca rastgele bir **Ender Hazine**, **Holy Robe**, **Ranger Set Deed** ya da **Godness Set Deed**. Çok nadiren bunların yerine bir **market bineği** çıkar ve yanınızda belirir.
 

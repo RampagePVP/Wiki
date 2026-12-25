@@ -5,6 +5,7 @@ Rampage PvP'de büyülerin çoğu klasik UO gibi çalışır ama PvP için önem
 ## Genel kurallar
 
 * **Büyü yaparken hasar alırsan büyün bozulur.**
+* Hasar almadığın sürece büyüler neredeyse hiç boşa gitmez (fizzle). Büyülerin çoğu için Magery 30 yeterlidir.
 * Büyüye başlarken elinde büyü kitabı varsa sol elin boşaltılır; değilse elindeki silah ve kalkan çıkarılır. Staff of Mage ve büyü asası türü silahlar elinde kalır.
 * Safe alandaki (koruma alanındaki) bir oyuncuya saldırı büyüsü atılamaz. Duvar ve alan büyüleri (Wall of Stone, Fire Field, Poison Field, Paralyze Field, Energy Field) safe alana, evlerin 10 kare, moongate'lerin 7 kare ve dispeller'ların 9 kare çevresine atılamaz.
 * Bandaj kullanırken 3 saniye büyü atamazsın; bandajla birini dirilttikten sonra da kısa bir süre büyü atamazsın.
@@ -22,11 +23,11 @@ Rampage PvP'de büyülerin çoğu klasik UO gibi çalışır ama PvP için önem
 | Magic Arrow     | 3    | 20     | 0,5 sn        |
 | Harm            | 6    | 20     | 1,1 sn        |
 | Fireball        | 6    | 30     | 2,0 sn        |
-| Lightning       | 11   | 40     | 2,0 sn        |
-| Mind Blast      | 35   | 60     | 3,7 sn        |
-| Energy Bolt     | 25   | 70     | 2,8 sn        |
-| Flamestrike     | 40   | 80     | 3,5 sn        |
-| Chain Lightning | 60   | 85     | 4,5 sn (alan) |
+| Lightning       | 11   | 30     | 2,0 sn        |
+| Mind Blast      | 35   | 30     | 3,7 sn        |
+| Energy Bolt     | 25   | 30     | 2,8 sn        |
+| Flamestrike     | 40   | 30     | 3,5 sn        |
+| Chain Lightning | 60   | 30     | 4,5 sn (alan) |
 | Earthquake      | 50   | 20     | 4,0 sn (alan) |
 
 * Harm atarken büyü vurana kadar yürüyemezsin; vurduğu anda yürüyebilirsin.

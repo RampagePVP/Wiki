@@ -96,10 +96,10 @@ Bir dungeonda yaratık kestikçe o dungeonun **uyanış** sayacı dolar. Sayaç 
 | Despise      | 150               |
 | Deceit       | 120               |
 | Destard      | 100               |
-| Shame        | 80                |
+| Shame        | 120               |
 | Wrong        | 80                |
 | Hythloth     | 80                |
-| Covetous     | 50                |
+| Covetous     | 80                |
 | Ice Dungeon  | 60                |
 | Fire Dungeon | 60                |
 
@@ -111,9 +111,9 @@ Bütün bosslar seviye 30'dur ve çok güçlüdür; grupla gidin.
 * **500.000 gold** çeki
 * Şansınız yaver giderse **2–5 Rampage Coin** (seviyeniz arttıkça şansınız artar)
 * Çantanıza **Zindan Boss Ganimeti** çantası:
-  * Her zaman: 150 Lanetli Kemik, 10 Binek Resurrection Scroll, 1 Ender Hazine, 1 Random Egg
-  * Ana ödüller: Random Egg, Ranger set parçası, Godness set parçası, Ender Hazine, Upgrade Scroll, Str/Dex/Armor binek deed'leri, Stat Full Deed. Her birinin şansı ayrı atılır, birkaçı birlikte çıkabilir; hiçbiri tutmazsa biri kesin verilir. Yani her bosstan **en az bir** ana ödül alırsınız.
-  * Ek şans (ana ödülün üstüne): **Critical Stone**, **+15 silah** ve büyük ikramiye (Ender Hazine ve Random Egg)
+  * Her zaman: 150 Lanetli Kemik, 10 Binek Resurrection Scroll, 1 Ender Hazine, 1 Random Egg, **1 adet +15 Silah Çantası (15 Bag)**
+  * Ana ödüller: Random Egg, Ranger set parçası, Godness set parçası, Upgrade Scroll, Str/Dex/Armor binek deed'leri, Stat Full Deed. Her birinin şansı ayrı atılır, birkaçı birlikte çıkabilir; hiçbiri tutmazsa biri kesin verilir. Yani her bosstan **en az bir** ana ödül alırsınız.
+  * Ek şans (ana ödülün üstüne): **Critical Stone**, **+15 silah** ve büyük ikramiye (3 Random Egg)
 * **Despise, Deceit ve Destard** bosslarında "her zaman" kısmındaki Lanetli Kemik ve Binek Resurrection Scroll **iki katıdır** ve bu bosslardan nadiren **Baihu** düşer (boss başına bir tane; kazanan, ödül alanlar arasından rastgele seçilir).
 
 ## Baihu (zindan bineği)

@@ -1,6 +1,6 @@
 # Zanaat (Craft)
 
-Maden, balık, PvP ve zindanlardan topladığınız malzemelerle safe alandaki **Zanaatkâr**'da kask, ev dekoru, trofe, kozmetik giysi, gala kıyafeti ve sarf eşyası üretebilirsiniz. Golemlerinizi birleştirip **Steel Golem** de yapabilirsiniz. Shadow Hood, Kasa ve Steel Golem dışındaki zanaat ürünleri savaşta güç vermez; çoğu evinizi süslemek ve gösteriş içindir.
+Maden, balık, PvP ve zindanlardan topladığınız malzemelerle safe alandaki **Zanaatkâr**'da kask, ev dekoru, trofe, kozmetik giysi, gala kıyafeti ve sarf eşyası üretebilirsiniz. Golemlerinizi birleştirip **Steel Golem** de yapabilirsiniz. Kasklar (Shadow Hood, Kasa ve maskeler) ile Steel Golem dışındaki zanaat ürünleri savaşta güç vermez; çoğu evinizi süslemek ve gösteriş içindir.
 
 ## Zanaatkâr
 
@@ -29,7 +29,7 @@ Yeten malzeme ve gold **yeşil**, eksik olan **kırmızı** yazar.
 
 * Kask, dekor, trofe, kozmetik ve gala ürünlerine üreten oyuncunun adı yazılır. Ürüne tıklayınca **"Yapan: isim"** görünür.
 * Bu ürünler **%5** ihtimalle **Kusursuz** çıkar: özel renkte olur, adının başında "Kusursuz" yazar ve bütün sunucuya duyurulur. Kusursuz ürünün gücü normal ürünle aynıdır, sadece görünüşü farklıdır.
-* Sarf ürünleri (Repair Scroll, Binek Res Scroll, Havai Fişek) ve Steel Golem imzasızdır ve Kusursuz çıkmaz.
+* Sarf ürünleri (Repair Scroll, Binek Res Scroll, Havai Fişek, Runebook Sayfası) ve Steel Golem imzasızdır ve Kusursuz çıkmaz.
 
 ## Malzemeler
 
@@ -61,12 +61,18 @@ Kemik ve trofe malzemesi yaratığı **sizin** öldürmenize bağlıdır. Petini
 
 ### Zırh
 
-| Ürün        | Malzeme                                                         | Gold    |
-| ----------- | --------------------------------------------------------------- | ------- |
-| Shadow Hood | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
-| Kasa        | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Ürün            | Malzeme                                                         | Gold    |
+| --------------- | --------------------------------------------------------------- | ------- |
+| Shadow Hood     | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Kasa            | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Mask of Anubis  | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Face Mask       | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Druid Mask      | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Antler Mask     | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Llama Mask      | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
+| Canavar Maskesi | 10 Maden Ingotu, 10.000 Balık, 50 Honor Point, 50 Lanetli Kemik | 500.000 |
 
-**Shadow Hood** ve **Kasa**, zanaatta savaş gücü veren iki üründür. İkisinin özellikleri aynıdır, sadece görünüşleri farklıdır: Shadow Hood bir ninja başlığı, Kasa geniş hasır bir şapkadır.
+Bu sekiz kask, zanaatta savaş gücü veren ürünlerdir. Hepsinin özellikleri aynıdır, sadece görünüşleri farklıdır: Shadow Hood bir ninja başlığı, Kasa geniş hasır bir şapka, diğerleri maskedir.
 
 * Sadece **Mage ve Warlock** giyebilir (Magery 99.1 üstü).
 * Armorer Helm's gibi birer kasktır ve **Armorer Helm's'ten daha fazla zırh** verir. Kask katında oldukları için birbirleriyle ya da Armorer Helm's ile birlikte giyilemezler.
@@ -105,13 +111,16 @@ Kemik ve trofe malzemesi yaratığı **sizin** öldürmenize bağlıdır. Petini
 
 ### Sarf
 
-| Ürün             | Malzeme                       | Gold   | Verilen |
-| ---------------- | ----------------------------- | ------ | ------- |
-| Repair Scroll    | 2.000 Balık, 5 Lanetli Kemik  | 10.000 | 1       |
-| Binek Res Scroll | 3.000 Balık, 10 Lanetli Kemik | 25.000 | 1       |
-| Havai Fişek      | 1.000 Balık                   | 10.000 | 5       |
+| Ürün             | Malzeme                                          | Gold      | Verilen |
+| ---------------- | ------------------------------------------------ | --------- | ------- |
+| Repair Scroll    | 2.000 Balık, 5 Lanetli Kemik                     | 10.000    | 1       |
+| Binek Res Scroll | 3.000 Balık, 10 Lanetli Kemik                    | 25.000    | 1       |
+| Havai Fişek      | 1.000 Balık                                      | 10.000    | 5       |
+| Runebook Sayfası | 25 Maden Ingotu, 15.000 Balık, 100 Lanetli Kemik | 1.000.000 | 1       |
 
 **Havai Fişek:** Çantanızdayken safe alanda çift tıklayın. Üstünüzde arka arkaya 3 dalga renkli parıltı ve ses çıkar. Her kullanımda 1 adet gider; iki fişek arasında 10 saniye beklenir.
+
+**Runebook Sayfası:** Çift tıklayıp runebook'unuzu seçin; kitaba 1 sayfa eklenir. Bir runebook en fazla 8 sayfa olabilir.
 
 Repair Scroll'un kullanımı **Safe Alan Taşları ve Diğer Eşyalar**, Binek Res Scroll'unki **Binekler: Genel Bilgiler** sayfasında anlatılmıştır.
 

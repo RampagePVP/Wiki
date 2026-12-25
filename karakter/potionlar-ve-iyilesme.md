@@ -49,14 +49,6 @@ Safe alandaki **Potion Stone**'a çift tıklayınca (en fazla 5 kare uzaktan) ç
 Zehirli silahların zehri çok güçlüdür; Cure büyüsü böyle zehirlerde çoğunlukla tutmaz. **Greater Cure** potion ya da bandaj kullan.
 {% endhint %}
 
-## Özel potionlar
-
-| Potion      | Etkisi                 | Süre      | Kim kullanabilir   |
-| ----------- | ---------------------- | --------- | ------------------ |
-| Stat Potion | Bütün statlarına bonus | 10 dakika | Warrior ve Warlock |
-
-* Stat Potion çantanda içilir ve ortak 14 saniyelik beklemeye bağlı değildir.
-
 ## Pouch Trapped
 
 Çantanda **Pouch Trapped** varken sana Paralyze ya da Paralyze Field gelirse paralize olmazsın; bunun yerine bir pouch patlar ("Tp Patlatir") ve 1 tane eksilir. Kendiliğinden çalışır, çift tıklaman gerekmez.

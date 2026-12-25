@@ -104,6 +104,7 @@ Runebook'a rune ekleyip **Recall (Kal Ort Por)** ya da **Gate (Vas Rel Por)** il
 * Evlerin içinde runebook kullanılamaz, evlerin içine ışınlanılamaz.
 * Safe alandan sadece recall yapılabilir (gate açılamaz); safe alana da sadece recall ile gelinebilir.
 * `.runebook` komutuyla çantanızdaki bir runebook'un kopyasını çıkarabilirsiniz (60 saniyede bir).
+* Runebook 4 sayfalıdır, her sayfaya 16 rune sığar. Zanaatkâr'da üretilen **Runebook Sayfası** ile her seferinde 1 sayfa ekleyip **8 sayfaya** kadar çıkarabilirsiniz (**Zanaat (Craft)** sayfası).
 
 ## Ölünce
 

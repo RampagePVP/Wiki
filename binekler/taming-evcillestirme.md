@@ -64,7 +64,7 @@ Ayrıca evcilleştirdiğiniz her random spawn bineği size **+1 random spawn pua
 
 ## Hazine bekçilerinden çıkan binekler
 
-Hazine haritasıyla çıkarılan hazinenin bekçisi öldürülünce, bulunduğu yerde **5 dakika** boyunca evcilleştirilebilir binekler çıkar:
+Hazine haritasıyla çıkarılan hazinenin bekçisi öldürülünce, bulunduğu yerde **1 saat** boyunca evcilleştirilebilir binekler çıkar:
 
 | Hazine                   | Çıkabilen binekler                                                                                 |
 | ------------------------ | -------------------------------------------------------------------------------------------------- |

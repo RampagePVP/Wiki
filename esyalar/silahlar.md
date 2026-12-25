@@ -81,7 +81,7 @@ STR'in stat eşyalarıyla çok yükselirse vuruşların biraz yavaşlar.
 
 ### NPC yayları
 
-Npc Bow ve Super Npc Bow gibi NPC yayları **sadece canavarlara** saldırabilir; oyunculara, guild bineklerine ve bazı etkinlik hayvanlarına kullanılamaz. Super Npc Bow için guild kudretinin en az 6 olması gerekir.
+Npc Bow, Super Npc Bow ve Rampage Npc Bow gibi NPC yayları **sadece canavarlara** saldırabilir; oyunculara, guild bineklerine ve bazı etkinlik hayvanlarına kullanılamaz. Super Npc Bow için guild kudretinin en az 6 olması gerekir.
 
 ## Dayanıklılık ve parçalanma
 

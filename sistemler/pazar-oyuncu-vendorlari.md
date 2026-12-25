@@ -28,7 +28,7 @@ Safe Alan'daki pazar alanında **Vendor** taşları bulunur. Taşa tıklayınca 
 
 ## Eşya satın almak
 
-1. Vendora çift tıklayın, çantasındaki eşyaları görün.
+1. Vendora çift tıklayın, çantasındaki eşyaları görün. Bir eşyaya tek tıklayınca gold ve Rampage Coin fiyatı yazar.
 2. **`.satinal`** yazın (ya da yanında **satin al** deyin) ve almak istediğiniz eşyayı seçin.
 3. Açılan pencerede eşyanın gold ve coin fiyatı yazar. **10 saniye içinde** **Gold ile al !** ya da **Rampage Coin ile al !** düğmesine basın.
 4. Gold ile alırsanız fiyat kumbaranızdan, coin ile alırsanız hesabınızdaki Rampage Coin'den düşülür; eşya çantanıza gelir.

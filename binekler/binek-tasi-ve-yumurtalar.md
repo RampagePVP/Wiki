@@ -12,9 +12,9 @@ Safe alandaki **Binek Stone**'a çift tıklayınca **Rampage - Binek Menü** aç
 | Cu Sidhe (Wolf) | 2.000.000  | 1                     |
 | Unicorn         | 15.000.000 | 1                     |
 | Raptor          | 30.000.000 | 1                     |
-| Silver Steed    | 4.000.000  | 1                     |
-| Fire Steed      | 10.000.000 | 1                     |
-| Silvercorn      | 10.000.000 | 1                     |
+| Silver Steed    | 4.000.000  | 5                     |
+| Fire Steed      | 10.000.000 | 5                     |
+| Silvercorn      | 10.000.000 | 5                     |
 | Primal Raptor   | 50.000.000 | 1                     |
 | Ferrin          | 60.000.000 | 1                     |
 
@@ -36,7 +36,7 @@ Bütün binek yumurtaları **çantanızda** ve **safe alanda** açılır. Yumurt
 Random Egg'e çift tıklayınca bir seçim menüsü açılır; menüde çantanızdaki yumurta sayısı yazar.
 
 * **1 yumurta aç:** Şu normal bineklerden biri çıkar: Manticore, Cu Sidhe (Wolf), Silver Steed, Silvercorn, Fire Steed ve Frenzied Ostard.
-* **250 yumurta ver:** Çantanızdan 250 Random Egg alınır ve rastgele bir **market bineği** çıkar (Lamassu, T-Rash, Mysterious Tiger, Hipogrif, Gryphon, Simurg, Huma, Nemea). Küçük bir şansla **2 market bineği** çıkar. Yumurtalar ana çantanızda ya da içindeki çantalarda olmalıdır; bankadakiler sayılmaz.
+* **250 yumurta ver:** Çantanızdan 250 Random Egg alınır ve rastgele bir **market bineği** çıkar (Lamassu, T-Rash, Mysterious Tiger, Hipogrif, Gryphon, Simurg, Huma, Nemea). Nemea diğerlerinden daha zor çıkar. Küçük bir şansla **2 market bineği** çıkar. Yumurtalar ana çantanızda ya da içindeki çantalarda olmalıdır; bankadakiler sayılmaz.
 
 **Nereden:** Satın almanın tek yolu **Binek Eritme Taşı**'dır (aşağıda). Ayrıca CTF ve birçok etkinliğin ödülü, haftalık taming birinciliği, boss'lar ve dungeon ödülleri.
 
@@ -53,7 +53,7 @@ Kullanmadığınız binek figürlerini safe alandaki **Binek Eritme Taşı**'nda
 
 ### Eritme
 
-* Taşa safe alanda çift tıklayın. Menüde çantanızdaki, bankanızdaki ve eşya deponuzdaki binek figürleri tür tür listelenir. Depodaki figürleri çekmenize gerek yoktur.
+* Taşa safe alanda çift tıklayın. Menüde çantanızdaki, bankanızdaki ve eşya deponuzdaki binek figürleri tür tür listelenir. Depodaki figürleri çekmenize gerek yoktur; depoda sayı olarak duran standart binekler de eritilebilir.
 * Sadece **Animal Deed ile küçültülmüş** figürler eritilebilir.
 * Her binek türünün bir bilet değeri vardır; değerli binekler daha çok bilet verir. Değerleri menüdeki **Bilet Değerleri** butonundan görebilirsiniz.
 * **Erit** o türün fazla figürlerini, **Tüm Fazlaları Erit** bütün türlerin fazlasını eritir. **Hedefleyerek Erit** ile tek bir figürü seçip eritirsiniz.
@@ -113,7 +113,7 @@ Ghost Ostard, siz üstündeyken öldürdüğünüz canavarlarla güçlenen ve so
 
 * Başlangıçta zayıftır. Tek tıklayınca "\[Güçsüz]" ya da tam güçteyse "\[Güçlü]" yazar.
 * **Yük hayvanıdır:** Çift tıklayınca "Çantasını Aç", "Bin" ve "Eşyaları Çantama Al" seçenekleri çıkar. Bu menüyü sadece sahibi açabilir. Çantasına newbie eşya konamaz. Çantasında eşya varken küçültülemez.
-* Üstündeyken öldürdüğünüz canavarların cesedindeki ganimet 1 saniye içinde Ghost Ostard'ın çantasına aktarılır. Bazı zindan canavarlarının ve hazine ejderhasının gold'u ise kumbaranıza yatar (**Bosslar** sayfası).
+* Üstündeyken öldürdüğünüz canavarların cesedindeki ganimet 1 saniye içinde Ghost Ostard'ın çantasına aktarılır. Bazı zindan canavarlarının ve hazine ejderhasının gold'u ise kumbaranıza yatar (**Bosslar** sayfası). **Noel Bal Kabağı** toplanmaz, cesette kalır; elle alın.
 * Çantasındaki eşyaları kendi çantanıza almak için `.ghostcanta` yazın ya da menüden "Eşyaları Çantama Al"ı seçin. Ghost Ostard'a biniyorsanız inmenize gerek yoktur. Binmiyorsanız komutu yazınca Ghost Ostard'ınızı hedefleyin; en fazla 3 kare uzakta olmalı. Çantanızda 255 eşya olunca aktarma durur, kalanlar Ghost Ostard'ın çantasında kalır.
 * Ghost Ostard ölürse, figür olarak bankanıza gönderilirse (zindan girişi, moongate, yarışma) ya da safe alanda bırakıldığı için silinirse çantasındaki eşyalar bankanıza konur. Kendi çantanıza aldığınız eşyalar ise siz ölünce cesedinizde kalır.
 * Poison büyüsünden etkilenmez.
@@ -133,12 +133,13 @@ Ghost Ostard'ınız gücünü tamamlamadan ölürse emeğiniz kaybolmaz: kazand�
 2. Yeni bir Ghost Ostard evcilleştirin. Kayıtlı güç yeni bineğe aktarılır ve kaldığınız yerden devam edersiniz.
 
 * Birden fazla Ghost Ostard'ınız güçlenmeden ölürse en güçlüsünün kaydı tutulur.
-* Gücünü tamamlamış Ghost Ostard'ınız ölüp Sargeras çağrılınca kayıt silinir; yeni görev baştan başlar.
+* Tam güçlü Ghost Ostard'ınızı **bir oyuncu ya da oyuncunun bineği** öldürürse Sargeras çağrılır ve kayıt silinir; yeni görev baştan başlar.
+* Tam güçlü Ghost Ostard'ınızı bir **yaratık** öldürürse Sargeras çıkmaz; gücü kaydedilir ve yeni Ghost Ostard'ınızda geri gelir.
 * Kayıt sadece ölümde tutulur. Figüre çevrilen Ghost Ostard gücünü zaten figürde saklar.
 
 ### Sargeras
 
-Gücünü tamamlamış bir Ghost Ostard öldürülürse **Sargeras** adlı boss çağrılır ve sunucuya duyurulur. Sargeras çok güçlüdür ve ganimeti zengindir; ayrıntılar **Bosslar** sayfasında.
+Gücünü tamamlamış bir Ghost Ostard'ı **bir oyuncu ya da oyuncunun bineği** öldürürse **Sargeras** adlı boss çağrılır ve sunucuya duyurulur. Sargeras çok güçlüdür ve ganimeti zengindir; ayrıntılar **Bosslar** sayfasında.
 
 ## Binek açık arttırması
 

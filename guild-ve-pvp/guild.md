@@ -17,41 +17,51 @@ Guild menüsünü açmak için guild taşına en fazla 2 kare yaklaşıp çift t
 
 Ana menüde şunlar bulunur:
 
-| Bölüm                       | Kim kullanabilir                | Ne yapar                                                                             |
-| --------------------------- | ------------------------------- | ------------------------------------------------------------------------------------ |
-| Haberler                    | Herkes görür, guildmaster yazar | Guild haberi ve guild taşının yıkılmasına kalan süre                                 |
-| Üye listesi (sağ üst buton) | Üyeler                          | Üyelerin adı, rütbe puanı ve son giriş tarihi. Oyunda olanlar farklı renkte görünür. |
-| Üye Davet Et                | Guildmaster                     | Hedeflediğiniz oyuncuya guild daveti gönderir                                        |
-| Guild Eşyaları              | Üyeler                          | Guild kalkanı, pelerini ve bayrağı                                                   |
-| Guild Market                | Üyeler                          | Guild kudretine göre açılan eşyalar                                                  |
-| Master Menü                 | Guildmaster                     | İsim, kısa isim, destek yönü, devretme, yıkma, haber, guild rengi                    |
-| Guildden Ayrıl              | Üyeler                          | Guildden çıkar                                                                       |
+| Bölüm                       | Kim kullanabilir                              | Ne yapar                                                                                                  |
+| --------------------------- | --------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Haberler                    | Herkes görür, guildmaster ve yardımcısı yazar | Guild haberi ve guild taşının yıkılmasına kalan süre                                                      |
+| Üye listesi (sağ üst buton) | Üyeler                                        | Üyelerin adı, rütbe puanı ve son giriş tarihi. Oyunda olanlar farklı renkte görünür.                      |
+| Üye Davet Et                | Guildmaster ve yardımcısı                     | Hedeflediğiniz oyuncuya guild daveti gönderir                                                             |
+| Guild Eşyaları              | Üyeler                                        | Guild kalkanı, pelerini ve bayrağı                                                                        |
+| Guild Market                | Üyeler                                        | Guild kudretine göre açılan eşyalar                                                                       |
+| Master Menü                 | Guildmaster ve yardımcısı                     | İsim, kısa isim, destek yönü, haber, guild rengi; devretme, yıkma ve yardımcı atama yalnız guildmaster'da |
+| Guildden Ayrıl              | Üyeler                                        | Guildden çıkar                                                                                            |
 
 Menünün üst kısmında guild başkanı, destek yönü, **kudret seviyesi** (ilerleme çubuğuyla), üye sayısı ve guildin savaş puanı yazar.
 
 {% hint style="warning" %}
-**Guild taşının süresi 30 gündür.** Süre dolarsa taş silinir ve guild dağılır. Guildmaster, Haberler sayfasındaki "Guildstone yıkılmasına kalan süre" yazısının yanındaki butona basarak süreyi tekrar 30 güne çıkarabilir. Bunu düzenli olarak yapmayı unutmayın.
+**Guild taşının süresi 30 gündür.** Süre dolarsa taş silinir ve guild dağılır. Guildmaster ya da yardımcısı, Haberler sayfasındaki "Guildstone yıkılmasına kalan süre" yazısının yanındaki butona basarak süreyi tekrar 30 güne çıkarabilir. Bunu düzenli olarak yapmayı unutmayın.
 {% endhint %}
 
 ## Üyelik
 
 * Bir guildde en fazla **75 üye** olabilir.
-* **Davet:** Guildmaster "Üye Davet Et" ile bir oyuncuyu hedefler. Oyuncu canlı olmalı ve başka bir guildde olmamalıdır. Oyuncuya bir davet penceresi açılır; kabul ederse guilde girer.
+* **Davet:** Guildmaster ya da yardımcısı "Üye Davet Et" ile bir oyuncuyu hedefler. Oyuncu canlı olmalı ve başka bir guildde olmamalıdır. Oyuncuya bir davet penceresi açılır; kabul ederse guilde girer.
 * **Ayrılma:** Menüden "Guildden Ayrıl" ya da şu komutlardan biri: `.guilddencik`, `.guildcik`, `.guildayril`, `.guilddenayril`. Guildmaster guildden ayrılamaz; önce guildi devretmelidir.
-* **Atma:** Guildmaster üye listesinde oyuncunun yanındaki butonla üyeyi guildden atar.
+* **Atma:** Guildmaster ya da yardımcısı üye listesinde oyuncunun yanındaki butonla üyeyi guildden atar.
 * Guildden ayrılan ya da atılan oyuncunun üzerindeki guild pelerini, guild kalkanı ve bayrağı çantaya düşer. Menüden ayrılırken ya da atılınca Order/Chaos kalkanları silinir.
 
 ## Guildmaster menüsü
 
-| Seçenek                 | Açıklama                                                                                  |
-| ----------------------- | ----------------------------------------------------------------------------------------- |
-| Guildin ismini değiştir | 4-18 karakter                                                                             |
-| Kısa ismi değiştir      | 2-5 karakter                                                                              |
-| Destek yönünü değiştir  | Tarafsız, Order ya da Chaos. **4 saatte bir** değiştirilebilir, bütün sunucuya duyurulur. |
-| Guild devret            | Hedeflediğiniz guild üyesi yeni guildmaster olur                                          |
-| Guildi Yık              | Onay ister, geri alınamaz. Bütün sunucuya duyurulur. Köyü olan guild yıkılamaz.           |
-| Haber ekle              | Haberler sayfasındaki yazıyı değiştirir                                                   |
-| Guild rengi seç         | Aşağıdaki "Guild rengi" bölümüne bakın                                                    |
+| Seçenek                          | Açıklama                                                                                  |
+| -------------------------------- | ----------------------------------------------------------------------------------------- |
+| Guildin ismini değiştir          | 4-18 karakter                                                                             |
+| Kısa ismi değiştir               | 2-5 karakter                                                                              |
+| Destek yönünü değiştir           | Tarafsız, Order ya da Chaos. **4 saatte bir** değiştirilebilir, bütün sunucuya duyurulur. |
+| Guild devret                     | Hedeflediğiniz guild üyesi yeni guildmaster olur                                          |
+| Guildi Yık                       | Onay ister, geri alınamaz. Bütün sunucuya duyurulur. Köyü olan guild yıkılamaz.           |
+| Haber ekle                       | Haberler sayfasındaki yazıyı değiştirir                                                   |
+| Guild rengi seç                  | Aşağıdaki "Guild rengi" bölümüne bakın                                                    |
+| Yardımcı ata / Yardımcıyı kaldır | Aşağıdaki "Guildmaster yardımcısı" bölümüne bakın                                         |
+
+### Guildmaster yardımcısı
+
+Guildmaster, Master Menü'den bir guild üyesini **yardımcısı** olarak atayabilir.
+
+* Guildin tek yardımcısı olur. Yeni bir yardımcı atanınca eskisinin yetkisi biter. Aday üyeler yardımcı olamaz.
+* **Yapabildikleri:** üye davet etme ve atma, aday kabul etme, ünvan verme, haber yazma, guildin ismini ve kısa ismini değiştirme, destek yönü ve guild rengi seçme, savaş ilanı ve barış, guild taşının süresini yenileme, köy kafesini açma.
+* **Yapamadıkları:** guildmaster'ı guildden atma, guildi devretme ya da yıkma, yardımcı atama.
+* Guildmaster Bayrağı, guildmaster'ın Guild Atı ve guildmaster ödülleri yalnız guildmaster'ındır.
 
 ## Destek yönü (Order / Chaos / Tarafsız)
 
@@ -77,6 +87,8 @@ Order ve Chaos guildlerinin üyeleri diğer guildlerle yardımlaşamaz. Engellen
 Guild kudreti guildin seviyesidir (1-10). Kudret arttıkça Guild Market'te yeni eşyalar açılır ve guild pelerini güçlenir. Kudret yükselince bütün sunucuya duyurulur.
 
 **Kudret nasıl kazanılır:** Guild üyeleri canavar (NPC) öldürdükçe guilde kudret puanı kazandırır. Hayvanlar (binekler) puan vermez. Öldüren oyuncu ayrıca kazandığı kudret puanının üçte biri kadar fame alır (guildi olmasa da).
+
+Guild üyeleri gold ile de kudret kazandırabilir: aşağıdaki **Kudret Bağışı** bölümüne bakın.
 
 | Öldürülen NPC   | Kudret puanı    |
 | --------------- | --------------- |
@@ -135,10 +147,25 @@ Her guild üyesinin guilde özel bir atı vardır. Guildmaster'ın atı üyeleri
 * **Gönderme:** At üstündeyken aynı butona basarsanız iner ve at geri gönderilir. Kendinize çift tıklayıp inerseniz at yerde kalır; butona basınca o at gelir.
 * At guildin rengini taşır; yerdeyken sadece zırhı ve örtüsü boyalıdır.
 * Her üyenin tek atı olur. Başkası binemez, ölürse diriltilemez (taştan yenisi çağrılır).
-* **Geliştirme:** At düşük statla gelir; Binek Armor, Str, Dex ve Stat Full belgeleriyle diğer binekler gibi geliştirilir. Geliştirme size kaydedilir: at silinip taştan yeniden çağrıldığında, figürden açıldığında ya da rütbeniz değişip at türü değiştiğinde statları korunur.
+* **Geliştirme:** At düşük statla gelir; Binek Armor, Str, Dex ve Stat Full belgeleriyle diğer binekler gibi geliştirilir. Geliştirme size kaydedilir: at silinip taştan yeniden çağrıldığında, figürden açıldığında ya da rütbeniz değişip at türü değiştiğinde statları korunur. Stat dışında ata bir **özellik** de basılabilir (aşağıda).
 * **Küçültme:** Animal Deed ile sadece sahibi küçültebilir. Figür size bağlıdır: yalnız siz açabilirsiniz, takas edilemez, başkasına ya da satıcıya verilemez, yere bırakılamaz; sadece kendi çantanızda ya da bankanızda durur. Taştan yeni at çağırırsanız figür geri alınır.
 * Guildden ayrılınca ya da atılınca at ve figürü silinir. Guildmaster olduğunuzda ya da guildmaster'lıktan çıktığınızda atınızı taştan yeniden çağırırsınız.
 * Atı görmek için güncel istemci dosyaları gerekir.
+
+#### Guild Atı'na özellik basma
+
+Guild Market'ten alınan **Animal Geliştirici** (guild kudreti 8 ve üstü) ile Guild Atı'nıza bir özellik basarsınız. Üç özellikten birini seçersiniz:
+
+* PvP'de **silah hasarına** karşı koruma,
+* **Büyü hasarını** azaltma,
+* **Ferrin**'in yeteneğine karşı engel.
+
+Kurallar:
+
+* Safe alanda, attan inmişken ve atınız en fazla 3 kare uzaktayken kullanılır. Yalnız kendi Guild Atı'nıza basabilirsiniz.
+* Aynı anda tek özellik olur. Farklı bir özellik basarsanız onayınızla eskisinin yerine geçer.
+* Özellik size kayıtlıdır: at ölse ya da silinse bile taştan çağırdığınız yeni atta devam eder.
+* Yalnız siz ata binerken işler.
 
 ### Kalkana bonus ekleme (Shield Bonus Book)
 
@@ -153,25 +180,25 @@ Guild Market'ten alınan **Shield Bonus Book** ile Order/Chaos kalkanınıza 24 
 
 Guild menüsündeki "Guild Market" bölümüdür. Ücret bankanızdaki **kumbaradan** düşülür (kumbarada fiyattan fazla gold olmalıdır). Eşyalar guildin kudret seviyesine göre açılır.
 
-| Kudret | Eşya               | Fiyat   | Açıklama                                                                                               |
-| ------ | ------------------ | ------- | ------------------------------------------------------------------------------------------------------ |
-| 2      | Cleaver (guild)    | 250.000 | 7 günlük. Sadece guild üyeleri kullanır, sadece NPC'lere vurulur. Vurdukça canınızı biraz yeniler.     |
-| 3      | Shield Bonus Book  | 500.000 | Order/Chaos kalkanına 24 saatlik bonus ekler (yukarıya bakın)                                          |
-| 5      | 5 adet Stat Potion | 250.000 | Aşağıdaki "Guild stat potion" bölümüne bakın                                                           |
-| 6      | Super Npc Bow      | 500.000 | 7 günlük. Sadece NPC'lere vurulur; NPC'lere ekstra hasar verir, arada bir çok güçlü bir vuruş çıkarır. |
+| Kudret | Eşya               | Fiyat     | Açıklama                                                                                               |
+| ------ | ------------------ | --------- | ------------------------------------------------------------------------------------------------------ |
+| 2      | Cleaver (guild)    | 250.000   | 7 günlük. Sadece guild üyeleri kullanır, sadece NPC'lere vurulur. Vurdukça canınızı biraz yeniler.     |
+| 3      | Shield Bonus Book  | 500.000   | Order/Chaos kalkanına 24 saatlik bonus ekler (yukarıya bakın)                                          |
+| 5      | Kudret Bağışı      | 250.000   | Guildinize 5.000 kudret puanı ekler (aşağıya bakın)                                                    |
+| 6      | Super Npc Bow      | 500.000   | 7 günlük. Sadece NPC'lere vurulur; NPC'lere ekstra hasar verir, arada bir çok güçlü bir vuruş çıkarır. |
+| 8      | Animal Geliştirici | 1.000.000 | Guild Atı'nıza özellik basar (yukarıdaki "Guild Atı" bölümüne bakın)                                   |
 
-## Guild stat potion
+## Kudret Bağışı
 
-Guild Market'ten 5'li paket halinde alınır (kudret 5, 250.000 gold).
+Guild Market'ten yapılır (kudret 5 ve üstü). Her bağış **250.000 gold** tutar ve guildinize **5.000 kudret puanı** ekler.
 
-* İçince **10 dakika** boyunca statlarınızı artırır.
-* Sadece **Warrior** ve **Warlock** kullanabilir.
-* Çantanızda olmalıdır. Etkisi sürerken ikinci potion içilemez; kalan süre yazılır.
-* 1vs1 PvP turnuvasına girerken etkisi kalkar.
+* Bir guild günde en fazla **10 bağış** alabilir; hak bütün üyeler için ortaktır.
+* Yalnız kendi guildinize bağış yapabilirsiniz.
+* Guild kudreti 10 olunca bağış yapılamaz.
 
 ## Guild rengi
 
-Guildmaster, Master Menü'deki **"Guild rengi seç"** ile guildine bir renk seçer (43 renk). Üyelere tıklanınca **guild yazısı** bu renkte görünür; oyuncunun ismi normal renginde kalır. Aynı renk guild üyelerinin **Pazu Bandı**'nda ve **Guild Atı**'nda da görünür.
+Guildmaster ya da yardımcısı, Master Menü'deki **"Guild rengi seç"** ile guildine bir renk seçer (43 renk). Üyelere tıklanınca **guild yazısı** bu renkte görünür; oyuncunun ismi normal renginde kalır. Aynı renk guild üyelerinin **Pazu Bandı**'nda ve **Guild Atı**'nda da görünür.
 
 * Ücretsizdir. Her renk aynı anda tek bir guilde ait olabilir. Başka guildin kullandığı renk "Dolu" olarak görünür.
 * "Guild rengini kaldır" ile renk bırakılır. Guild yıkılınca rengi boşa çıkar.

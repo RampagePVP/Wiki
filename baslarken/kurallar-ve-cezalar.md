@@ -7,6 +7,7 @@ Bu sayfa sunucuda uyulması gereken temel kuralları ve bunlara bağlı sistemle
 Sohbette küfür ve argo kelimeler otomatik olarak yakalanır.
 
 * Küfürlü mesajınız kimseye gösterilmez.
+* Başka bir sunucunun adını yazdığınız mesaj da kimseye gösterilmez, ama bunun için ceza verilmez.
 * Konuşma cezası alırsınız ve bu bütün sunucuya duyurulur ("Küfür Duyuru: ... konuşma cezası almıştır"). Süre, hesabınızın son 7 gündeki ceza sayısına göre artar: 1. ceza **5 dakika**, 2. ceza **30 dakika**, 3. ceza **2 saat**, 4. ve sonrası **24 saat**. Yetkililerin verdiği cezalar da sayılır.
 * Ceza hesaba bağlıdır: hesabınızın bütün karakterleri aynı süre konuşamaz.
 * Cezalıyken konuşamazsınız, parti sohbetine yazamazsınız ve `.kralduyuru` kullanamazsınız. Guild (`.g`, `.gc`) ve aile (`.ac`) sohbeti açıktır. Konuşmaya çalışınca kalan ceza süreniz yazar.

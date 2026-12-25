@@ -77,10 +77,11 @@ Servet dileğinin ödülleri Dilek Taşı'nın menüsünde yazar.
 ## Köy Kafesi
 
 * Başka bir guildin bineği köyün içindeki birine saldırırsa **kafese kapatılır**. Köyün guild üyesi kapı eşiğinde, yani köy sınırının hemen dışındaki karede duruyorsa, ona saldırmak da köye saldırı sayılır.
+* Köyün üyesi, **ona saldıran yabancı bir binek yanındayken** (en fazla 2 kare) kapıdan köye girerse binek dışarıda kalmaz, içeri çekilip kafese kapatılır. Uzaktan kovalayan ya da saldırmayan binek çekilmez.
 * Binek demir çitlerle çevrilir ve yürüyemez. Kafesteki bineğe binilemez; binek küçültülemez ve evcilleştirilemez.
 * Kafesteki bineğe tıklayınca "\[Köy Kafesi]" ve sahipsiz kalmasına kalan süre görünür. Köydekilere ve bineğin sahibine (oyundaysa) mesaj gider.
 * Binek **24 saat** içinde kafesten çıkarılmazsa **sahipsiz kalır** ve kafeste beklemeye devam eder.
-* Kafesi sadece köyün guildmaster'ı `.kafesac` ile açabilir. Bineğin sahibi bineğini kendisi kurtaramaz. Kafes açıldığında binek sahipsiz kaldıysa evcilleştirilebilir, sahibi hâlâ belliyse binek sahipli kalır.
+* Kafesi sadece köyün guildmaster'ı ya da yardımcısı `.kafesac` ile açabilir. Bineğin sahibi bineğini kendisi kurtaramaz. Kafes açıldığında binek sahipsiz kaldıysa evcilleştirilebilir, sahibi hâlâ belliyse binek sahipli kalır.
 * Köyün guild üyelerinin binekleri, Köy Binekleri, oyuncu satıcıları ve sahipsiz hayvanlar kafeslenmez.
 
 **Kafeslenmeyen durumlar:**
@@ -99,9 +100,9 @@ Bineğinizi başka bir guildin köyündekilere ya da kapı eşiğinde duran köy
 
 Komutlar kendi köyünüzün içinde kullanılır.
 
-| Komut       | Kim kullanabilir    | Ne yapar                                                                       |
-| ----------- | ------------------- | ------------------------------------------------------------------------------ |
-| `.koyodul`  | Köy üyeleri         | Günlük köy ödülünü verir                                                       |
-| `.kafesler` | Köy üyeleri         | Kafesteki binekleri, sahiplerini ve sahipsiz kalmalarına kalan süreyi listeler |
-| `.kafesle`  | Köy üyeleri         | Köyde kafessiz duran yabancı bir bineği seçip kafesler                         |
-| `.kafesac`  | Köyün guildmaster'ı | Seçtiğiniz bineğin kafesini açar                                               |
+| Komut       | Kim kullanabilir                  | Ne yapar                                                                       |
+| ----------- | --------------------------------- | ------------------------------------------------------------------------------ |
+| `.koyodul`  | Köy üyeleri                       | Günlük köy ödülünü verir                                                       |
+| `.kafesler` | Köy üyeleri                       | Kafesteki binekleri, sahiplerini ve sahipsiz kalmalarına kalan süreyi listeler |
+| `.kafesle`  | Köy üyeleri                       | Köyde kafessiz duran yabancı bir bineği seçip kafesler                         |
+| `.kafesac`  | Köyün guildmaster'ı ve yardımcısı | Seçtiğiniz bineğin kafesini açar                                               |

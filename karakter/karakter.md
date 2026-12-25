@@ -99,6 +99,11 @@ Talismanlar **7 gün** sürer ve sadece kendi sınıfınız (ünvanınız) taraf
 | Talisman of Warlock | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Etrafınıza düşmanları yakalayan örümcek ağları atar, siz takılmazsınız. Safe alanda kullanılmaz                                           |
 | Talisman of Mage    | Küçük can kayıplarınızı sürekli doldurur (zehirliyken çalışmaz) | Seçtiğiniz hedefi zehirler, etrafına zehir bulutu düşürür (bulutlar sizi zehirlemez). Sadece savaş becerisi olmayan tam Mage kullanabilir |
 
+Talisman of Mage'in gücü hakkında:
+
+* Büyü tutmazsa (fizzle) 10 dakikalık bekleme başlamaz, yeniden deneyebilirsiniz.
+* **Binek bonusu koruması** altındaki oyuncuya kullanılamaz. Bu güçten etkilenen oyuncu da **2 dakika** boyunca binek bonuslarından etkilenmez (**Özel Binekler** sayfası).
+
 Eski Full Takı Seti'ndeki **Hits Talisman** oyundan kaldırıldı; can doldurma artık sadece bu sınıf talismanlarında var.
 
 ## Silver Coin
@@ -160,7 +165,7 @@ Boyanabilen eşyalar: kıyafetler, deri zırhlar, Tessen, Staff of Mage, çanta 
 
 Aile kurmak için Genel Satıcı'dan **Aile Kurulum Belgesi** alın (25.000 gold), çantanızdayken çift tıklayıp aile (soy) isminizi yazın.
 
-* Aile ismi 2 - 14 harf olmalı; rakam, boşluk ve sembol kullanılamaz.
+* Aile ismi 2 - 14 karakter olmalı; harflerin dışında yalnız `'` ve `$` kullanılabilir. Rakam, boşluk ve diğer semboller kullanılamaz.
 * "GM", "Yetkili", "Owner", "Staff", "Admin" gibi kelimeler aile isminde geçemez.
 * Aynı isimde ikinci bir aile kurulamaz. Küfürlü ya da kurallara aykırı aile isimleri yetkililer tarafından yıkılır.
 * Aileyi kuran kişi **aile reisi** olur; aile ismi karakter isimlerinin sonuna eklenir.

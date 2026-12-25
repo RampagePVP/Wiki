@@ -39,27 +39,26 @@ Menünün sağ üstündeki kutuya yazıp **Ara**'ya basınca bütün kategoriler
 
 ## Kategoriler
 
-| Kategori             | İçindekiler                                                                                                                                                                                                                  |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Scrolllar            | Upgrade Scroll (+9, +12, +15), Mage Scroll (Arch), Binek Res Scroll, Repair Scroll                                                                                                                                           |
-| Belgeler             | Devil, Dragon, Ranger ve Godness Set Deed; Binek Armor, Stat Full, Str, Dex ve Animal Deed; Deed of Storm                                                                                                                    |
-| Kutu ve Çantalar     | Belirsiz Sandık, Değerli Hazine Sandığı, Ender Hazine, Silah Çantası (+9, +12, +15), Puzzle Parça Çantası, Random Egg                                                                                                        |
-| Potionlar            | Guild Stat Potion (içilmemiş olanlar)                                                                                                                                                                                        |
-| Malzemeler           | Magic Log, Maden Ingotu, Çimento, Honor Point, Hediye Bileti, Silver Coin, Rampage Balığı, Solo Dungeon Key, Party Statue, zanaat malzemeleri (Lanetli Kemik, Daemon Kemiği, Wyrm Kalbi, Kara Kan) ve bazı etkinlik eşyaları |
-| Warrior Setleri      | Godness ve Dragon set parçaları ve kalkanları                                                                                                                                                                                |
-| Warlock/Mage Setleri | Ranger ve Devil set parçaları                                                                                                                                                                                                |
-| Helm ve Kalkanlar    | Armorer Helm (Orc ve Bone), Shadow Hood, Kasa, Mage Shield                                                                                                                                                                   |
-| Silahlar             | Bütün +15 (Vanquishing) silahlar                                                                                                                                                                                             |
-| Kritik Silahlar      | Critical Stone basılmış silahlar (Silahlar'ın hemen altındaki kırmızı satır; aşağıya bakın)                                                                                                                                  |
-| Robeler ve Diğer     | High Mage Robe, Holy Robe, Perfect Robe, Notum Robe, smokin takımı (Silindir Şapka, Smokin Ceketi, Smokin Pantolonu)                                                                                                         |
-| Golemler             | Advanced Golem, Tinker Golem ve Steel Golem figürleri, küçültülmüş golemler                                                                                                                                                  |
-| Binekler             | Küçültülmüş binek figürleri                                                                                                                                                                                                  |
+| Kategori             | İçindekiler                                                                                                                                                                                                                                                               |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Scrolllar            | Upgrade Scroll (+12, +15), Mage Scroll (Arch), Binek Res Scroll, Repair Scroll                                                                                                                                                                                            |
+| Belgeler             | Devil, Dragon, Ranger ve Godness Set Deed; Binek Armor, Stat Full, Str ve Dex Deed; Deed of Storm                                                                                                                                                                         |
+| Kutu ve Çantalar     | Belirsiz Sandık, Değerli Hazine Sandığı, Ender Hazine, Silah Çantası (+12, +15), Puzzle Parça Çantası, Random Egg                                                                                                                                                         |
+| Malzemeler           | Magic Log, Maden Ingotu, Çimento, Honor Point, Hediye Bileti, Silver Coin, Rampage Balığı, Solo Dungeon Key, Party Statue, Coin Ball, Dungeon Lockpick, Critical Stone, zanaat malzemeleri (Lanetli Kemik, Daemon Kemiği, Wyrm Kalbi, Kara Kan) ve bazı etkinlik eşyaları |
+| Warrior Setleri      | Godness ve Dragon set parçaları ve kalkanları                                                                                                                                                                                                                             |
+| Warlock/Mage Setleri | Ranger ve Devil set parçaları                                                                                                                                                                                                                                             |
+| Helm ve Kalkanlar    | Armorer Helm (Orc ve Bone), Shadow Hood, Kasa, zanaat maskeleri (Mask of Anubis, Face Mask, Druid Mask, Antler Mask, Llama Mask, Canavar Maskesi), Mage Shield                                                                                                            |
+| Silahlar             | Bütün +15 (Vanquishing) silahlar                                                                                                                                                                                                                                          |
+| Kritik Silahlar      | Critical Stone basılmış silahlar (Silahlar'ın hemen altındaki kırmızı satır; aşağıya bakın)                                                                                                                                                                               |
+| Robeler ve Diğer     | High Mage Robe, Holy Robe, Perfect Robe, Notum Robe, smokin takımı (Silindir Şapka, Smokin Ceketi, Smokin Pantolonu)                                                                                                                                                      |
+| Golemler             | Advanced Golem, Tinker Golem ve Steel Golem figürleri, küçültülmüş golemler                                                                                                                                                                                               |
+| Binekler             | Küçültülmüş binek figürleri                                                                                                                                                                                                                                               |
 
 Sadece depo menüsünde listelenen eşyalar depoya konabilir.
 
 ## Eşyalar nasıl saklanır?
 
-**Sayılan eşyalar:** Scroll, belge, sandık, malzeme, potion ve golem figürleri depoda sadece **adet** olarak tutulur. Yatırınca eşya silinir, çekince yenisi oluşturulur.
+**Sayılan eşyalar:** Scroll, belge, sandık, malzeme ve golem figürleri depoda sadece **adet** olarak tutulur. Yatırınca eşya silinir, çekince yenisi oluşturulur.
 
 **Zırh, silah ve robeler:**
 
@@ -70,7 +69,7 @@ Sadece depo menüsünde listelenen eşyalar depoya konabilir.
 * Kritikli silahın **zehri** depoya girerken ve depodan çıkarken silinir.
 * Oyuncu satıcısından (vendor) satın aldığınız eşyalar da depoya normal şekilde konur.
 
-**Küçültülmüş golemler ve binek figürleri** statları, armoru, adı ve geliştirmesiyle olduğu gibi saklanır.
+**Küçültülmüş golemler ve binek figürleri** statları, armoru, adı ve geliştirmesiyle olduğu gibi saklanır. Hiç geliştirilmemiş standart binekler ise sayı olarak tutulur (aşağıdaki **Binekler** bölümü).
 
 ## Depoya konamayanlar
 
@@ -107,7 +106,7 @@ Hazine kasasından **Hepsini Al** ile aldığınız **Hazine Ganimeti** çantas�
 | Durum                | Sınır                                                                                                                                                  |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Depoda o kadar yoksa | —                                                                                                                                                      |
-| Tek seferlik sınır   | Yığılan eşyalar 60.000; sandık, çanta, zırh ve silah 50; golem 3                                                                                       |
+| Tek seferlik sınır   | Yığılan eşyalar 60.000; sandık, çanta, zırh ve silah 50; golem 3; standart binek 100                                                                   |
 | Çanta dolu           | Çantanızın ana bölümünde en fazla 200 eşya olabilir; yığılmayan eşyalar tek tek yer kaplar                                                             |
 | Ağırlık              | Çekilen eşyalar taşıyabileceğiniz ağırlığı aşamaz. Menüde "Taşıdığınız ağırlık: X / Y taş" yazar. Sığmazsa en fazla kaç adet çekebileceğiniz söylenir. |
 
@@ -119,7 +118,9 @@ Animal Deed ile küçültülmüş binek figürlerinizi bu bölümde saklayabilir
 
 * **Tür listesi:** Her binek türü bir satırdır (depodaki ve çanta+bankadaki adet). **Aç** o türdeki figürleri listeler, **Yatır** çanta ve bankadaki o türün hepsini koyar.
 * **Figür listesi:** Her figür STR/DEX, armor ve geliştirme seviyesiyle görünür. **Çek** figürü çantanıza verir. Başlıktaki **Geri** tür listesine döner.
-* Depoda en fazla **1000** binek figürü olabilir.
+* **Standart binekler:** Fire Steed, Silver Steed, Silvercorn, Wolf, Manticore ve Frenzied Ostard'ın hiç değişmemiş (statı, adı ve görünümü ilk hâlindeki) figürleri tek tek listelenmez, **"Standart: N adet"** satırında sayı olarak durur. Alttaki kutuya sayı yazıp **Çek**'e basınca o kadar figür çantanıza gelir (tek seferde en fazla 100). Çantanızda yer ya da ağırlık sınırı yetmezse sığdığı kadarı verilir.
+* Geliştirilmiş ya da değiştirilmiş figürler eskisi gibi tek tek, kendi satırında durur.
+* Depoda en fazla **1000** binek figürü olabilir; standart binekler de bu sayıya dahildir.
 * **Hepsini Yatır** binekleri (ve silahları) almaz; binekler için Binekler bölümündeyken **Bu Kategoriyi Yatır** ya da satırdaki **Yatır**'ı kullanın.
 
 {% hint style="warning" %}
@@ -128,7 +129,7 @@ Animal Deed ile küçültülmüş binek figürlerinizi bu bölümde saklayabilir
 
 ## Profiller
 
-Profil, depodan tek tuşla çekeceğiniz kayıtlı bir eşya listesidir: örneğin bir set, bir silah, birkaç potion ve bir binek. Öldükten sonra safe alana gelip `.depo` yazın, en alttaki **Profil Çek** satırından profilinize basın; eşyalarınız ve bineğiniz çantanıza gelir.
+Profil, depodan tek tuşla çekeceğiniz kayıtlı bir eşya listesidir: örneğin bir set, bir silah, birkaç scroll ve bir binek. Öldükten sonra safe alana gelip `.depo` yazın, en alttaki **Profil Çek** satırından profilinize basın; eşyalarınız ve bineğiniz çantanıza gelir.
 
 Her karakterin **3 profili** vardır.
 
@@ -137,9 +138,9 @@ Her karakterin **3 profili** vardır.
 1. Soldaki **Profiller** butonuna basın, üstten profili seçin (Profil 1, 2 ya da 3).
 2. **Eşya Ekle**'ye basın. Kategorilerdeki satırlarda **Yatır** / **Çek** yerine **Ekle** çıkar.
 3. Eklemek istediğiniz satırdaki **Ekle**'ye basın:
-   * Set parçası, silah, potion, scroll gibi eşyalarda alttaki kutuya yazdığınız sayı **adet** olarak eklenir. Aynı eşyayı tekrar eklerseniz adedi güncellenir.
+   * Set parçası, silah, scroll gibi eşyalarda alttaki kutuya yazdığınız sayı **adet** olarak eklenir. Aynı eşyayı tekrar eklerseniz adedi güncellenir.
    * Sarı satırdaki özel (upgrade/absorb'lu) eşyalarda eşyanın **kendisi** eklenir.
-   * Binek için **Binekler** bölümünde türü **Aç**ın ve bineğin satırındaki **Ekle**'ye basın. Her profilde bir binek olur; yeni eklediğiniz eskisinin yerine geçer.
+   * Binek için **Binekler** bölümünde türü **Aç**ın ve bineğin satırındaki **Ekle**'ye basın (standart binek satırı da eklenebilir). Her profilde bir binek olur; yeni eklediğiniz eskisinin yerine geçer.
 4. Bitince alttaki **Eklemeyi Bitir**'e basın.
 
 Profil sayfasında her satırın profildeki adedi ve depodaki durumu görünür (**Yok** = depoda kalmamış). **Sil** satırı profilden çıkarır; **Profili Temizle** (5 saniye içinde iki kez basın) bütün profili siler. Depodaki eşyalarınız bunlardan etkilenmez. Bir profilde en fazla 20 satır olabilir.
@@ -149,7 +150,7 @@ Profil sayfasında her satırın profildeki adedi ve depodaki durumu görünür 
 Menünün en altındaki **Profil Çek** satırı her sayfada görünür; parantezde profildeki satır sayısı yazar.
 
 * Eşyalar ve binek figürü **çantanıza** gelir. Eşyaları kendiniz giyersiniz, bineği figüre çift tıklayarak çıkarırsınız.
-* Üzerinizde ya da çantanızda zaten olan kadarı verilmez. Örneğin profilde 10 potion varsa ve çantanızda 4 tane duruyorsa 6 tane verilir. Aynı türden figür çantanızdaysa ya da o bineğe biniyorsanız binek verilmez.
+* Üzerinizde ya da çantanızda zaten olan kadarı verilmez. Örneğin profilde 10 Repair Scroll varsa ve çantanızda 4 tane duruyorsa 6 tane verilir. Aynı türden figür çantanızdaysa ya da o bineğe biniyorsanız binek verilmez.
 * Eklediğiniz binek figürü depoda yoksa (çıkarıp kullandıysanız) depodaki aynı türden **en yüksek STR'li** figür verilir.
 * Depoda kalmamış eşyalar "Depoda yok" diye yazılır, diğerleri yine verilir.
 * Çantanızda yer yoksa ya da ağırlık taşıma sınırınızı aşıyorsa **hiçbir şey verilmez**; önce çantanızda yer açın.

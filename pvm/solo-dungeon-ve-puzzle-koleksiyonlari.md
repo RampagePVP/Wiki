@@ -67,7 +67,7 @@ Safe alandaki **Key Upgrade** ocağına çift tıklayıp **3 Solo Dungeon Key** 
 
 1. Çantanızda bir **Deed of Storm** olsun ve safe alanda olun.
 2. Belgeye çift tıklayın, açılan menüde "Evet"e basın.
-3. Üç Storm Dungeon odasından boş olan ilkine ışınlanırsınız; 1 Deed of Storm harcanır. Üçü de doluysa "Şu anda hiç boş dungeon yok!" mesajı çıkar.
+3. Üç Storm Dungeon odasından boş olan ilkine ışınlanırsınız; 1 Deed of Storm harcanır. Üçü de doluysa "Şu anda hiç boş dungeon yok!" mesajı çıkar. Menüde odaların boş mu dolu mu olduğu ve dolu odaların kalan süresi (saniye) yazar.
 
 **Bineğiniz yanınızda ya da altınızdayken giremezsiniz.** Bineği önce uzaklaştırın.
 
@@ -80,7 +80,7 @@ Safe alandaki **Key Upgrade** ocağına çift tıklayıp **3 Solo Dungeon Key** 
 * Ölürseniz 10 saniye donarsınız, sonra canınız dolu olarak devam edersiniz.
 * Oyundan çıkarsanız elenirsiniz.
 
-Koruyucuyu öldürünce safe alana gönderilirsiniz ve bütün sunucuya duyurulur.
+Koruyucuyu öldürünce safe alana gönderilirsiniz ve bütün sunucuya duyurulur; duyuruda dungeonu kaç saniyede bitirdiğiniz de yazar.
 
 ### Ödül: Solo Zindan Ödül Kutusu
 

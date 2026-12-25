@@ -91,11 +91,12 @@ Safe Alan'daki **Tüccar** (Kara Borsa) özel eşyalar satar. Çift tıklayınca
 
 | Ürün                | Açıklama                                         | Fiyat           |
 | ------------------- | ------------------------------------------------ | --------------- |
-| Ender Hazine        | 1 Ender Hazine sandığı                           | 50.000.000 gold |
-| Market Npc Bow      | NPC'lere karşı güçlü yay, 7 gün                  | 1.500.000 gold  |
+| Ender Hazine        | 1 Ender Hazine sandığı                           | 25.000.000 gold |
+| Rampage Npc Bow     | NPC'lere karşı güçlü ve hızlı yay, 7 gün         | 3.000.000 gold  |
 | Animal Belt         | Binek saldırılarının bir kısmını engeller, 7 gün | 1.000.000 gold  |
 | Full Stat Deed      | Binek Stat Full belgesi                          | 10.000.000 gold |
 | Archery of Infinity | 7 gün                                            | 1.000.000 gold  |
+| 25 Dungeon Lockpick | Dungeonlardaki Dungeon Chest'leri açar           | 1.250.000 gold  |
 
 ## Eşya satma (Seller)
 
@@ -121,7 +122,7 @@ Safe Alan'daki **the Seller** yazan satıcı belirli eşyaları gold karşılı�
 | Black Staff of Might                                                                                            | 100              |
 | Bladed Staff, Pike, Scythe                                                                                      | 5.000            |
 | Npc Bow                                                                                                         | 1.000            |
-| Poison Bow, Light Bow                                                                                           | 500              |
+| Poison Bow                                                                                                      | 500              |
 | Upgrade Scroll +12                                                                                              | 500              |
 | Upgrade Scroll +15                                                                                              | 10.000           |
 | Mage Scroll (Arch)                                                                                              | 10.000           |

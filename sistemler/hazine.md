@@ -33,7 +33,7 @@ Sandıklar dungeon'lardan, hazine ejderhalarından, görevlerden, etkinliklerden
 | Hazine kasasının kalma süresi | Yaklaşık 200 saniye                                                                                            |
 | Başka hazine yakındayken      | 20 kare içinde çözülmemiş bir koruyucu ya da 10 kare içinde açık bir hazine kasası varken yeni hazine açılamaz |
 
-Koruyucu öldüğünde yakınlarda rastgele bir yabani binek de belirir (Görev Kasası'nda Evil Wolf ya da Evil Horse). Ender Hazine koruyucusundan normal binek çıkmaz; yalnız nadiren **Primal Raptor**, **Lamassu**, **T-Rash** ya da **Mysterious Tiger** çıkabilir. Çıkabilen binekler **Taming (Evcilleştirme)** sayfasında.
+Koruyucu öldüğünde yakınlarda rastgele bir yabani binek de belirir (Görev Kasası'nda Evil Wolf ya da Evil Horse). Çıkan binek **1 saat** kalır. Ender Hazine koruyucusundan normal binek çıkmaz; yalnız nadiren **Primal Raptor**, **Lamassu**, **T-Rash** ya da **Mysterious Tiger** çıkabilir. Çıkabilen binekler **Taming (Evcilleştirme)** sayfasında.
 
 {% hint style="warning" %}
 Hazine kasası kısa süre sonra kaybolur. Koruyucuyu öldürdükten sonra kasayı hemen boşaltın; en hızlı yol **Hepsini Al**.
@@ -78,7 +78,7 @@ Her kasadan bazı eşyalar her zaman çıkar, bazıları ise şansa bağlıdır.
 ### Değerli Hazine Sandığı
 
 * **Her zaman:** gold çeki, Belirsiz Sandık, Armorer Helm (Bone), Olgun Ostard Egg, Binek Res Scroll, Upgrade Scroll (+12), Binek Armor / Dex / Str belgeleri.
-* **Şansa bağlı:** Armorer Helm (Orc), +12 ve +15 silah çantası, Light Bow, Mage Shield, Solo Dungeon Key, Party Statue, Magic Log.
+* **Şansa bağlı:** Armorer Helm (Orc), +12 ve +15 silah çantası, Mage Shield, Solo Dungeon Key, Party Statue, Magic Log.
 * **Nadir:** Advanced Golem figürü, Stat Full belgesi, Holy Robe.
 
 ### Görev Kasası
@@ -104,7 +104,7 @@ Safe Alan'daki **Haydut** (\[Değerli Hazine] yazan NPC) sandıklarınızı üst
 
 | Nereden             | Ne                        | Bedel               |
 | ------------------- | ------------------------- | ------------------- |
-| Kara Borsa (Tüccar) | 1 Ender Hazine            | 50.000.000 gold     |
+| Kara Borsa (Tüccar) | 1 Ender Hazine            | 25.000.000 gold     |
 | Magic Exchange      | 1 Ender Hazine            | 75 Magic Log        |
 | Hediye Stoğu        | 20 Değerli Hazine Sandığı | 2.500 hediye bileti |
 

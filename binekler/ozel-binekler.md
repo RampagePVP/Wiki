@@ -60,6 +60,7 @@ Ghost Ostard için **Binek Taşı ve Yumurtalar** sayfasına bakın.
 * Yeteneklerin çoğu canınız **50'nin altındayken** ve **safe alanda** kullanılamaz.
 * Hedefli yetenekler sadece **oyunculara** atılabilir, kendinize atılamaz. Hedef görüş alanınızda olmalıdır.
 * **Binek bonusu koruması:** In Nox (Gryphon, Hipogrif), Ordeal, Fire Steed ve Silver Steed ateş topları, Blinkstrike, Parçalayan Pençe, Hücum ve Buz Mızrağı'ndan etkilenen oyuncu **2 dakika** boyunca bu binek yeteneklerinden tekrar etkilenmez. Hedefe "Bir binek bonusuna maruz kaldınız!" yazar.
+* Bu koruma **Talisman of Mage** ile ortaktır: binek bonusundan etkilenen oyuncuya 2 dakika boyunca Talisman of Mage gücü kullanılamaz, bu güçten etkilenen oyuncu da 2 dakika boyunca binek bonuslarından (Ordeal'in yerdeki ateşi dahil) etkilenmez. Talismanın yerdeki zehir bulutu korumaya takılmaz.
 * **Teleport:** Oyuncuların üstüne Teleport büyüsüyle kimse ışınlanamaz (Manticore dahil), bu yüzden bineklerin ayrı bir teleport engeli yoktur.
 
 ### Bineklerin kendini iyileştirmesi

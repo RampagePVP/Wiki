@@ -4,16 +4,16 @@ Rampage PvP'deki bossların nerede ve ne zaman çıktığı, nasıl savaştığ�
 
 ## Özet
 
-| Boss                                 | Nerede / ne zaman                            |
-| ------------------------------------ | -------------------------------------------- |
-| Daemon Blood Champion                | Her gün **22:30**, Moonglow Lycaeum          |
-| Sargeras                             | Tamamen güçlenmiş bir Ghost Ostard öldüğünde |
-| Dark Blood Monk                      | Dungeonlarda sürekli                         |
-| Daemon of Might                      | 10 dungeonda birer tane                      |
-| Hazine Ejderhası                     | Dungeonlarda sürekli                         |
-| Dungeon Master                       | Solo Dungeon sonu                            |
-| Storm Dungeon Koruyucusu             | Storm Dungeon odaları                        |
-| Chief Paroxysmus (3 kapı + Big Boss) | Zindan (parti dungeonu)                      |
+| Boss                                 | Nerede / ne zaman                                                                   |
+| ------------------------------------ | ----------------------------------------------------------------------------------- |
+| Daemon Blood Champion                | Her gün **22:30**, Moonglow Lycaeum                                                 |
+| Sargeras                             | Tamamen güçlenmiş bir Ghost Ostard'ı bir oyuncu ya da oyuncunun bineği öldürdüğünde |
+| Dark Blood Monk                      | Dungeonlarda sürekli                                                                |
+| Daemon of Might                      | 10 dungeonda birer tane                                                             |
+| Hazine Ejderhası                     | Dungeonlarda sürekli                                                                |
+| Dungeon Master                       | Solo Dungeon sonu                                                                   |
+| Storm Dungeon Koruyucusu             | Storm Dungeon odaları                                                               |
+| Chief Paroxysmus (3 kapı + Big Boss) | Zindan (parti dungeonu)                                                             |
 
 ## Güçlü yaratıkların ortak özellikleri
 
@@ -37,7 +37,7 @@ Bu yaratıklara karşı Flamestrike, Energy Bolt, Explosion gibi doğrudan hasar
 
 ## Sargeras
 
-Ghost Ostard'ı tam güce ulaşmış bir oyuncunun bineği öldürülürse, Ghost Ostard'ın öldüğü yerde **Sargeras** çıkar ve bütün sunucuya duyurulur. Ghost Ostard'ın nasıl güçlendirildiği **Binek Taşı ve Yumurtalar** sayfasında anlatılıyor.
+Tam güce ulaşmış bir Ghost Ostard'ı **bir oyuncu ya da oyuncunun bineği** öldürürse, Ghost Ostard'ın öldüğü yerde **Sargeras** çıkar ve bütün sunucuya duyurulur. Yaratık öldürürse Sargeras çıkmaz. Ghost Ostard'ın nasıl güçlendirildiği **Binek Taşı ve Yumurtalar** sayfasında anlatılıyor.
 
 **Savaş:**
 
